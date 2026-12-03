@@ -1,13 +1,24 @@
 ﻿¡BIENVENIDO A ARGENTUM CLIENT!
 Argentum Project - por Lord X
 =========================================================
-Versión actual: 1.1.1 (Alpha)
+Versión actual: 1.1.2 (Alpha)
 Desarrollo total: aproximadamente 2 semanas, en ratos libres.
 Es una versión Alpha: va a seguir recibiendo cambios y mejoras.
 =========================================================
 
 ¡Hola y gracias por jugar! ARGENTUM Client es una versión de GoldClient adaptada y personalizada para
 la comunidad de ARGENTUM Project. Acá te contamos, bien explicado y sin vueltas, qué trae esta versión.
+
+---------------------------------------------------------
+NOVEDADES DE LA 1.1.2
+---------------------------------------------------------
+
+CONTADOR DE FPS Y PING (nuevo)
+- Panel nuevo arriba de la pantalla con tus FPS y tu ping en tiempo real, con el estilo de ARGENTUM:
+  fondo oscuro, barra celeste y números de colores (verde = bien, amarillo = regular, rojo = mal).
+- Si tenés el HUD RGB activado, la barra del panel cambia de color junto con el HUD.
+- Viene activado. Se maneja desde el menú H > "Visión, velocímetro y FPS" > "Contador FPS y Ping"
+  o por consola: hud_fpsping 1/0 y hud_fpsping_pos 0 (centro), 1 (derecha) o 2 (izquierda).
 
 ---------------------------------------------------------
 NOVEDADES DE LA 1.1.1
@@ -86,6 +97,7 @@ LO QUE YA TRAÍA ARGENTUM CLIENT
 ---------------------------------------------------------
 HISTORIAL
 ---------------------------------------------------------
+1.1.2   Contador de FPS y ping con estilo ARGENTUM.
 1.1.1   Actualización ARGENTUM: el cliente se actualiza solo.
 1.1.0   Colores VGUI, FOV, velocímetro, estabilidad, galería sin parpadeo, Discord actualizado.
 1.0.11  Galería de Demos desde el menú, arreglos de arranque.
@@ -100,6 +112,6 @@ HISTORIAL
 1.0.2   Primera versión de ARGENTUM Client Alpha.
 
 ---------------------------------------------------------
-ARGENTUM Project: libre y gratuito, para toda la comunidad.
-Si alguien te lo quiere vender, es una estafa.
+EL CLIENTE ES 100% GRATIS. No se vende y nadie lo patrocina: es de ARGENTUM Project para toda la comunidad.
+Si alguien te lo quiere vender o te cobra por descargarlo, es una estafa.
 Gracias por ser parte. ¡Nos vemos en el server!

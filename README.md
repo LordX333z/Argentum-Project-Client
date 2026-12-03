@@ -1,23 +1,18 @@
-# ARGENTUM Client - Actualizaciones
+# ARGENTUM Client
 
-Repositorio de la **ACTUALIZACIÓN ARGENTUM** (Argentum Project, por Lord X).
+Cliente de Counter-Strike 1.6 de la comunidad **ARGENTUM Project**, por Lord X.
 
-ARGENTUM Client lee `manifest.txt` de este repositorio al abrirse. Si la versión es más nueva que la instalada,
-muestra la ventana de novedades y baja solo los archivos que cambiaron desde `files/`.
+## EL CLIENTE ES 100% GRATIS
 
-- `manifest.txt`: versión actual, novedades y lista de archivos (con SHA-256).
-- `files/`: archivos actualizados, con la misma estructura de carpetas que el juego.
-- `herramientas/`: generador de actualizaciones y la base de la versión 1.1.0.
+ARGENTUM Client es **gratuito** y siempre lo va a ser.
+**No se vende y nadie lo patrocina.** Es de ARGENTUM Project para toda la comunidad.
 
-**Importante:** el repositorio tiene que ser **público** para que los clientes puedan descargar.
+Si alguien te lo quiere vender o te cobra por descargarlo, **es una estafa**. Avisanos en el Discord.
 
-ARGENTUM Project es libre y gratuito. Si alguien te lo quiere vender, es una estafa.
+## Descarga
 
-## Seguridad
+Solo desde el Discord oficial de ARGENTUM Project: https://discord.gg/AzNaeWf37P
 
-Cada `manifest.txt` va firmado (`manifest.sig`, ECDSA P-256). ARGENTUM Client trae adentro la clave pública y
-**rechaza cualquier actualización que no esté firmada con la clave privada de Argentum Project**. Aunque alguien
-llegara a modificar este repositorio, sin esa clave no puede mandar nada a los jugadores, y cada archivo se
-verifica con su SHA-256 antes de instalarse.
+Este repositorio lo usa el cliente para actualizarse solo. No tenés que descargar nada de acá.
 
-La clave privada **nunca** se sube a GitHub.
+© Argentum Project
