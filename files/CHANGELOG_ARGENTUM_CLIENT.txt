@@ -1,7 +1,7 @@
 ﻿¡BIENVENIDO A ARGENTUM CLIENT!
 Argentum Project - por Lord X
 =========================================================
-Versión actual: 1.1.2 (Alpha)
+Versión actual: 1.1.3 (Alpha)
 Desarrollo total: aproximadamente 2 semanas, en ratos libres.
 Es una versión Alpha: va a seguir recibiendo cambios y mejoras.
 =========================================================
@@ -10,7 +10,7 @@ Es una versión Alpha: va a seguir recibiendo cambios y mejoras.
 la comunidad de ARGENTUM Project. Acá te contamos, bien explicado y sin vueltas, qué trae esta versión.
 
 ---------------------------------------------------------
-NOVEDADES DE LA 1.1.2
+NOVEDADES DE LA 1.1.3
 ---------------------------------------------------------
 
 NOVEDADES Y MEJORAS
@@ -112,7 +112,8 @@ LO QUE YA TRAÍA ARGENTUM CLIENT
 ---------------------------------------------------------
 HISTORIAL
 ---------------------------------------------------------
-1.1.2   Contador de FPS y ping, mejoras generales, velocímetro y contador apagados por defecto.
+1.1.3   Contador de FPS y ping, mejoras generales, velocímetro y contador apagados por defecto.
+1.1.2   Versión de prueba del actualizador.
 1.1.1   Actualización ARGENTUM: el cliente se actualiza solo.
 1.1.0   Colores VGUI, FOV, velocímetro, estabilidad, galería sin parpadeo, Discord actualizado.
 1.0.11  Galería de Demos desde el menú, arreglos de arranque.
