@@ -18,6 +18,7 @@ RECORDÁ
 
 ¡Gracias por jugar en ARGENTUM Project!
 [files]
+2c564586e99333da0aa698dbbaf47cd0fee802b954a93bb9d949255ba44fa576 549888 ArgentumLauncher.exe
 ee82a48af7e5e33465d9b8ac2aaf0d98411f1b86e91a22710c85914654d8aea5 6707 CHANGELOG_ARGENTUM_CLIENT.txt
 ebe95334b326e3072f415114bc17d57378674870e5feee89977860baa7f8578c 6271 cstrike/commandmenu.txt
 8934708fa35d9994638af3595eb5ca4add46dc8d4d801776cbd7d2b40b1b731b 73728 libdiscord_orig.dll
