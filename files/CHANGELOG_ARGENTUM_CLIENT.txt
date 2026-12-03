@@ -1,13 +1,29 @@
 ﻿¡BIENVENIDO A ARGENTUM CLIENT!
 Argentum Project - por Lord X
 =========================================================
-Versión actual: 1.1.3 (Alpha)
+Versión actual: 1.1.4 (Alpha)
 Desarrollo total: aproximadamente 2 semanas, en ratos libres.
 Es una versión Alpha: va a seguir recibiendo cambios y mejoras.
 =========================================================
 
 ¡Hola y gracias por jugar! ARGENTUM Client es una versión de GoldClient adaptada y personalizada para
 la comunidad de ARGENTUM Project. Acá te contamos, bien explicado y sin vueltas, qué trae esta versión.
+
+---------------------------------------------------------
+NOVEDADES DE LA 1.1.4
+---------------------------------------------------------
+
+ARREGLOS Y MEJORAS
+- Sensibilidad: se corrigió que al ser ZM (o con FOV distinto del servidor) la sensibilidad cambiara sola.
+  Ahora siempre se usa la que vos elegís; solo las miras con zoom la ajustan, como en el CS original.
+- F10 graba demos siempre (ya no puede quedar con "salir del juego").
+- Nombre: solo los jugadores nuevos (con nombre por defecto) reciben "[AP] Player" una única vez.
+  Si ya tenés tu nombre, no se toca nunca. Se corrigió el tag repetido "[AP] [AP]".
+- Marcador: avatares activados para todos, con avatar por defecto para quien no tiene uno.
+- Graffiti de ARGENTUM fijo (ya no vuelve al de Half-Life).
+- Servidores: favoritos con solo los 3 oficiales de ARGENTUM Project (ZE, ZPL y Público).
+- Actualizador más robusto: reintentos, servidor de respaldo y aviso si el antivirus bloquea un archivo.
+- Arreglos de pequeños errores y prevención de posibles bugs.
 
 ---------------------------------------------------------
 NOVEDADES DE LA 1.1.3
@@ -112,6 +128,7 @@ LO QUE YA TRAÍA ARGENTUM CLIENT
 ---------------------------------------------------------
 HISTORIAL
 ---------------------------------------------------------
+1.1.4   Sensibilidad, F10, nombre, avatares, graffiti, servidores y actualizador.
 1.1.3   Contador de FPS y ping, mejoras generales, velocímetro y contador apagados por defecto.
 1.1.2   Versión de prueba del actualizador.
 1.1.1   Actualización ARGENTUM: el cliente se actualiza solo.

@@ -1,0 +1,34 @@
+"filters"
+{
+	"favorites"
+	{
+		"1"
+		{
+			"name"		"‣ ARGENTUM Project | [Zombie Escape ARGENTINA]"
+			"address"		"104.234.65.245:27580"
+			"createdat"		"1794828813"
+			"appid"		"10"
+			"accountid"		"0"
+		}
+		"2"
+		{
+			"name"		"‣ ARGENTUM Project | [Zombie Plague Saturnus ARGENTINA]"
+			"address"		"104.234.65.244:27440"
+			"createdat"		"1794828838"
+			"appid"		"10"
+			"accountid"		"0"
+		}
+		"3"
+		{
+			"name"		"‣ ARGENTUM Project | [PUBLICO NACIONAL ARGENTINO]"
+			"address"		"45.235.99.105:27570"
+			"createdat"		"1794871261"
+			"appid"		"10"
+			"accountid"		"0"
+		}
+	}
+	"history"
+	{
+	}
+	"lastupdate"		"1794871261"
+}

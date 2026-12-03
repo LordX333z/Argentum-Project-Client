@@ -1,36 +1,31 @@
 ARGENTUM-UPDATE 1
-version=1.1.3
+version=1.1.4
 base=https://raw.githubusercontent.com/LordX333z/Argentum-Project-Client/main/files/
 [notes]
-¡Bienvenido a ARGENTUM Client 1.1.3!
+¡Bienvenido a ARGENTUM Client 1.1.4!
 
-NOVEDADES Y MEJORAS
-• Actualizador: la ventana de ACTUALIZACIÓN ARGENTUM ahora muestra "ARGENTUM Project".
-• Incluye todo lo de la 1.1.2.
-• Menús VGUI: nueva paleta de colores celestes con la identidad visual de ARGENTUM.
-• HUD y CROSSHAIR RGB: efectos de colores dinámicos y sincronizables.
-   Comandos: cl_hud_rgb 1, cl_hud_rgb_speed 1-10, cl_crosshair_rgb 1 y cl_crosshair_rgb_speed 1-10.
-• Campo de visión (FOV): ajuste configurable entre 90 y 150 mediante default_fov.
-• Velocímetro: indicador de velocidad en pantalla, desactivado por defecto.
-   Comando: hud_speedometer 1.
-• Contador de FPS y ping: panel con el estilo de ARGENTUM, desactivado por defecto.
-   Comandos: hud_fpsping 1 y hud_fpsping_pos 0, 1 o 2 (centro, derecha, izquierda).
-   También desde el menú H > "Visión, velocímetro y FPS".
-• Galería de demos: interfaz renovada, búsqueda, ordenamiento, línea de tiempo, marcadores
-   y controles de reproducción mejorados.
-• Grabación de demos: inicio y finalización rápida mediante F10, con nombres automáticos según el mapa.
-• Discord: presencia enriquecida actualizada con identidad de ARGENTUM y accesos directos.
-• Estabilidad y rendimiento: correcciones de errores, optimizaciones y mejoras generales.
+ARREGLOS Y MEJORAS
+• Sensibilidad: se corrigió que al ser ZM la sensibilidad cambiara sola.
+   Ahora siempre se usa la que vos elegís.
+• F10 graba demos siempre.
+• Nombre: solo los jugadores nuevos reciben "[AP] Player" una única vez.
+   Si ya tenés tu nombre, no se toca.
+• Marcador: avatares activados para todos.
+• Graffiti de ARGENTUM fijo.
+• Servidores: solo los 3 oficiales de ARGENTUM Project (ZE, ZPL y Público).
+• Actualizador más robusto.
+• Arreglos de pequeños errores y prevención de posibles bugs.
 
 IMPORTANTE
-ARGENTUM PROJECT AHORA CUENTA CON SU PROPIO ACTUALIZADOR. Cualquiera que diga o pase
-un link que no esté verificado es un link de ESTAFA, SCAM o MALWARE. Evitemos problemas
-y guiémonos siempre por el link oficial del Discord de ARGENTUM Project:
-https://discord.gg/AzNaeWf37P
+ARGENTUM PROJECT CUENTA CON SU PROPIO ACTUALIZADOR. Cualquier link que no
+esté verificado es ESTAFA, SCAM o MALWARE. Guiate siempre por el link oficial
+del Discord de ARGENTUM Project: https://discord.gg/AzNaeWf37P
 
 EL CLIENTE ES 100% GRATIS. No se vende y nadie lo patrocina.
 [files]
-7a808b2ac143213540ce6852eb19d6d784b7d71cd7528e83a25e520ef6f7443f 549888 ArgentumLauncher.exe
-35e150363cede56b6398c6da1effd9d6c870ece55e22098c864e9c925ccf9e37 7781 CHANGELOG_ARGENTUM_CLIENT.txt
+0508dcd82341d91805bff3d7e03ce99a0f506e280e717477992111f7ecd655e5 552448 ArgentumLauncher.exe
+3b46584972a3e75bec44b9796b80a296deb66d63f93b8c110ca29e77a950f0d4 8917 CHANGELOG_ARGENTUM_CLIENT.txt
+97f07f1be6be1ec9497fdd7264b3394d886ad80f6300e759007a2240f3b63e2f 1824256 cstrike/cl_dlls/client.dll
 ebe95334b326e3072f415114bc17d57378674870e5feee89977860baa7f8578c 6271 cstrike/commandmenu.txt
-3729d450a33e42c513f0d5f0b5b25e98fa3594f8de1e073ee610582c3edec580 73728 libdiscord_orig.dll
+d2613a38d0405209c74b1883690e69b8510d291807aa6b8efaaaba1a589afc4f 75776 libdiscord_orig.dll
+365657090b236c9fc34f91bd2c816935305d35a38f7746c12ad2f5b0fbd826a4 626 platform/config/serverbrowser_history.vdf
