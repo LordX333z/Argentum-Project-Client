@@ -1,0 +1,6 @@
+ARGENTUM-UPDATE 1
+version=1.1.0
+base=https://raw.githubusercontent.com/LordX333z/Argentum-Project-Client/main/files/
+[notes]
+ARGENTUM Client 1.1.0
+[files]
