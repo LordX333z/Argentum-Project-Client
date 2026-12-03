@@ -1,6 +1,18 @@
 ARGENTUM-UPDATE 1
-version=1.1.0
+version=1.1.1
 base=https://raw.githubusercontent.com/LordX333z/Argentum-Project-Client/main/files/
 [notes]
-ARGENTUM Client 1.1.0
+¡Bienvenido a ARGENTUM Client 1.1.1!
+
+ACTUALIZACIÓN ARGENTUM
+- Desde ahora el cliente se actualiza solo: al abrir el juego te avisa si hay
+  una versión nueva, te muestra las novedades y baja únicamente lo que cambió.
+- Nunca más tenés que reinstalar para recibir arreglos y mejoras.
+- Seguro: solo se instalan actualizaciones firmadas por Argentum Project.
+
+OTROS
+- Changelog actualizado con la nueva versión.
+
+¡Gracias por jugar en ARGENTUM Project!
 [files]
+912cd005fb45a7d338d89d09b2700c9b97539e9e7cc4850c9f1a9a4496198d59 5917 CHANGELOG_ARGENTUM_CLIENT.txt
