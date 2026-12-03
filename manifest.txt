@@ -4,21 +4,31 @@ base=https://raw.githubusercontent.com/LordX333z/Argentum-Project-Client/main/fi
 [notes]
 ¡Bienvenido a ARGENTUM Client 1.1.2!
 
-CONTADOR DE FPS Y PING (nuevo)
-- Panel nuevo arriba de la pantalla con tus FPS y tu ping en tiempo real,
-  con el estilo de ARGENTUM y números de colores:
-  verde = bien, amarillo = regular, rojo = mal.
-- Si usás el HUD RGB, la barra del panel cambia de color con el HUD.
-- Viene activado. Lo manejás desde el menú H > "Visión, velocímetro y FPS"
-  o por consola: hud_fpsping 1/0 y hud_fpsping_pos 0, 1 o 2.
+NOVEDADES Y MEJORAS
+• Menús VGUI: nueva paleta de colores celestes con la identidad visual de ARGENTUM.
+• HUD y CROSSHAIR RGB: efectos de colores dinámicos y sincronizables.
+   Comandos: cl_hud_rgb 1, cl_hud_rgb_speed 1-10, cl_crosshair_rgb 1 y cl_crosshair_rgb_speed 1-10.
+• Campo de visión (FOV): ajuste configurable entre 90 y 150 mediante default_fov.
+• Velocímetro: indicador de velocidad en pantalla, desactivado por defecto.
+   Comando: hud_speedometer 1.
+• Contador de FPS y ping: panel con el estilo de ARGENTUM, desactivado por defecto.
+   Comandos: hud_fpsping 1 y hud_fpsping_pos 0, 1 o 2 (centro, derecha, izquierda).
+   También desde el menú H > "Visión, velocímetro y FPS".
+• Galería de demos: interfaz renovada, búsqueda, ordenamiento, línea de tiempo, marcadores
+   y controles de reproducción mejorados.
+• Grabación de demos: inicio y finalización rápida mediante F10, con nombres automáticos según el mapa.
+• Discord: presencia enriquecida actualizada con identidad de ARGENTUM y accesos directos.
+• Estabilidad y rendimiento: correcciones de errores, optimizaciones y mejoras generales.
 
-RECORDÁ
-- EL CLIENTE ES 100% GRATIS. No se vende y nadie lo patrocina.
-  Si alguien te lo quiere vender, es una estafa.
+IMPORTANTE
+ARGENTUM PROJECT AHORA CUENTA CON SU PROPIO ACTUALIZADOR. Cualquiera que diga o pase
+un link que no esté verificado es un link de ESTAFA, SCAM o MALWARE. Evitemos problemas
+y guiémonos siempre por el link oficial del Discord de ARGENTUM Project:
+https://discord.gg/AzNaeWf37P
 
-¡Gracias por jugar en ARGENTUM Project!
+EL CLIENTE ES 100% GRATIS. No se vende y nadie lo patrocina.
 [files]
 2c564586e99333da0aa698dbbaf47cd0fee802b954a93bb9d949255ba44fa576 549888 ArgentumLauncher.exe
-ee82a48af7e5e33465d9b8ac2aaf0d98411f1b86e91a22710c85914654d8aea5 6707 CHANGELOG_ARGENTUM_CLIENT.txt
+4a4dc0eb3b52d2e25c3fe3c9f72955efdc2c017dc6fdf79eea2fb948b0af4900 7735 CHANGELOG_ARGENTUM_CLIENT.txt
 ebe95334b326e3072f415114bc17d57378674870e5feee89977860baa7f8578c 6271 cstrike/commandmenu.txt
-8934708fa35d9994638af3595eb5ca4add46dc8d4d801776cbd7d2b40b1b731b 73728 libdiscord_orig.dll
+3729d450a33e42c513f0d5f0b5b25e98fa3594f8de1e073ee610582c3edec580 73728 libdiscord_orig.dll

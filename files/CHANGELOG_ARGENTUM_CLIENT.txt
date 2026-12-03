@@ -13,12 +13,27 @@ la comunidad de ARGENTUM Project. Acá te contamos, bien explicado y sin vueltas
 NOVEDADES DE LA 1.1.2
 ---------------------------------------------------------
 
-CONTADOR DE FPS Y PING (nuevo)
-- Panel nuevo arriba de la pantalla con tus FPS y tu ping en tiempo real, con el estilo de ARGENTUM:
-  fondo oscuro, barra celeste y números de colores (verde = bien, amarillo = regular, rojo = mal).
-- Si tenés el HUD RGB activado, la barra del panel cambia de color junto con el HUD.
-- Viene activado. Se maneja desde el menú H > "Visión, velocímetro y FPS" > "Contador FPS y Ping"
-  o por consola: hud_fpsping 1/0 y hud_fpsping_pos 0 (centro), 1 (derecha) o 2 (izquierda).
+NOVEDADES Y MEJORAS
+- Menús VGUI: nueva paleta de colores celestes con la identidad visual de ARGENTUM.
+- HUD y CROSSHAIR RGB: efectos de colores dinámicos y sincronizables.
+  Comandos: cl_hud_rgb 1, cl_hud_rgb_speed 1-10, cl_crosshair_rgb 1 y cl_crosshair_rgb_speed 1-10.
+- Campo de visión (FOV): ajuste configurable entre 90 y 150 mediante default_fov.
+- Velocímetro: indicador de velocidad en pantalla. Viene desactivado por defecto.
+  Comando: hud_speedometer 1.
+- Contador de FPS y ping (nuevo): panel con el estilo de ARGENTUM y números de colores
+  (verde = bien, amarillo = regular, rojo = mal). Viene desactivado por defecto.
+  Comandos: hud_fpsping 1 y hud_fpsping_pos 0 (centro), 1 (derecha) o 2 (izquierda).
+  También desde el menú H > "Visión, velocímetro y FPS".
+- Galería de demos: interfaz renovada, búsqueda, ordenamiento, línea de tiempo, marcadores y
+  controles de reproducción mejorados.
+- Grabación de demos: inicio y finalización rápida mediante F10, con nombres automáticos según el mapa.
+- Discord: presencia enriquecida actualizada con identidad de ARGENTUM y accesos directos.
+- Estabilidad y rendimiento: correcciones de errores, optimizaciones y mejoras generales.
+
+IMPORTANTE
+ARGENTUM PROJECT AHORA CUENTA CON SU PROPIO ACTUALIZADOR. Cualquiera que diga o pase un link que no
+esté verificado es un link de ESTAFA, SCAM o MALWARE. Evitemos problemas y guiémonos siempre por el
+link oficial del Discord de ARGENTUM Project: https://discord.gg/AzNaeWf37P
 
 ---------------------------------------------------------
 NOVEDADES DE LA 1.1.1
@@ -53,7 +68,7 @@ NOVEDADES DE LA 1.1.0
 3) HUD Y MIRA RGB
 - HUD arcoíris: cl_hud_rgb 1 y cl_hud_rgb_speed 1-10.
 - Mira arcoíris: cl_crosshair_rgb 1 y cl_crosshair_rgb_speed 1-10. Se puede sincronizar con el HUD.
-- Velocímetro en pantalla (hud_speedometer), activado por defecto y con el color del HUD.
+- Velocímetro en pantalla (hud_speedometer), con el color del HUD.
 - FOV de 90 a 150 desde el menú H > "Visión y velocímetro" o por consola (default_fov). Ojo: algunos
   servidores pueden forzar su propio valor.
 
@@ -97,7 +112,7 @@ LO QUE YA TRAÍA ARGENTUM CLIENT
 ---------------------------------------------------------
 HISTORIAL
 ---------------------------------------------------------
-1.1.2   Contador de FPS y ping con estilo ARGENTUM.
+1.1.2   Contador de FPS y ping, mejoras generales, velocímetro y contador apagados por defecto.
 1.1.1   Actualización ARGENTUM: el cliente se actualiza solo.
 1.1.0   Colores VGUI, FOV, velocímetro, estabilidad, galería sin parpadeo, Discord actualizado.
 1.0.11  Galería de Demos desde el menú, arreglos de arranque.
