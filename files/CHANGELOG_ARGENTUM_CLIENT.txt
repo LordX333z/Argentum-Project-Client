@@ -1,13 +1,22 @@
 ﻿¡BIENVENIDO A ARGENTUM CLIENT!
 Argentum Project - por Lord X
 =========================================================
-Versión actual: 1.1.6 (Alpha)
+Versión actual: 1.1.7 (Alpha)
 Desarrollo total: aproximadamente 2 semanas, en ratos libres.
 Es una versión Alpha: va a seguir recibiendo cambios y mejoras.
 =========================================================
 
 ¡Hola y gracias por jugar! ARGENTUM Client es una versión de GoldClient adaptada y personalizada para
 la comunidad de ARGENTUM Project. Acá te contamos, bien explicado y sin vueltas, qué trae esta versión.
+
+---------------------------------------------------------
+NOVEDADES DE LA 1.1.7
+---------------------------------------------------------
+
+- Intro de ARGENTUM a 60 cuadros por segundo y sincronizada con la pantalla (Direct3D con vsync):
+  fluida y sin tirones, también en PCs con pocos recursos.
+- TAB muestra las novedades de la versión en cualquier momento de la intro.
+- Ayudas en pantalla (TAB, M, ENTER) y pasaje suave al juego.
 
 ---------------------------------------------------------
 NOVEDADES DE LA 1.1.6
@@ -149,6 +158,7 @@ LO QUE YA TRAÍA ARGENTUM CLIENT
 ---------------------------------------------------------
 HISTORIAL
 ---------------------------------------------------------
+1.1.7   Intro a 60 fps fluida y novedades con TAB.
 1.1.6   Intro arreglada y pasaje suave al juego.
 1.1.5   Intro de ARGENTUM con actualización en vivo.
 1.1.4   Sensibilidad, F10, nombre, avatares, graffiti, servidores y actualizador.
