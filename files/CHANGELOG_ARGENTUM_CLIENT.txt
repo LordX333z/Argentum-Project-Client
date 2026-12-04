@@ -22,6 +22,7 @@ INTRO DE ARGENTUM
 EL JUEGO ABRE AL INSTANTE
 - Mientras se ve la intro, el Counter-Strike ya carga por detrás, minimizado y en silencio.
   Al apretar ENTER se entra directo, sin esperas.
+- Arreglado: el juego se veía borroso o nublado al entrar después de la intro.
 
 DISCORD
 - La tarjeta de Discord muestra la versión del cliente, tu nick y tu estado

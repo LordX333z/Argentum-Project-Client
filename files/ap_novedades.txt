@@ -4,6 +4,7 @@ EL JUEGO ABRE AL INSTANTE
 • Mientras mirás la intro, el Counter-Strike ya carga por detrás,
    minimizado y en silencio. Apretás ENTER y entrás directo.
 • Intro optimizada para PCs con pocos recursos.
+• Arreglado: el juego se veía borroso o nublado al entrar después de la intro.
 
 DISCORD
 • Tu tarjeta de Discord muestra la versión del cliente, tu nick

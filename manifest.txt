@@ -1,5 +1,5 @@
 ARGENTUM-UPDATE 1
-version=1.1.9
+version=1.1.10
 label=1.1.7
 base=https://raw.githubusercontent.com/LordX333z/Argentum-Project-Client/main/files/
 [notes]
@@ -9,6 +9,7 @@ EL JUEGO ABRE AL INSTANTE
 • Mientras mirás la intro, el Counter-Strike ya carga por detrás,
    minimizado y en silencio. Apretás ENTER y entrás directo.
 • Intro optimizada para PCs con pocos recursos.
+• Arreglado: el juego se veía borroso o nublado al entrar después de la intro.
 
 DISCORD
 • Tu tarjeta de Discord muestra la versión del cliente, tu nick
@@ -26,10 +27,10 @@ del Discord de ARGENTUM Project: https://discord.gg/AzNaeWf37P
 
 EL CLIENTE ES 100% GRATIS. No se vende y nadie lo patrocina.
 [files]
-1214075e6a4c56362d1eedcc97bfc7d223a8b24fa69d2d8d60bd5698ec495467 1165824 ArgentumLauncher.exe
-8b730e214184302dd5dadc19444a262e8d9120c997e0ee506583be06eaf43a05 11370 CHANGELOG_ARGENTUM_CLIENT.txt
+06ad0a5bcfb0ba05749bd7d22ad9ea69bc1326892607017c9aa6cd9facc9a051 1167360 ArgentumLauncher.exe
+f9a0493d4ec08116c522088055761fe783a79f9787a7301c244f0eb28b2005b1 11452 CHANGELOG_ARGENTUM_CLIENT.txt
 3641720d6a67ad1621893327dbdc893427fab3fe5570390bfd050f98dab4387b 7 ap_label.txt
-b783f7c3410f15e4951ac7822105238a8f56b45d20c16617307454e20b354e2c 855 ap_novedades.txt
+78d6720ecaca718c6aaf4fce5e7e0515326047c63367c98025e5bfb0d34d103e 938 ap_novedades.txt
 97f07f1be6be1ec9497fdd7264b3394d886ad80f6300e759007a2240f3b63e2f 1824256 cstrike/cl_dlls/client.dll
 2152785c1b1430b0ccff0200df81e4e6f010a4192d32d3c44447c59a7ae78a5f 6680 cstrike/commandmenu.txt
 673f02818694c766f81c7b1c339ea23c5c1c9b5b5d338e5a9975b5896603d171 2946334 intro/intro.mp4
