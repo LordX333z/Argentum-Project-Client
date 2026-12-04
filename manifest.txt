@@ -1,19 +1,20 @@
 ARGENTUM-UPDATE 1
-version=1.1.10
-label=1.1.7
+version=1.1.11
+label=1.1.8
 base=https://raw.githubusercontent.com/LordX333z/Argentum-Project-Client/main/files/
 [notes]
-¡Bienvenido a ARGENTUM Client 1.1.7!
+¡Bienvenido a ARGENTUM Client 1.1.8!
 
-EL JUEGO ABRE AL INSTANTE
-• Mientras mirás la intro, el Counter-Strike ya carga por detrás,
-   minimizado y en silencio. Apretás ENTER y entrás directo.
-• Intro optimizada para PCs con pocos recursos.
-• Arreglado: el juego se veía borroso o nublado al entrar después de la intro.
+ARREGLOS
+• El juego ya no se ve borroso ni nublado, y la resolución no se
+   cambia más al salir de la intro: el CS abre normal, igual que
+   abriéndolo directo.
+• Intro nítida en Full HD, también en pantallas con escala de Windows
+   (125%, 150%).
 
 DISCORD
-• Tu tarjeta de Discord muestra la versión del cliente, tu nick
-   y tu estado (en línea o ausente).
+• Ahora arriba va tu estado (🟢 En línea / 🌙 Ausente) y abajo, al final,
+   ARGENTUM Project con la versión del cliente.
 • Se configura desde el menú H > "Discord".
 
 INTRO DE ARGENTUM
@@ -27,12 +28,12 @@ del Discord de ARGENTUM Project: https://discord.gg/AzNaeWf37P
 
 EL CLIENTE ES 100% GRATIS. No se vende y nadie lo patrocina.
 [files]
-06ad0a5bcfb0ba05749bd7d22ad9ea69bc1326892607017c9aa6cd9facc9a051 1167360 ArgentumLauncher.exe
-f9a0493d4ec08116c522088055761fe783a79f9787a7301c244f0eb28b2005b1 11452 CHANGELOG_ARGENTUM_CLIENT.txt
-3641720d6a67ad1621893327dbdc893427fab3fe5570390bfd050f98dab4387b 7 ap_label.txt
-78d6720ecaca718c6aaf4fce5e7e0515326047c63367c98025e5bfb0d34d103e 938 ap_novedades.txt
+d432480d3d025061ddc0fd9affeb6a5c2443a3e8bc97e14724339a80b54e3452 1167360 ArgentumLauncher.exe
+1399546dafccbbd84b0932385b9af12ea4e0d368e3f3fb9066992bb7fcc275cf 11968 CHANGELOG_ARGENTUM_CLIENT.txt
+7f6429e2c595497b2f6171611aa1f2a593e3f713f8c3d42bae44d2cd087a8d08 7 ap_label.txt
+21ef11665b124c2aadc1125203bcc13316da27b46bb4bcb86a8fe43b7d590a45 929 ap_novedades.txt
 97f07f1be6be1ec9497fdd7264b3394d886ad80f6300e759007a2240f3b63e2f 1824256 cstrike/cl_dlls/client.dll
 2152785c1b1430b0ccff0200df81e4e6f010a4192d32d3c44447c59a7ae78a5f 6680 cstrike/commandmenu.txt
-673f02818694c766f81c7b1c339ea23c5c1c9b5b5d338e5a9975b5896603d171 2946334 intro/intro.mp4
+c61e3ef1fce4b6161725b4f7ff42639c5571e637ca5bc5f1b3865cb7b12a3264 5912456 intro/intro.mp4
 e26bc63d3e013f70fc3da717f2e79bd56e1acec605887cd9be30b1a4abeabf26 3562744 intro/intro_music.mp3
-d27a46b44eef2ac97caae641a6a5542f2f8a39725768ccccee192013413d4cc9 77824 libdiscord_orig.dll
+e3bb3bec102f7f3e63def3c663569fcb0b34be7c9896e24b52b3ae69c90b58bc 77824 libdiscord_orig.dll

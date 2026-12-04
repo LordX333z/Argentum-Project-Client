@@ -1,13 +1,26 @@
 ﻿¡BIENVENIDO A ARGENTUM CLIENT!
 Argentum Project - por Lord X
 =========================================================
-Versión actual: 1.1.7 (Alpha)
+Versión actual: 1.1.8 (Alpha)
 Desarrollo total: aproximadamente 2 semanas, en ratos libres.
 Es una versión Alpha: va a seguir recibiendo cambios y mejoras.
 =========================================================
 
 ¡Hola y gracias por jugar! ARGENTUM Client es una versión de GoldClient adaptada y personalizada para
 la comunidad de ARGENTUM Project. Acá te contamos, bien explicado y sin vueltas, qué trae esta versión.
+
+---------------------------------------------------------
+NOVEDADES DE LA 1.1.8
+---------------------------------------------------------
+
+ARREGLOS
+- El juego ya no se ve borroso ni nublado, y la resolución no se cambia más al salir de la intro.
+  Se quitó la carga del CS por detrás de la intro (era la causa): el juego abre normal al apretar
+  ENTER, igual que abriéndolo directo.
+- Intro nítida en Full HD, también en pantallas con escala de Windows (125%, 150%).
+
+DISCORD
+- Arriba va tu estado (🟢 En línea / 🌙 Ausente) y abajo, al final, ARGENTUM Project con la versión.
 
 ---------------------------------------------------------
 NOVEDADES DE LA 1.1.7
@@ -19,10 +32,8 @@ INTRO DE ARGENTUM
 - TAB: novedades · M: silenciar · ENTER, ESPACIO o clic: jugar.
 - Se apaga desde el menú H > "Visión, velocímetro y FPS" > "Intro de ARGENTUM" (cl_intro 0).
 
-EL JUEGO ABRE AL INSTANTE
-- Mientras se ve la intro, el Counter-Strike ya carga por detrás, minimizado y en silencio.
-  Al apretar ENTER se entra directo, sin esperas.
-- Arreglado: el juego se veía borroso o nublado al entrar después de la intro.
+CARGA DEL JUEGO
+- Al apretar ENTER el Counter-Strike empieza a cargar enseguida (reemplazado en la 1.1.8).
 
 DISCORD
 - La tarjeta de Discord muestra la versión del cliente, tu nick y tu estado
@@ -170,7 +181,8 @@ LO QUE YA TRAÍA ARGENTUM CLIENT
 ---------------------------------------------------------
 HISTORIAL
 ---------------------------------------------------------
-1.1.7   Intro de ARGENTUM, el juego abre al instante y Discord con nick, estado y versión.
+1.1.8   Juego nítido (sin borroso), intro Full HD y Discord con el estado arriba.
+1.1.7   Intro de ARGENTUM y Discord con nick, estado y versión.
 1.1.6   Intro arreglada y pasaje suave al juego.
 1.1.5   Intro de ARGENTUM con actualización en vivo.
 1.1.4   Sensibilidad, F10, nombre, avatares, graffiti, servidores y actualizador.
