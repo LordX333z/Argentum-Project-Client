@@ -1,7 +1,7 @@
 ﻿¡BIENVENIDO A ARGENTUM CLIENT!
 Argentum Project - por Lord X
 =========================================================
-Versión actual: 1.1.8 (Alpha)
+Versión actual: 1.1.7 (Alpha)
 Desarrollo total: aproximadamente 2 semanas, en ratos libres.
 Es una versión Alpha: va a seguir recibiendo cambios y mejoras.
 =========================================================
@@ -10,21 +10,24 @@ Es una versión Alpha: va a seguir recibiendo cambios y mejoras.
 la comunidad de ARGENTUM Project. Acá te contamos, bien explicado y sin vueltas, qué trae esta versión.
 
 ---------------------------------------------------------
-NOVEDADES DE LA 1.1.8
----------------------------------------------------------
-
-- El juego abre al instante: mientras se ve la intro, el Counter-Strike carga por detrás minimizado
-  y en silencio. Al apretar ENTER se pasa directo al juego, sin esperas, también en PCs flojas.
-- La intro aparece apenas se abre el acceso directo y el tema pesa menos.
-
----------------------------------------------------------
 NOVEDADES DE LA 1.1.7
 ---------------------------------------------------------
 
-- Intro de ARGENTUM a 60 cuadros por segundo y sincronizada con la pantalla (Direct3D con vsync):
-  fluida y sin tirones, también en PCs con pocos recursos.
-- TAB muestra las novedades de la versión en cualquier momento de la intro.
-- Ayudas en pantalla (TAB, M, ENTER) y pasaje suave al juego.
+INTRO DE ARGENTUM
+- Intro en pantalla completa con el logo dibujado con luz, las Malvinas, la bandera argentina
+  flameando y el tema de ARGENTUM. Optimizada para PCs con pocos recursos y sincronizada con la pantalla.
+- TAB: novedades · M: silenciar · ENTER, ESPACIO o clic: jugar.
+- Se apaga desde el menú H > "Visión, velocímetro y FPS" > "Intro de ARGENTUM" (cl_intro 0).
+
+EL JUEGO ABRE AL INSTANTE
+- Mientras se ve la intro, el Counter-Strike ya carga por detrás, minimizado y en silencio.
+  Al apretar ENTER se entra directo, sin esperas.
+
+DISCORD
+- La tarjeta de Discord muestra la versión del cliente, tu nick y tu estado
+  (en línea o ausente: se pone en ausente solo si no tocás la PC un rato).
+- Se configura desde el menú H > "Discord" o por consola: cl_discord_nick 1/0 y
+  cl_discord_estado 0 (automático), 1 (en línea), 2 (ausente), 3 (no mostrar).
 
 ---------------------------------------------------------
 NOVEDADES DE LA 1.1.6
@@ -166,8 +169,7 @@ LO QUE YA TRAÍA ARGENTUM CLIENT
 ---------------------------------------------------------
 HISTORIAL
 ---------------------------------------------------------
-1.1.8   El juego abre al instante (carga detrás de la intro).
-1.1.7   Intro a 60 fps fluida y novedades con TAB.
+1.1.7   Intro de ARGENTUM, el juego abre al instante y Discord con nick, estado y versión.
 1.1.6   Intro arreglada y pasaje suave al juego.
 1.1.5   Intro de ARGENTUM con actualización en vivo.
 1.1.4   Sensibilidad, F10, nombre, avatares, graffiti, servidores y actualizador.

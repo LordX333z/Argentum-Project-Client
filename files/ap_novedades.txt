@@ -1,13 +1,16 @@
-﻿¡Bienvenido a ARGENTUM Client 1.1.8!
+﻿¡Bienvenido a ARGENTUM Client 1.1.7!
 
 EL JUEGO ABRE AL INSTANTE
 • Mientras mirás la intro, el Counter-Strike ya carga por detrás,
-   minimizado y en silencio. Cuando apretás ENTER, entrás directo:
-   sin esperar, también en PCs con pocos recursos.
-• La intro abre apenas hacés clic en el acceso directo.
+   minimizado y en silencio. Apretás ENTER y entrás directo.
+• Intro optimizada para PCs con pocos recursos.
+
+DISCORD
+• Tu tarjeta de Discord muestra la versión del cliente, tu nick
+   y tu estado (en línea o ausente).
+• Se configura desde el menú H > "Discord".
 
 INTRO DE ARGENTUM
-• 60 cuadros por segundo, fluida y sincronizada con la pantalla.
 • TAB: novedades · M: silenciar · ENTER, ESPACIO o clic: jugar.
 • Se apaga desde el menú H > "Intro de ARGENTUM" (cl_intro 0).
 

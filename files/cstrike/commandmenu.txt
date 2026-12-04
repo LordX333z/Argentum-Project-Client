@@ -231,3 +231,12 @@
 		"2" "Desactivar intro"	"cl_intro 0"
 	}
 }
+"9" "Discord"
+{
+	"1" "Mostrar mi nick"	"cl_discord_nick 1"
+	"2" "Ocultar mi nick"	"cl_discord_nick 0"
+	"3" "Estado: automatico"	"cl_discord_estado 0"
+	"4" "Estado: en linea"	"cl_discord_estado 1"
+	"5" "Estado: ausente"	"cl_discord_estado 2"
+	"6" "Estado: no mostrar"	"cl_discord_estado 3"
+}
