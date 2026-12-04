@@ -5,7 +5,7 @@ INTRO DE ARGENTUM
    fluida y sin tirones, también en PCs con pocos recursos.
 • TAB: ver las novedades en cualquier momento.
 • M: silenciar · ENTER, ESPACIO o clic: jugar.
-• Pasaje suave al juego: fundido a negro y entrás directo al CS.
+• Arranque al instante y el juego empieza a cargar apenas apretás ENTER.
 • Se apaga desde el menú H > "Intro de ARGENTUM" (cl_intro 0).
 
 IMPORTANTE
