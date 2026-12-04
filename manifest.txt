@@ -1,5 +1,5 @@
 ARGENTUM-UPDATE 1
-version=1.1.11
+version=1.1.12
 label=1.1.8
 base=https://raw.githubusercontent.com/LordX333z/Argentum-Project-Client/main/files/
 [notes]
@@ -14,7 +14,7 @@ ARREGLOS
 
 DISCORD
 • Ahora arriba va tu estado (🟢 En línea / 🌙 Ausente) y abajo, al final,
-   ARGENTUM Project con la versión del cliente.
+   "Nick: tu nombre · versión · ARGENTUM Project".
 • Se configura desde el menú H > "Discord".
 
 INTRO DE ARGENTUM
@@ -29,11 +29,11 @@ del Discord de ARGENTUM Project: https://discord.gg/AzNaeWf37P
 EL CLIENTE ES 100% GRATIS. No se vende y nadie lo patrocina.
 [files]
 d432480d3d025061ddc0fd9affeb6a5c2443a3e8bc97e14724339a80b54e3452 1167360 ArgentumLauncher.exe
-1399546dafccbbd84b0932385b9af12ea4e0d368e3f3fb9066992bb7fcc275cf 11968 CHANGELOG_ARGENTUM_CLIENT.txt
+0d1df7caa515c28db43863382a7588f2f58b27a68475e4a637cec0b346ce0748 11974 CHANGELOG_ARGENTUM_CLIENT.txt
 7f6429e2c595497b2f6171611aa1f2a593e3f713f8c3d42bae44d2cd087a8d08 7 ap_label.txt
-21ef11665b124c2aadc1125203bcc13316da27b46bb4bcb86a8fe43b7d590a45 929 ap_novedades.txt
+ce380f143e50e2146bbdd2ec131b9bcb403ee139451376bf1c7f042e517121e4 934 ap_novedades.txt
 97f07f1be6be1ec9497fdd7264b3394d886ad80f6300e759007a2240f3b63e2f 1824256 cstrike/cl_dlls/client.dll
 2152785c1b1430b0ccff0200df81e4e6f010a4192d32d3c44447c59a7ae78a5f 6680 cstrike/commandmenu.txt
 c61e3ef1fce4b6161725b4f7ff42639c5571e637ca5bc5f1b3865cb7b12a3264 5912456 intro/intro.mp4
 e26bc63d3e013f70fc3da717f2e79bd56e1acec605887cd9be30b1a4abeabf26 3562744 intro/intro_music.mp3
-e3bb3bec102f7f3e63def3c663569fcb0b34be7c9896e24b52b3ae69c90b58bc 77824 libdiscord_orig.dll
+c4016d8dde9a86a787b253abe0e8f7b71f1ad44ebf332d2e98b35b14c65fa487 77824 libdiscord_orig.dll

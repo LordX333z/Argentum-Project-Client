@@ -9,7 +9,7 @@ ARREGLOS
 
 DISCORD
 • Ahora arriba va tu estado (🟢 En línea / 🌙 Ausente) y abajo, al final,
-   ARGENTUM Project con la versión del cliente.
+   "Nick: tu nombre · versión · ARGENTUM Project".
 • Se configura desde el menú H > "Discord".
 
 INTRO DE ARGENTUM

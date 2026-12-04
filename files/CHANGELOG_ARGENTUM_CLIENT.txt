@@ -20,7 +20,7 @@ ARREGLOS
 - Intro nítida en Full HD, también en pantallas con escala de Windows (125%, 150%).
 
 DISCORD
-- Arriba va tu estado (🟢 En línea / 🌙 Ausente) y abajo, al final, ARGENTUM Project con la versión.
+- Arriba va tu estado (🟢 En línea / 🌙 Ausente) y abajo "Nick: tu nombre · versión · ARGENTUM Project".
 
 ---------------------------------------------------------
 NOVEDADES DE LA 1.1.7
