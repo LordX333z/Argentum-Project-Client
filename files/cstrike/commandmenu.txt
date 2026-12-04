@@ -225,4 +225,9 @@
 		"4" "Arriba a la derecha"	"hud_fpsping_pos 1"
 		"5" "Arriba a la izquierda"	"hud_fpsping_pos 2"
 	}
+	"4" "Intro de ARGENTUM"
+	{
+		"1" "Activar intro"	"cl_intro 1"
+		"2" "Desactivar intro"	"cl_intro 0"
+	}
 }

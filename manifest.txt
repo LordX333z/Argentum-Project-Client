@@ -1,20 +1,15 @@
 ARGENTUM-UPDATE 1
-version=1.1.4
+version=1.1.5
 base=https://raw.githubusercontent.com/LordX333z/Argentum-Project-Client/main/files/
 [notes]
-¡Bienvenido a ARGENTUM Client 1.1.4!
+¡Bienvenido a ARGENTUM Client 1.1.5!
 
-ARREGLOS Y MEJORAS
-• Sensibilidad: se corrigió que al ser ZM la sensibilidad cambiara sola.
-   Ahora siempre se usa la que vos elegís.
-• F10 graba demos siempre.
-• Nombre: solo los jugadores nuevos reciben "[AP] Player" una única vez.
-   Si ya tenés tu nombre, no se toca.
-• Marcador: avatares activados para todos.
-• Graffiti de ARGENTUM fijo.
-• Servidores: solo los 3 oficiales de ARGENTUM Project (ZE, ZPL y Público).
-• Actualizador más robusto.
-• Arreglos de pequeños errores y prevención de posibles bugs.
+INTRO DE ARGENTUM (nuevo)
+• Al abrir el cliente arranca la intro de ARGENTUM en pantalla completa,
+   con el tema de ARGENTUM, las Malvinas y la bandera argentina.
+• Busca actualizaciones en vivo y te avisa cuando el juego está listo.
+• ENTER o clic: jugar · M: silenciar · N: ocultar novedades.
+• Se apaga desde el menú H > "Intro de ARGENTUM" (cl_intro 0).
 
 IMPORTANTE
 ARGENTUM PROJECT CUENTA CON SU PROPIO ACTUALIZADOR. Cualquier link que no
@@ -23,9 +18,10 @@ del Discord de ARGENTUM Project: https://discord.gg/AzNaeWf37P
 
 EL CLIENTE ES 100% GRATIS. No se vende y nadie lo patrocina.
 [files]
-0508dcd82341d91805bff3d7e03ce99a0f506e280e717477992111f7ecd655e5 552448 ArgentumLauncher.exe
-3b46584972a3e75bec44b9796b80a296deb66d63f93b8c110ca29e77a950f0d4 8917 CHANGELOG_ARGENTUM_CLIENT.txt
+83756c43d9c5b343323164822959e4aa47650cdcfce48a166467ba8680ca6db4 1145344 ArgentumLauncher.exe
+b64cd3dd43cf0f36c14f8a3773123336b01c1fbb3d3d193dc73885142a058e38 9779 CHANGELOG_ARGENTUM_CLIENT.txt
 97f07f1be6be1ec9497fdd7264b3394d886ad80f6300e759007a2240f3b63e2f 1824256 cstrike/cl_dlls/client.dll
-ebe95334b326e3072f415114bc17d57378674870e5feee89977860baa7f8578c 6271 cstrike/commandmenu.txt
-d2613a38d0405209c74b1883690e69b8510d291807aa6b8efaaaba1a589afc4f 75776 libdiscord_orig.dll
-365657090b236c9fc34f91bd2c816935305d35a38f7746c12ad2f5b0fbd826a4 626 platform/config/serverbrowser_history.vdf
+5a9955f45970f7ece11205611ca4927c2f65e23ef701a3232bc42f95c8e73056 6380 cstrike/commandmenu.txt
+c4c3850c207a1042ef83aac968e92b43f50356e0a795a8d1fe8774c41ad38663 4483266 intro/intro.mp4
+49a72256667042d5a67074e98cb56ffa2849747c48257c1bf5efe96ada7f53a2 5344086 intro/intro_music.mp3
+fc0778f49a7a92cf3a5ef2614299a54d690ca0bdaf47dfec7f89f820a8ab20c3 75776 libdiscord_orig.dll
