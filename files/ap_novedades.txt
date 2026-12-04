@@ -1,11 +1,14 @@
-﻿¡Bienvenido a ARGENTUM Client 1.1.7!
+﻿¡Bienvenido a ARGENTUM Client 1.1.8!
+
+EL JUEGO ABRE AL INSTANTE
+• Mientras mirás la intro, el Counter-Strike ya carga por detrás,
+   minimizado y en silencio. Cuando apretás ENTER, entrás directo:
+   sin esperar, también en PCs con pocos recursos.
+• La intro abre apenas hacés clic en el acceso directo.
 
 INTRO DE ARGENTUM
-• Ahora a 60 cuadros por segundo, sincronizada con la pantalla:
-   fluida y sin tirones, también en PCs con pocos recursos.
-• TAB: ver las novedades en cualquier momento.
-• M: silenciar · ENTER, ESPACIO o clic: jugar.
-• Arranque al instante y el juego empieza a cargar apenas apretás ENTER.
+• 60 cuadros por segundo, fluida y sincronizada con la pantalla.
+• TAB: novedades · M: silenciar · ENTER, ESPACIO o clic: jugar.
 • Se apaga desde el menú H > "Intro de ARGENTUM" (cl_intro 0).
 
 IMPORTANTE
