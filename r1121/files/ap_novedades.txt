@@ -19,6 +19,7 @@ ARREGLOS
 • HUD y mira RGB: respetan lo que elegís en Opciones o en consola;
    ya no se apagan solas al cambiar de mapa ni al tocar Aceptar.
 • Chat de la HUD Moderna: ya no parpadea al entrar a otros servidores.
+• Marcador: los jugadores sin avatar ya no salen con "?", muestran el de ARGENTUM.
 
 IMPORTANTE
 ARGENTUM PROJECT CUENTA CON SU PROPIO ACTUALIZADOR. Cualquier link que no

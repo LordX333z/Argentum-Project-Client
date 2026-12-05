@@ -32,6 +32,7 @@ ARREGLOS
 - Sensibilidad con FOV alto (por ejemplo 150): se ajusta sola para no sentirse más rápida.
 - HUD y mira RGB: respetan lo que elegís en Opciones o en consola; ya no se apagan solas al cambiar de mapa ni al tocar Aceptar.
 - Chat de la HUD Moderna: ya no parpadea al entrar a otros servidores.
+- Marcador: los jugadores sin avatar ya no salen con "?", muestran el de ARGENTUM.
   Con FOV 90 no cambia nada, y el FOV que pone el servidor (por ejemplo al ser ZM) no influye.
 
 ---------------------------------------------------------
