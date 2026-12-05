@@ -30,7 +30,7 @@ ARREGLOS
 - Sensibilidad con mira (AWP, Scout, rifles con zoom): ahora siempre como en el CS original a FOV 90,
   en el primer y en el segundo zoom (antes, con m_customaccel 0, el zoom no bajaba la sensibilidad).
 - Sensibilidad con FOV alto (por ejemplo 150): se ajusta sola para no sentirse más rápida.
-- HUD y mira RGB: ya no se apagan al cambiar de mapa o de servidor.
+- HUD y mira RGB: respetan lo que elegís en Opciones o en consola; ya no se apagan solas al cambiar de mapa ni al tocar Aceptar.
 - Chat de la HUD Moderna: ya no parpadea al entrar a otros servidores.
   Con FOV 90 no cambia nada, y el FOV que pone el servidor (por ejemplo al ser ZM) no influye.
 
