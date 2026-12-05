@@ -12,6 +12,11 @@ OPCIONES
 • Slider de campo de visión (FOV) en Opciones > Video.
 • El botón Aplicar ahora se activa al cambiar estas opciones.
 
+ARREGLOS
+• Sensibilidad con mira (AWP, Scout, etc.) igual que en el CS original,
+   aunque cambies el FOV.
+• Novedades más grandes y fáciles de leer en cualquier resolución.
+
 IMPORTANTE
 ARGENTUM PROJECT CUENTA CON SU PROPIO ACTUALIZADOR. Cualquier link que no
 esté verificado es ESTAFA, SCAM o MALWARE. Guiate siempre por el link oficial

@@ -1,7 +1,7 @@
 ARGENTUM-UPDATE 1
-version=1.1.14
+version=1.1.15
 label=1.1.9
-base=https://raw.githubusercontent.com/LordX333z/Argentum-Project-Client/main/r1114/files/
+base=https://raw.githubusercontent.com/LordX333z/Argentum-Project-Client/main/r1115/files/
 [notes]
 ¡Bienvenido a ARGENTUM Client 1.1.9!
 
@@ -17,6 +17,11 @@ OPCIONES
 • Slider de campo de visión (FOV) en Opciones > Video.
 • El botón Aplicar ahora se activa al cambiar estas opciones.
 
+ARREGLOS
+• Sensibilidad con mira (AWP, Scout, etc.) igual que en el CS original,
+   aunque cambies el FOV.
+• Novedades más grandes y fáciles de leer en cualquier resolución.
+
 IMPORTANTE
 ARGENTUM PROJECT CUENTA CON SU PROPIO ACTUALIZADOR. Cualquier link que no
 esté verificado es ESTAFA, SCAM o MALWARE. Guiate siempre por el link oficial
@@ -24,12 +29,12 @@ del Discord de ARGENTUM Project: https://discord.gg/AzNaeWf37P
 
 EL CLIENTE ES 100% GRATIS. No se vende y nadie lo patrocina.
 [files]
-ec2af814ca999ba2e256cdd4803ac5e44f7167dc686b6594cdce5c470e7467d1 1167872 ArgentumLauncher.exe
-25c205faf07243eee62e7cbf07cdd280894a535ad57016464b7ca777de6bf223 12890 CHANGELOG_ARGENTUM_CLIENT.txt
+b7be4c48b48dc2fc28eaeed3c1bc08dd216c42fd270f8737810987773845df8b 1168384 ArgentumLauncher.exe
+14be74df7166e8ad7809df4effb3aabee69c6d51323e71f66cb1edd98b967d53 13099 CHANGELOG_ARGENTUM_CLIENT.txt
 722b76873f8b444abdbccc3ed0903bbc5ade4e494e101d0e6f17fc20a1d2bc01 7 ap_label.txt
-d6a532d0c405d8ee75e4ec2f1d9c39c95b36ed1c46098252288ab3a9da4a50ba 864 ap_novedades.txt
+6e3fac4a0d6eba1101f8856d3610b72937cc6df117849c16dfe3a4e070739b84 1046 ap_novedades.txt
 b46d84b324bc295ee59648a1aa38b03f6ba750c10e4169c99567a3c4dbcca076 76288 cstrike/cl_dlls/arghud.dll
-1ccd2326e573e6b08e8a65cfab7cbbb90bf861cb908d048d7812d26b057ad837 1824256 cstrike/cl_dlls/client.dll
+f9a4ea9fe1695e7e5cedb353d83c58bc5c7f51ffd84e41faf2cf5b60852ad78e 1824256 cstrike/cl_dlls/client.dll
 2152785c1b1430b0ccff0200df81e4e6f010a4192d32d3c44447c59a7ae78a5f 6680 cstrike/commandmenu.txt
 8a0c2ca6334d6e58c72be3762b93583e5b4c195ed60ecd2d7704b6ca52d2c2fb 97964 cstrike/gfx/arghud/char_bg.tga
 debf8f60b57b208f58fd21f567654bf0c5e4ffcb6a07abeaa13a12fa6175bc40 1580 cstrike/gfx/arghud/dollar.tga
@@ -84,5 +89,5 @@ a8cf26997f070c694061f221990f00b9bde874a4bf30cb2b6cd9b7a1375eea6d 30644 cstrike/g
 c61e3ef1fce4b6161725b4f7ff42639c5571e637ca5bc5f1b3865cb7b12a3264 5912456 intro/intro.mp4
 e26bc63d3e013f70fc3da717f2e79bd56e1acec605887cd9be30b1a4abeabf26 3562744 intro/intro_music.mp3
 c4016d8dde9a86a787b253abe0e8f7b71f1ad44ebf332d2e98b35b14c65fa487 77824 libdiscord_orig.dll
-e0f4dda97dc05cfbb79e396210ab049d56d6574c8de4294ff28aa33b0ab80e2b 1991168 valve/cl_dlls/GameUI.dll
+d2254d9396c79856c9e9993afd42b8fc69464d86f74ec729fe3783c2aeacfa3c 1991168 valve/cl_dlls/GameUI.dll
 52b1e5a94380872040424d7c95c5441deb14a898647ff09d5f1ce23ec0df0a97 7530 valve/resource/OptionsSubVideo.res

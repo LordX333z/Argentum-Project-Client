@@ -26,6 +26,10 @@ OPCIONES
 - Opciones > Video: slider de campo de visión (FOV).
 - El botón Aplicar se activa al cambiar estas opciones.
 
+ARREGLOS
+- Sensibilidad con mira (AWP, Scout, Krieg, etc.) igual que en el CS original, aunque cambies el FOV.
+- La ventana de novedades se lee mejor: letra más grande y gruesa en cualquier resolución.
+
 ---------------------------------------------------------
 NOVEDADES DE LA 1.1.8
 ---------------------------------------------------------
