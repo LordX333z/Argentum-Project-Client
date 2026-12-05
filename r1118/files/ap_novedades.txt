@@ -16,6 +16,8 @@ ARREGLOS
 • Sensibilidad con mira (AWP, Scout, rifles con zoom): ahora siempre
    como en el CS original a FOV 90, en el primer y en el segundo zoom.
 • Sensibilidad con FOV alto: se ajusta sola para no sentirse más rápida.
+• HUD y mira RGB: ya no se apagan al cambiar de mapa o de servidor.
+• Chat de la HUD Moderna: ya no parpadea al entrar a otros servidores.
 
 IMPORTANTE
 ARGENTUM PROJECT CUENTA CON SU PROPIO ACTUALIZADOR. Cualquier link que no

@@ -1,7 +1,7 @@
 ARGENTUM-UPDATE 1
-version=1.1.17
+version=1.1.18
 label=1.1.9
-base=https://raw.githubusercontent.com/LordX333z/Argentum-Project-Client/main/r1117/files/
+base=https://raw.githubusercontent.com/LordX333z/Argentum-Project-Client/main/r1118/files/
 [notes]
 ¡Bienvenido a ARGENTUM Client 1.1.9!
 
@@ -21,6 +21,8 @@ ARREGLOS
 • Sensibilidad con mira (AWP, Scout, rifles con zoom): ahora siempre
    como en el CS original a FOV 90, en el primer y en el segundo zoom.
 • Sensibilidad con FOV alto: se ajusta sola para no sentirse más rápida.
+• HUD y mira RGB: ya no se apagan al cambiar de mapa o de servidor.
+• Chat de la HUD Moderna: ya no parpadea al entrar a otros servidores.
 
 IMPORTANTE
 ARGENTUM PROJECT CUENTA CON SU PROPIO ACTUALIZADOR. Cualquier link que no
@@ -30,10 +32,10 @@ del Discord de ARGENTUM Project: https://discord.gg/AzNaeWf37P
 EL CLIENTE ES 100% GRATIS. No se vende y nadie lo patrocina.
 [files]
 c116ad016de29eb9c6798777c64fb5eba50e80bb58de99b97edb69b50a01410a 1167872 ArgentumLauncher.exe
-acfb5e352c98a484e98d86ed0d3ef477a1c90d0b90b6adb511dbc31cd1dd4667 13297 CHANGELOG_ARGENTUM_CLIENT.txt
+9562bd70b07eebe818ecfbf20c29a14fe65d5b6fc1d9d312d71d0f28c474e786 13438 CHANGELOG_ARGENTUM_CLIENT.txt
 722b76873f8b444abdbccc3ed0903bbc5ade4e494e101d0e6f17fc20a1d2bc01 7 ap_label.txt
-0259ef5f2d8c0a700395529445ae6d977caf8063ace6a3c69f47ca35765437fc 1093 ap_novedades.txt
-b46d84b324bc295ee59648a1aa38b03f6ba750c10e4169c99567a3c4dbcca076 76288 cstrike/cl_dlls/arghud.dll
+0578d127556406aa1005dd627d2e49dc63387181e763179aec48990c24d7303c 1236 ap_novedades.txt
+7ec96c4d1666d6722286da82a297fb054b2781b80a296734dee757c2d0023172 76800 cstrike/cl_dlls/arghud.dll
 9b73251955c37c73dbd397a5c913d0553fe449f4ff634159b6f2516c3160fd2c 1824256 cstrike/cl_dlls/client.dll
 2152785c1b1430b0ccff0200df81e4e6f010a4192d32d3c44447c59a7ae78a5f 6680 cstrike/commandmenu.txt
 8a0c2ca6334d6e58c72be3762b93583e5b4c195ed60ecd2d7704b6ca52d2c2fb 97964 cstrike/gfx/arghud/char_bg.tga
@@ -88,6 +90,6 @@ a8cf26997f070c694061f221990f00b9bde874a4bf30cb2b6cd9b7a1375eea6d 30644 cstrike/g
 7a2564eb5ce8722ec3f5091d8648976a4a3c351e351b4ba81704a46a732de956 4146 cstrike/resource/OptionsSubHudMiscPage.res
 c61e3ef1fce4b6161725b4f7ff42639c5571e637ca5bc5f1b3865cb7b12a3264 5912456 intro/intro.mp4
 e26bc63d3e013f70fc3da717f2e79bd56e1acec605887cd9be30b1a4abeabf26 3562744 intro/intro_music.mp3
-c4016d8dde9a86a787b253abe0e8f7b71f1ad44ebf332d2e98b35b14c65fa487 77824 libdiscord_orig.dll
+b9ccdde9e840d1032e6f2118ac159fedad3f89863340b9aa69a3f943b573a857 96256 libdiscord_orig.dll
 d2254d9396c79856c9e9993afd42b8fc69464d86f74ec729fe3783c2aeacfa3c 1991168 valve/cl_dlls/GameUI.dll
 52b1e5a94380872040424d7c95c5441deb14a898647ff09d5f1ce23ec0df0a97 7530 valve/resource/OptionsSubVideo.res
