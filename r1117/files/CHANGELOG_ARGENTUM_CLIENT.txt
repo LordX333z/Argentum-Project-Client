@@ -27,10 +27,10 @@ OPCIONES
 - El botón Aplicar se activa al cambiar estas opciones.
 
 ARREGLOS
-- Sensibilidad con FOV alto (por ejemplo 150): se ajusta sola según tu FOV para no sentirse más rápida.
+- Sensibilidad con mira (AWP, Scout, rifles con zoom): ahora siempre como en el CS original a FOV 90,
+  en el primer y en el segundo zoom (antes, con m_customaccel 0, el zoom no bajaba la sensibilidad).
+- Sensibilidad con FOV alto (por ejemplo 150): se ajusta sola para no sentirse más rápida.
   Con FOV 90 no cambia nada, y el FOV que pone el servidor (por ejemplo al ser ZM) no influye.
-- Sensibilidad con mira (AWP, Scout, rifles con zoom) igual que en el CS original.
-- La ventana de novedades (TAB) muestra todo el texto completo y se lee bien en cualquier resolución.
 
 ---------------------------------------------------------
 NOVEDADES DE LA 1.1.8

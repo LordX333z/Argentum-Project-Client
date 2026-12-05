@@ -1,7 +1,7 @@
 ARGENTUM-UPDATE 1
-version=1.1.16
+version=1.1.17
 label=1.1.9
-base=https://raw.githubusercontent.com/LordX333z/Argentum-Project-Client/main/r1116/files/
+base=https://raw.githubusercontent.com/LordX333z/Argentum-Project-Client/main/r1117/files/
 [notes]
 ¡Bienvenido a ARGENTUM Client 1.1.9!
 
@@ -18,10 +18,9 @@ OPCIONES
 • El botón Aplicar ahora se activa al cambiar estas opciones.
 
 ARREGLOS
-• Sensibilidad con FOV alto (por ejemplo 150): ya no se siente más rápida,
-   se ajusta sola según tu FOV. Con FOV 90 no cambia nada.
-• Sensibilidad con mira (AWP, Scout, rifles con zoom) igual que en el CS original.
-• Novedades completas y fáciles de leer en cualquier resolución.
+• Sensibilidad con mira (AWP, Scout, rifles con zoom): ahora siempre
+   como en el CS original a FOV 90, en el primer y en el segundo zoom.
+• Sensibilidad con FOV alto: se ajusta sola para no sentirse más rápida.
 
 IMPORTANTE
 ARGENTUM PROJECT CUENTA CON SU PROPIO ACTUALIZADOR. Cualquier link que no
@@ -30,12 +29,12 @@ del Discord de ARGENTUM Project: https://discord.gg/AzNaeWf37P
 
 EL CLIENTE ES 100% GRATIS. No se vende y nadie lo patrocina.
 [files]
-1cce3d1631bb162ec21349101ca20b5e933b9f604b625e65fae0cff961afb99b 1169408 ArgentumLauncher.exe
-3da6ccc96f80531caece133e6f5cbb35e63732d2e2bbcce9073b6761ee94bfc9 13294 CHANGELOG_ARGENTUM_CLIENT.txt
+c116ad016de29eb9c6798777c64fb5eba50e80bb58de99b97edb69b50a01410a 1167872 ArgentumLauncher.exe
+acfb5e352c98a484e98d86ed0d3ef477a1c90d0b90b6adb511dbc31cd1dd4667 13297 CHANGELOG_ARGENTUM_CLIENT.txt
 722b76873f8b444abdbccc3ed0903bbc5ade4e494e101d0e6f17fc20a1d2bc01 7 ap_label.txt
-6e778a0133d64326d66df7f690a099a0bfc09048bec62f8d6c925ffc9b30a665 1167 ap_novedades.txt
+0259ef5f2d8c0a700395529445ae6d977caf8063ace6a3c69f47ca35765437fc 1093 ap_novedades.txt
 b46d84b324bc295ee59648a1aa38b03f6ba750c10e4169c99567a3c4dbcca076 76288 cstrike/cl_dlls/arghud.dll
-9c072f0210979be50854e9f74321ef187f4b374a11814c9222eec32b2418a2d9 1824256 cstrike/cl_dlls/client.dll
+9b73251955c37c73dbd397a5c913d0553fe449f4ff634159b6f2516c3160fd2c 1824256 cstrike/cl_dlls/client.dll
 2152785c1b1430b0ccff0200df81e4e6f010a4192d32d3c44447c59a7ae78a5f 6680 cstrike/commandmenu.txt
 8a0c2ca6334d6e58c72be3762b93583e5b4c195ed60ecd2d7704b6ca52d2c2fb 97964 cstrike/gfx/arghud/char_bg.tga
 debf8f60b57b208f58fd21f567654bf0c5e4ffcb6a07abeaa13a12fa6175bc40 1580 cstrike/gfx/arghud/dollar.tga

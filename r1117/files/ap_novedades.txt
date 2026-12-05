@@ -13,10 +13,9 @@ OPCIONES
 • El botón Aplicar ahora se activa al cambiar estas opciones.
 
 ARREGLOS
-• Sensibilidad con FOV alto (por ejemplo 150): ya no se siente más rápida,
-   se ajusta sola según tu FOV. Con FOV 90 no cambia nada.
-• Sensibilidad con mira (AWP, Scout, rifles con zoom) igual que en el CS original.
-• Novedades completas y fáciles de leer en cualquier resolución.
+• Sensibilidad con mira (AWP, Scout, rifles con zoom): ahora siempre
+   como en el CS original a FOV 90, en el primer y en el segundo zoom.
+• Sensibilidad con FOV alto: se ajusta sola para no sentirse más rápida.
 
 IMPORTANTE
 ARGENTUM PROJECT CUENTA CON SU PROPIO ACTUALIZADOR. Cualquier link que no
