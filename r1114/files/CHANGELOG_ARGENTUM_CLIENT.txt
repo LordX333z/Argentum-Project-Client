@@ -1,13 +1,30 @@
 ﻿¡BIENVENIDO A ARGENTUM CLIENT!
 Argentum Project - por Lord X
 =========================================================
-Versión actual: 1.1.8 (Alpha)
+Versión actual: 1.1.9 (Alpha)
 Desarrollo total: aproximadamente 2 semanas, en ratos libres.
 Es una versión Alpha: va a seguir recibiendo cambios y mejoras.
 =========================================================
 
 ¡Hola y gracias por jugar! ARGENTUM Client es una versión de GoldClient adaptada y personalizada para
 la comunidad de ARGENTUM Project. Acá te contamos, bien explicado y sin vueltas, qué trae esta versión.
+
+---------------------------------------------------------
+NOVEDADES DE LA 1.1.9
+---------------------------------------------------------
+
+HUD MODERNA (nuevo)
+- Opciones > HUD > Extras: lista para elegir HUD Default o HUD Moderna (hud_radar_csnz 0/1).
+- HUD Moderna: paneles de vida, chaleco, dinero y armas, iconos de armas, aviso al agarrar un arma,
+  radar nuevo, reloj y velocímetro con la misma fuente (hud_moderna_escala para el tamaño).
+- Chat nuevo (hud_moderna_chat 1; 0 = chat clásico): Y = todos, U = equipo, historial de
+  200 mensajes con RePág / AvPág y flechas.
+- Con HUD Default todo lo moderno queda desactivado.
+
+OPCIONES
+- Opciones > HUD > Extras: casillas y velocidad para HUD RGB y mira RGB.
+- Opciones > Video: slider de campo de visión (FOV).
+- El botón Aplicar se activa al cambiar estas opciones.
 
 ---------------------------------------------------------
 NOVEDADES DE LA 1.1.8
@@ -181,6 +198,7 @@ LO QUE YA TRAÍA ARGENTUM CLIENT
 ---------------------------------------------------------
 HISTORIAL
 ---------------------------------------------------------
+1.1.9   HUD Moderna, chat nuevo, opciones de RGB y FOV con Aplicar.
 1.1.8   Juego nítido (sin borroso), intro Full HD y Discord con el estado arriba.
 1.1.7   Intro de ARGENTUM y Discord con nick, estado y versión.
 1.1.6   Intro arreglada y pasaje suave al juego.

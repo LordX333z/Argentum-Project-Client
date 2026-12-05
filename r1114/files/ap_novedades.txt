@@ -1,0 +1,20 @@
+﻿¡Bienvenido a ARGENTUM Client 1.1.9!
+
+HUD MODERNA (nuevo)
+• Opciones > HUD > Extras: elegí entre HUD Default y HUD Moderna.
+• HUD Moderna: paneles nuevos de vida, chaleco, dinero y armas,
+   radar nuevo, reloj y velocímetro con la misma fuente.
+• Chat nuevo: Y = todos, U = equipo, con historial de 200 mensajes
+   (RePág / AvPág y flechas para subir y bajar).
+
+OPCIONES
+• HUD y mira RGB con casillas y velocidad desde Opciones > HUD.
+• Slider de campo de visión (FOV) en Opciones > Video.
+• El botón Aplicar ahora se activa al cambiar estas opciones.
+
+IMPORTANTE
+ARGENTUM PROJECT CUENTA CON SU PROPIO ACTUALIZADOR. Cualquier link que no
+esté verificado es ESTAFA, SCAM o MALWARE. Guiate siempre por el link oficial
+del Discord de ARGENTUM Project: https://discord.gg/AzNaeWf37P
+
+EL CLIENTE ES 100% GRATIS. No se vende y nadie lo patrocina.

@@ -1,25 +1,21 @@
 ARGENTUM-UPDATE 1
-version=1.1.13
-label=1.1.8
-base=https://raw.githubusercontent.com/LordX333z/Argentum-Project-Client/main/r1113/files/
+version=1.1.14
+label=1.1.9
+base=https://raw.githubusercontent.com/LordX333z/Argentum-Project-Client/main/r1114/files/
 [notes]
-¡Bienvenido a ARGENTUM Client 1.1.8!
+¡Bienvenido a ARGENTUM Client 1.1.9!
 
-ARREGLOS
-• El juego ya no se ve borroso ni nublado, y la resolución no se
-   cambia más al salir de la intro: el CS abre normal, igual que
-   abriéndolo directo.
-• Intro nítida en Full HD, también en pantallas con escala de Windows
-   (125%, 150%).
+HUD MODERNA (nuevo)
+• Opciones > HUD > Extras: elegí entre HUD Default y HUD Moderna.
+• HUD Moderna: paneles nuevos de vida, chaleco, dinero y armas,
+   radar nuevo, reloj y velocímetro con la misma fuente.
+• Chat nuevo: Y = todos, U = equipo, con historial de 200 mensajes
+   (RePág / AvPág y flechas para subir y bajar).
 
-DISCORD
-• Ahora arriba va tu estado (🟢 En línea / 🌙 Ausente) y abajo, al final,
-   "Nick: tu nombre · versión · ARGENTUM Project".
-• Se configura desde el menú H > "Discord".
-
-INTRO DE ARGENTUM
-• TAB: novedades · M: silenciar · ENTER, ESPACIO o clic: jugar.
-• Se apaga desde el menú H > "Intro de ARGENTUM" (cl_intro 0).
+OPCIONES
+• HUD y mira RGB con casillas y velocidad desde Opciones > HUD.
+• Slider de campo de visión (FOV) en Opciones > Video.
+• El botón Aplicar ahora se activa al cambiar estas opciones.
 
 IMPORTANTE
 ARGENTUM PROJECT CUENTA CON SU PROPIO ACTUALIZADOR. Cualquier link que no
@@ -29,11 +25,64 @@ del Discord de ARGENTUM Project: https://discord.gg/AzNaeWf37P
 EL CLIENTE ES 100% GRATIS. No se vende y nadie lo patrocina.
 [files]
 ec2af814ca999ba2e256cdd4803ac5e44f7167dc686b6594cdce5c470e7467d1 1167872 ArgentumLauncher.exe
-0d1df7caa515c28db43863382a7588f2f58b27a68475e4a637cec0b346ce0748 11974 CHANGELOG_ARGENTUM_CLIENT.txt
-7f6429e2c595497b2f6171611aa1f2a593e3f713f8c3d42bae44d2cd087a8d08 7 ap_label.txt
-ce380f143e50e2146bbdd2ec131b9bcb403ee139451376bf1c7f042e517121e4 934 ap_novedades.txt
-97f07f1be6be1ec9497fdd7264b3394d886ad80f6300e759007a2240f3b63e2f 1824256 cstrike/cl_dlls/client.dll
+25c205faf07243eee62e7cbf07cdd280894a535ad57016464b7ca777de6bf223 12890 CHANGELOG_ARGENTUM_CLIENT.txt
+722b76873f8b444abdbccc3ed0903bbc5ade4e494e101d0e6f17fc20a1d2bc01 7 ap_label.txt
+d6a532d0c405d8ee75e4ec2f1d9c39c95b36ed1c46098252288ab3a9da4a50ba 864 ap_novedades.txt
+b46d84b324bc295ee59648a1aa38b03f6ba750c10e4169c99567a3c4dbcca076 76288 cstrike/cl_dlls/arghud.dll
+1ccd2326e573e6b08e8a65cfab7cbbb90bf861cb908d048d7812d26b057ad837 1824256 cstrike/cl_dlls/client.dll
 2152785c1b1430b0ccff0200df81e4e6f010a4192d32d3c44447c59a7ae78a5f 6680 cstrike/commandmenu.txt
+8a0c2ca6334d6e58c72be3762b93583e5b4c195ed60ecd2d7704b6ca52d2c2fb 97964 cstrike/gfx/arghud/char_bg.tga
+debf8f60b57b208f58fd21f567654bf0c5e4ffcb6a07abeaa13a12fa6175bc40 1580 cstrike/gfx/arghud/dollar.tga
+1c785f7b515f968fbce6e25bd10888435a84e339714ee010b1e5f009f0ba7909 21436 cstrike/gfx/arghud/dollar_bg.tga
+3acb083cbbec5c61a19ca9c1ff4d15a9595823ba27c418316e2ee1d8f936954a 4140 cstrike/gfx/arghud/icon_armor.tga
+515e849bc556af12a4127e76f6af7908c37850efac82079326ff4aff25575cde 4140 cstrike/gfx/arghud/icon_clock.tga
+40a553bc29be7e2a5c962f3137fb66a66aaacdb8914db3ef13a60d56474266ac 4140 cstrike/gfx/arghud/icon_health.tga
+8fd9f0af64cbd27f2e9414de233f74bbbdfd9434764ca6985b5d4ac6c0c634d7 15884 cstrike/gfx/arghud/num.tga
+330ebd9fa70f9f5d24219f2b1d0f9ba6f9d086db5168dda1b7230c8e0be8f905 45980 cstrike/gfx/arghud/portrait/hud_arctic.tga
+07ed6f789b0a532077aad7d64886eb0b3f0bf16b4fe4c6a34a9db97bf00ebcff 45980 cstrike/gfx/arghud/portrait/hud_gign.tga
+29dc38f6db84b4f3072f81e89dbbf23ad6536c77b4772704daabd337777eaaca 45980 cstrike/gfx/arghud/portrait/hud_gsg9.tga
+7877e80e47eba888f88f0b954bf8999073dd1887bedcc7e76eae86d52036fa54 45980 cstrike/gfx/arghud/portrait/hud_guerilla.tga
+37a9e8396c45c3fae0c5371f5885a8bc8ed298648e44c94ff2994e8ce1c66bf9 45980 cstrike/gfx/arghud/portrait/hud_leet.tga
+eeff470b0ee3f9ff72b6669bd4962d49f778ca5ef44088b2ee386c81ae0fa9d5 45980 cstrike/gfx/arghud/portrait/hud_militia.tga
+dd7a7b5fd63fce8d42a3f6f2fd83f87f590bf82b862e09793df53fdfc1b1a71d 45980 cstrike/gfx/arghud/portrait/hud_sas.tga
+6a09cb5044f224a32a1ad738be2605c996e786b8540c5ec1617cfbec8231e723 45980 cstrike/gfx/arghud/portrait/hud_spetsnaz.tga
+168b4eb841d100ca2fc0e835a230e37237b59434b1d32af9b776acb60fd0fb7a 45980 cstrike/gfx/arghud/portrait/hud_terror.tga
+186f36e9ca0fa77e3fb4d1f4cb235854bf3a55c623d328bf985f0abba7170896 45980 cstrike/gfx/arghud/portrait/hud_urban.tga
+8e0789bbdad57a19ddc805912b48f98244590a6cb7e5e59ff36c7e8aa7d575dd 262188 cstrike/gfx/arghud/radar_bg.tga
+afa3f1a58e98845f851fb8e2efcf148ffc856b291398bc698c57e1ee4312da76 1612 cstrike/gfx/arghud/slash.tga
+f3e82d8f63ed66ba902f17785b7030749c46b8b2fd91519a0d928d8f71b61130 87596 cstrike/gfx/arghud/weapon_bg.tga
+ab813fb3e1618b53c775deacc3480bd96d798018e849dc483dbdc374e15130ea 30644 cstrike/gfx/arghud/weapons/ak47.tga
+716345120566db34fe5b2a1c4b2457f1f522be278cb7eb55249bb48c4f7eeb70 30644 cstrike/gfx/arghud/weapons/aug.tga
+ebd51ee01a212c2d7d13691964144bb6202af757311a6f6e26b775172e4a6e91 30644 cstrike/gfx/arghud/weapons/awp.tga
+7041ab3f152cad0ce4a738ed14e899897cab591f46ade99d254b6847328bdc68 30644 cstrike/gfx/arghud/weapons/c4.tga
+1e4070a1e8e310879510bb15ca3d8295c06d101c2cf37c325699475d14f6f515 30644 cstrike/gfx/arghud/weapons/deserteagle.tga
+e423218c7fa73e5f1d04ce20b16a006502a0d5b068d6ace885500997aeadddb6 30644 cstrike/gfx/arghud/weapons/elites.tga
+3c871db5f80c33a257be795aeafa2ca380b55b5c0f89bb27ae3d08ac4440307f 30644 cstrike/gfx/arghud/weapons/famas.tga
+4dd08a5d5647bcce1c0466cabbbe3e303f87060440003750003117781970ce43 30644 cstrike/gfx/arghud/weapons/fiveseven.tga
+8de729d40bdade6420a9f899ff840dae4393adf8c60b79a9d4852e13cec9f3e6 30644 cstrike/gfx/arghud/weapons/flashbang.tga
+7ae0cd3e4c60614940dc99ae192b86f89fc227e3a81fb220f0658b2891a753ba 30644 cstrike/gfx/arghud/weapons/g3sg1.tga
+833a46711420423b6b66c97b264a53f23d3d5a9c011861dcc1ce50825386d351 30644 cstrike/gfx/arghud/weapons/galil.tga
+d1c010b913b2a69fd11233175daa7c3af9e5a9623fafb4c5525f5b74163db71a 30644 cstrike/gfx/arghud/weapons/glock18.tga
+dfc144b125e38d72d6ef7f8855a62f0ebf6b60e18b1aca8cc1effa737f02353b 30644 cstrike/gfx/arghud/weapons/hegrenade.tga
+92338b63774d218901e681980492d254ead1749b5f4629e75e2830bcec363899 30644 cstrike/gfx/arghud/weapons/knife.tga
+50a5cfdeaf638b8a859ae891a3c9b8f232e3bfbaa8ddecaf7b7a91bce1ceb239 30644 cstrike/gfx/arghud/weapons/m249.tga
+5e29d3e9019e843a3a99f5077f7cb76c26c0bcb0cc0ee9e847f5f573f1a76c07 30644 cstrike/gfx/arghud/weapons/m3.tga
+d4f18f1b7c171b66e9e6f1954496886fef720aec90d20841fe2ab0c44b88f04d 30644 cstrike/gfx/arghud/weapons/m4a1.tga
+15d462ea2f64a50c9e8d34117269fa9f26ab76a52ea21126ef611f359bb730b1 30644 cstrike/gfx/arghud/weapons/mac10.tga
+f9a112af1ecb76cca225a504fa7d97504300b031e338df5dd22681fe61b1c4bb 30644 cstrike/gfx/arghud/weapons/mp5.tga
+9feb6667b0db5fc1d56aedbdebf16cdf43c17cf172d78e0b195316abc6146f5b 30644 cstrike/gfx/arghud/weapons/p228.tga
+2b7af598ef4d81203f001174cf5fae096f9f9ace9abac983ca34d90ddf793789 30644 cstrike/gfx/arghud/weapons/p90.tga
+c1e9ea5b3b4574f68f64735f7bd47f5fa66e8b5f3af4671bb7b6275e0c9f6a5c 30644 cstrike/gfx/arghud/weapons/scout.tga
+8032a542c1741d3425e0a39b9e5eba32395a3fe65080d710118d0e3309ac40fa 30644 cstrike/gfx/arghud/weapons/sg550.tga
+bb041f75a6e67d23d7bebc54bf97d64844fc8ec7cd16557ac78be632afa40395 30644 cstrike/gfx/arghud/weapons/sg552.tga
+d5f49cc2fa66f5089957198412aadd9802d7f4e9fce615f12154f6cebe11e565 30644 cstrike/gfx/arghud/weapons/smokegrenade.tga
+a8cf26997f070c694061f221990f00b9bde874a4bf30cb2b6cd9b7a1375eea6d 30644 cstrike/gfx/arghud/weapons/tmp.tga
+59ddd5d915a7765d72ce595c88d804d959536d0dc74a4e35e064935542ebcaee 30644 cstrike/gfx/arghud/weapons/ump45.tga
+09c86561346fe81a4b9d2a8ad754345fdef81d54356a4e97d4a72c5670a4d479 30644 cstrike/gfx/arghud/weapons/usp45.tga
+5b671b87099a6d53566c5fd34eb041c066f9708c4c6539778363b55f8d0b75dc 30644 cstrike/gfx/arghud/weapons/xm1014.tga
+7a2564eb5ce8722ec3f5091d8648976a4a3c351e351b4ba81704a46a732de956 4146 cstrike/resource/OptionsSubHudMiscPage.res
 c61e3ef1fce4b6161725b4f7ff42639c5571e637ca5bc5f1b3865cb7b12a3264 5912456 intro/intro.mp4
 e26bc63d3e013f70fc3da717f2e79bd56e1acec605887cd9be30b1a4abeabf26 3562744 intro/intro_music.mp3
 c4016d8dde9a86a787b253abe0e8f7b71f1ad44ebf332d2e98b35b14c65fa487 77824 libdiscord_orig.dll
+e0f4dda97dc05cfbb79e396210ab049d56d6574c8de4294ff28aa33b0ab80e2b 1991168 valve/cl_dlls/GameUI.dll
+52b1e5a94380872040424d7c95c5441deb14a898647ff09d5f1ce23ec0df0a97 7530 valve/resource/OptionsSubVideo.res
