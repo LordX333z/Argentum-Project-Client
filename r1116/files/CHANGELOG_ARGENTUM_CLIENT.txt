@@ -27,8 +27,10 @@ OPCIONES
 - El botón Aplicar se activa al cambiar estas opciones.
 
 ARREGLOS
-- Sensibilidad con mira (AWP, Scout, Krieg, etc.) igual que en el CS original, aunque cambies el FOV.
-- La ventana de novedades se lee mejor: letra más grande y gruesa en cualquier resolución.
+- Sensibilidad con FOV alto (por ejemplo 150): se ajusta sola según tu FOV para no sentirse más rápida.
+  Con FOV 90 no cambia nada, y el FOV que pone el servidor (por ejemplo al ser ZM) no influye.
+- Sensibilidad con mira (AWP, Scout, rifles con zoom) igual que en el CS original.
+- La ventana de novedades (TAB) muestra todo el texto completo y se lee bien en cualquier resolución.
 
 ---------------------------------------------------------
 NOVEDADES DE LA 1.1.8
