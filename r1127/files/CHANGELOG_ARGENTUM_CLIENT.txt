@@ -35,6 +35,7 @@ ARREGLOS
 - Menú principal: versión "ARGENTUM CLIENT v1.1.9" en la esquina (cl_menu_version 0 la oculta).
 - Discord: muestra tus horas jugadas.
 - Sensibilidad: con cualquier FOV la cámara se mueve igual (sin escalar); con mira, como el CS original.
+- RGB: HUD (clásica o moderna) y mira sincronizadas con la misma velocidad.
   Con FOV 90 no cambia nada, y el FOV que pone el servidor (por ejemplo al ser ZM) no influye.
 
 ---------------------------------------------------------

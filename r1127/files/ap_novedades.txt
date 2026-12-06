@@ -9,6 +9,8 @@ NUEVO
 • Sensibilidad: con cualquier FOV (90, 150, el que uses) la cámara se mueve
    igual que siempre, sin tener que subir la sens. Con mira (AWP, Scout,
    etc.) sigue ajustada como el CS original.
+• RGB: la HUD (clásica o moderna) y la mira ahora van perfectamente
+   sincronizadas cuando tienen la misma velocidad.
 
 IMPORTANTE
 ARGENTUM PROJECT CUENTA CON SU PROPIO ACTUALIZADOR. Cualquier link que no
