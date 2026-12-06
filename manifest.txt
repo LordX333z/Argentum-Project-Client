@@ -1,7 +1,7 @@
 ARGENTUM-UPDATE 1
-version=1.1.21
+version=1.1.22
 label=1.1.9
-base=https://raw.githubusercontent.com/LordX333z/Argentum-Project-Client/main/r1121/files/
+base=https://raw.githubusercontent.com/LordX333z/Argentum-Project-Client/main/r1122/files/
 [notes]
 ¡Bienvenido a ARGENTUM Client 1.1.9!
 
@@ -25,6 +25,8 @@ ARREGLOS
    ya no se apagan solas al cambiar de mapa ni al tocar Aceptar.
 • Chat de la HUD Moderna: ya no parpadea al entrar a otros servidores.
 • Marcador: los jugadores sin avatar ya no salen con "?", muestran el de ARGENTUM.
+• Menú principal: ahora muestra "ARGENTUM CLIENT v1.1.9" en la esquina.
+• Discord: muestra tus horas jugadas.
 
 IMPORTANTE
 ARGENTUM PROJECT CUENTA CON SU PROPIO ACTUALIZADOR. Cualquier link que no
@@ -34,9 +36,9 @@ del Discord de ARGENTUM Project: https://discord.gg/AzNaeWf37P
 EL CLIENTE ES 100% GRATIS. No se vende y nadie lo patrocina.
 [files]
 c116ad016de29eb9c6798777c64fb5eba50e80bb58de99b97edb69b50a01410a 1167872 ArgentumLauncher.exe
-7f56a589545be32e751f732c1393c44ecf5904611db7dbdbc9fe714e5344038a 13584 CHANGELOG_ARGENTUM_CLIENT.txt
+84f9ead945c17353ad4adf18b6726b4c6b6cf143f1ad433a58a8ac4cdab53c91 13722 CHANGELOG_ARGENTUM_CLIENT.txt
 722b76873f8b444abdbccc3ed0903bbc5ade4e494e101d0e6f17fc20a1d2bc01 7 ap_label.txt
-019e8157ec9b3c068c8e22b87933138b38c321d07d04fed27020d014fe4d8e54 1386 ap_novedades.txt
+dff81846d08b9ac4b026128682a17f7d5cd83f07005beea42f7d68054e6744fb 1501 ap_novedades.txt
 d3b0670fe0efcfadbede5efb04c6c19511065cde791ed79d66a7bf25fe930045 78848 cstrike/cl_dlls/arghud.dll
 9b73251955c37c73dbd397a5c913d0553fe449f4ff634159b6f2516c3160fd2c 1824256 cstrike/cl_dlls/client.dll
 2152785c1b1430b0ccff0200df81e4e6f010a4192d32d3c44447c59a7ae78a5f 6680 cstrike/commandmenu.txt
@@ -93,6 +95,6 @@ a8cf26997f070c694061f221990f00b9bde874a4bf30cb2b6cd9b7a1375eea6d 30644 cstrike/g
 7a2564eb5ce8722ec3f5091d8648976a4a3c351e351b4ba81704a46a732de956 4146 cstrike/resource/OptionsSubHudMiscPage.res
 c61e3ef1fce4b6161725b4f7ff42639c5571e637ca5bc5f1b3865cb7b12a3264 5912456 intro/intro.mp4
 e26bc63d3e013f70fc3da717f2e79bd56e1acec605887cd9be30b1a4abeabf26 3562744 intro/intro_music.mp3
-2ad741223bd19df90fdf4f2ffed589084d4d019f7e3596289efe74e739f3eb0c 78336 libdiscord_orig.dll
+3ac22f4d507f35dc66c13d34c9861eb841e026aa82f80f75036e2a44f1d9f7e5 101376 libdiscord_orig.dll
 b0ccce4d9488ee9c450526b30d7b1856108b892e3ebab9e450e00a08952a9e76 1991168 valve/cl_dlls/GameUI.dll
 52b1e5a94380872040424d7c95c5441deb14a898647ff09d5f1ce23ec0df0a97 7530 valve/resource/OptionsSubVideo.res

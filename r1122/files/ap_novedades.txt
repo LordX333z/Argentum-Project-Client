@@ -20,6 +20,8 @@ ARREGLOS
    ya no se apagan solas al cambiar de mapa ni al tocar Aceptar.
 • Chat de la HUD Moderna: ya no parpadea al entrar a otros servidores.
 • Marcador: los jugadores sin avatar ya no salen con "?", muestran el de ARGENTUM.
+• Menú principal: ahora muestra "ARGENTUM CLIENT v1.1.9" en la esquina.
+• Discord: muestra tus horas jugadas.
 
 IMPORTANTE
 ARGENTUM PROJECT CUENTA CON SU PROPIO ACTUALIZADOR. Cualquier link que no

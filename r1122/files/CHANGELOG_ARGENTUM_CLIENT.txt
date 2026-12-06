@@ -33,6 +33,8 @@ ARREGLOS
 - HUD y mira RGB: respetan lo que elegís en Opciones o en consola; ya no se apagan solas al cambiar de mapa ni al tocar Aceptar.
 - Chat de la HUD Moderna: ya no parpadea al entrar a otros servidores.
 - Marcador: los jugadores sin avatar ya no salen con "?", muestran el de ARGENTUM.
+- Menú principal: versión "ARGENTUM CLIENT v1.1.9" en la esquina (cl_menu_version 0 la oculta).
+- Discord: muestra tus horas jugadas.
   Con FOV 90 no cambia nada, y el FOV que pone el servidor (por ejemplo al ser ZM) no influye.
 
 ---------------------------------------------------------
