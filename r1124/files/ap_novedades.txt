@@ -6,6 +6,9 @@ NUEVO
 • Discord: ahora se suman tus horas jugadas en el CS para que puedas
    presumir cuántas horas le metiste. Se guardan en tu PC y no se
    pierden al actualizar.
+• Sensibilidad: con cualquier FOV (90, 150, el que uses) la cámara se mueve
+   igual que siempre, sin tener que subir la sens. Con mira (AWP, Scout,
+   etc.) sigue ajustada como el CS original.
 
 IMPORTANTE
 ARGENTUM PROJECT CUENTA CON SU PROPIO ACTUALIZADOR. Cualquier link que no
