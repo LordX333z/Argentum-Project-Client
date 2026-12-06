@@ -1,0 +1,15 @@
+﻿¡Bienvenido a ARGENTUM Client 1.1.9!
+
+NUEVO
+• Menú principal: ahora se ve "ARGENTUM CLIENT v1.1.9" en la esquina,
+   así sabés siempre que estás en la versión actual.
+• Discord: ahora se suman tus horas jugadas en el CS para que puedas
+   presumir cuántas horas le metiste. Se guardan en tu PC y no se
+   pierden al actualizar.
+
+IMPORTANTE
+ARGENTUM PROJECT CUENTA CON SU PROPIO ACTUALIZADOR. Cualquier link que no
+esté verificado es ESTAFA, SCAM o MALWARE. Guiate siempre por el link oficial
+del Discord de ARGENTUM Project: https://discord.gg/AzNaeWf37P
+
+EL CLIENTE ES 100% GRATIS. No se vende y nadie lo patrocina.
