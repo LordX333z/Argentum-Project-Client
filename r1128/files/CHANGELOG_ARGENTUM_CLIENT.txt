@@ -36,6 +36,8 @@ ARREGLOS
 - Discord: muestra tus horas jugadas.
 - Sensibilidad: con cualquier FOV la cámara se mueve igual (sin escalar); con mira, como el CS original.
 - RGB: HUD (clásica o moderna) y mira sincronizadas con la misma velocidad.
+- FOV: se aplica al instante y con transición suave al cambiarlo.
+- Perfil POTATO renovado (tecla H > Rendimiento).
   Con FOV 90 no cambia nada, y el FOV que pone el servidor (por ejemplo al ser ZM) no influye.
 
 ---------------------------------------------------------

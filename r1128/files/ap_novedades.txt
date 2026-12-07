@@ -11,6 +11,10 @@ NUEVO
    etc.) sigue ajustada como el CS original.
 • RGB: la HUD (clásica o moderna) y la mira ahora van perfectamente
    sincronizadas cuando tienen la misma velocidad.
+• FOV: al cambiarlo (tecla H, Opciones o consola) se aplica al instante y
+   con transición suave, sin esperar a reaparecer ni cambiar de mapa.
+• Rendimiento (tecla H): se mejoró por completo el perfil POTATO para PC
+   de bajos recursos.
 
 IMPORTANTE
 ARGENTUM PROJECT CUENTA CON SU PROPIO ACTUALIZADOR. Cualquier link que no
