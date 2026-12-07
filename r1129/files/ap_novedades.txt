@@ -15,6 +15,8 @@ NUEVO
    con transición suave, sin esperar a reaparecer ni cambiar de mapa.
 • Rendimiento (tecla H): se mejoró por completo el perfil POTATO para PC
    de bajos recursos.
+• Optimización: la HUD Moderna y el chat moderno ahora son mucho más
+   livianos (menos trabajo por cuadro = más FPS, sobre todo en PC lentas).
 
 IMPORTANTE
 ARGENTUM PROJECT CUENTA CON SU PROPIO ACTUALIZADOR. Cualquier link que no
