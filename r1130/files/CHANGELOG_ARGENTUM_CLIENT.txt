@@ -38,7 +38,6 @@ ARREGLOS
 - RGB: HUD (clásica o moderna) y mira sincronizadas con la misma velocidad.
 - FOV: se aplica al instante y con transición suave al cambiarlo.
 - Perfil POTATO renovado (tecla H > Rendimiento).
-- Optimización: HUD Moderna y chat moderno más livianos (más FPS).
   Con FOV 90 no cambia nada, y el FOV que pone el servidor (por ejemplo al ser ZM) no influye.
 
 ---------------------------------------------------------
