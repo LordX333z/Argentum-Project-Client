@@ -1,7 +1,7 @@
 ARGENTUM-UPDATE 1
-version=1.1.57
+version=1.1.58
 label=1.1.9
-base=https://raw.githubusercontent.com/LordX333z/Argentum-Project-Client/main/r1157/files/
+base=https://raw.githubusercontent.com/LordX333z/Argentum-Project-Client/main/r1158/files/
 [notes]
 ¡Bienvenido a ARGENTUM Client 1.1.9!
 
@@ -20,7 +20,7 @@ del Discord de ARGENTUM Project: https://discord.gg/AzNaeWf37P
 
 EL CLIENTE ES 100% GRATIS. No se vende y nadie lo patrocina.
 [files]
-e046f30f67d141f470cce0bc99d7b789366a7b2f241fcbb823bd24b9a0888c21 1180160 ArgentumLauncher.exe
+aa4375e2659135942a0c6dd58514dfdf36fe2f057b4f1dd8ccdbb4ad722b9451 1180160 ArgentumLauncher.exe
 b2d20beb3601c6d3a7183e4c829b379fa8c30c3257266ec2cb15e9262aa06a5b 14034 CHANGELOG_ARGENTUM_CLIENT.txt
 722b76873f8b444abdbccc3ed0903bbc5ade4e494e101d0e6f17fc20a1d2bc01 7 ap_label.txt
 d093ba183f48bd31b8e4fd900cb11ce0d6e9de886356f486da680befea55edd8 1422 ap_novedades.txt
