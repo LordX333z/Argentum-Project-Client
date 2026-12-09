@@ -345,14 +345,14 @@ Scheme
 			"1"
 			{
 				"name" "Segoe UI"
-				"tall" "12"
+				"tall" "11"
 				"weight" "700"
 				"antialias" "1"
 			}
 			"2"
 			{
 				"name" "Tahoma"
-				"tall" "12"
+				"tall" "11"
 				"weight" "700"
 				"antialias" "1"
 			}
