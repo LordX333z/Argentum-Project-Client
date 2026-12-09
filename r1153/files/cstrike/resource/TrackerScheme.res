@@ -51,11 +51,8 @@ Scheme
 		"TitleButtonDisabledBgColor" "TitleDimBG"
 		"TextCursorColor" "BrightControlText"
 		"URLTextColor" "BrightControlText"
-		Tooltip
-		{
-			"TextColor" "BaseText"
-			"BgColor" "ControlDarkBG"
-		}
+		"Tooltip.TextColor" "235 238 242 255"
+		"Tooltip.BgColor" "14 15 17 250"
 		Menu
 		{
 			"FgColor" "DimBaseText"
