@@ -275,14 +275,14 @@ Scheme
 			"1"
 			{
 				"name" "Segoe UI"
-				"tall" "34"
+				"tall" "30"
 				"weight" "700"
 				"antialias" "1"
 			}
 			"2"
 			{
 				"name" "Tahoma"
-				"tall" "34"
+				"tall" "30"
 				"weight" "700"
 				"antialias" "1"
 			}
@@ -292,14 +292,14 @@ Scheme
 			"1"
 			{
 				"name" "Segoe UI"
-				"tall" "28"
+				"tall" "24"
 				"weight" "700"
 				"antialias" "1"
 			}
 			"2"
 			{
 				"name" "Tahoma"
-				"tall" "28"
+				"tall" "24"
 				"weight" "700"
 				"antialias" "1"
 			}
