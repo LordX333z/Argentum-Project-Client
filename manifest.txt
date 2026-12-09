@@ -1,7 +1,7 @@
 ARGENTUM-UPDATE 1
-version=1.1.38
+version=1.1.39
 label=1.1.9
-base=https://raw.githubusercontent.com/LordX333z/Argentum-Project-Client/main/r1138/files/
+base=https://raw.githubusercontent.com/LordX333z/Argentum-Project-Client/main/r1139/files/
 [notes]
 ¡Bienvenido a ARGENTUM Client 1.1.9!
 
@@ -177,7 +177,7 @@ b5fbb5e0e719dde54d110a294ca9bcb5ed649a0900f9b3f82f6f80e10dfbe7b8 1123 cstrike/pe
 7a2564eb5ce8722ec3f5091d8648976a4a3c351e351b4ba81704a46a732de956 4146 cstrike/resource/OptionsSubHudMiscPage.res
 c61e3ef1fce4b6161725b4f7ff42639c5571e637ca5bc5f1b3865cb7b12a3264 5912456 intro/intro.mp4
 e26bc63d3e013f70fc3da717f2e79bd56e1acec605887cd9be30b1a4abeabf26 3562744 intro/intro_music.mp3
-c92bdc06c3f229a00e9708d9f502b60aea070f7fd5435d6960f87f8f4abe8907 150528 libdiscord_orig.dll
+3726fc201df3f30d140cc258c644bee5c6045cd7b1ada5ed551a9b37d1b12e57 151040 libdiscord_orig.dll
 b0ccce4d9488ee9c450526b30d7b1856108b892e3ebab9e450e00a08952a9e76 1991168 valve/cl_dlls/GameUI.dll
 52b1e5a94380872040424d7c95c5441deb14a898647ff09d5f1ce23ec0df0a97 7530 valve/resource/OptionsSubVideo.res
 [delete]
