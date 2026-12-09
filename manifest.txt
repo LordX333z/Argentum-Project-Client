@@ -1,33 +1,17 @@
 ARGENTUM-UPDATE 1
-version=1.1.47
+version=1.1.48
 label=1.1.9
-base=https://raw.githubusercontent.com/LordX333z/Argentum-Project-Client/main/r1147/files/
+base=https://raw.githubusercontent.com/LordX333z/Argentum-Project-Client/main/r1148/files/
 [notes]
 ¡Bienvenido a ARGENTUM Client 1.1.9!
 
 NUEVO
-• Pantalla de carga moderna: al entrar a un mapa ves imágenes reales del
-   mapa, su nombre y modo, la barra de carga real y más de 90 tips (algunos
-   serios, otros bien de la comunidad). Se apaga con cl_carga_moderna 0.
-• Perfil de jugador: nueva pestaña "Perfil" en Opciones con tu nombre,
-   rango, horas jugadas, kills, muertes, K/D, partidas, headshots y tus
-   mapas más jugados. Elegí tu color y tocá COMPARTIR para copiar una
-   tarjeta de tu perfil y pegarla en Discord. Se cuenta sola mientras
-   jugás y no se pierde al actualizar.
-• Menú principal: ahora se ve "ARGENTUM CLIENT v1.1.9" en la esquina,
-   así sabés siempre que estás en la versión actual.
-• Discord: ahora se suman tus horas jugadas en el CS para que puedas
-   presumir cuántas horas le metiste. Se guardan en tu PC y no se
-   pierden al actualizar.
-• Sensibilidad: con cualquier FOV (90, 150, el que uses) la cámara se mueve
-   igual que siempre, sin tener que subir la sens. Con mira (AWP, Scout,
-   etc.) sigue ajustada como el CS original.
-• RGB: la HUD (clásica o moderna) y la mira ahora van perfectamente
-   sincronizadas cuando tienen la misma velocidad.
-• FOV: al cambiarlo (tecla H, Opciones o consola) se aplica al instante y
-   con transición suave, sin esperar a reaparecer ni cambiar de mapa.
-• Rendimiento (tecla H): se mejoró por completo el perfil POTATO para PC
-   de bajos recursos.
+• Perfil de jugador en Opciones: tus horas, kills, muertes, K/D, rango
+   y mapas más jugados. Elegí tu color y compartí tu tarjeta en Discord.
+• Pantalla de carga moderna con la imagen del mapa, datos del server y tips.
+• Versión del cliente en la esquina del menú.
+• Horas jugadas en tu estado de Discord.
+• Mejoras de sensibilidad, FOV, RGB y del perfil POTATO.
 
 IMPORTANTE
 ARGENTUM PROJECT CUENTA CON SU PROPIO ACTUALIZADOR. Cualquier link que no
@@ -331,8 +315,8 @@ b5fbb5e0e719dde54d110a294ca9bcb5ed649a0900f9b3f82f6f80e10dfbe7b8 1123 cstrike/pe
 995029697f2aa3d64920723fb3bc5308f5bcce47a0f90d220276d59768377702 11817 cstrike/resource/TrackerScheme.res
 c61e3ef1fce4b6161725b4f7ff42639c5571e637ca5bc5f1b3865cb7b12a3264 5912456 intro/intro.mp4
 e26bc63d3e013f70fc3da717f2e79bd56e1acec605887cd9be30b1a4abeabf26 3562744 intro/intro_music.mp3
-4c48252522694882092c4caf62c68aab415085814ebef5afe655fdd382a7c279 180224 libdiscord_orig.dll
-b0ccce4d9488ee9c450526b30d7b1856108b892e3ebab9e450e00a08952a9e76 1991168 valve/cl_dlls/GameUI.dll
+d72f9d144da72e7b3358642cf8be11587d622e75f54677779a45f3af277ded77 181248 libdiscord_orig.dll
+9687233435f78a1bb9aa1575670af25b7ed85d6feab90b002361f68423ddc9db 1991168 valve/cl_dlls/GameUI.dll
 3a83db553f0bb95bbfaf1d131ebc63869d160b21cbb718162e52ad712c3a4e0c 16428 valve/gfx/vgui2/ap_perfil.tga
 52b1e5a94380872040424d7c95c5441deb14a898647ff09d5f1ce23ec0df0a97 7530 valve/resource/OptionsSubVideo.res
 [delete]
