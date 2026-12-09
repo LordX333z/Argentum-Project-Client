@@ -338,6 +338,23 @@ Scheme
 				"antialias" "1"
 			}
 		}
+		"ApPerfilTiny"
+		{
+			"1"
+			{
+				"name" "Segoe UI"
+				"tall" "12"
+				"weight" "700"
+				"antialias" "1"
+			}
+			"2"
+			{
+				"name" "Tahoma"
+				"tall" "12"
+				"weight" "700"
+				"antialias" "1"
+			}
+		}
 		"CreditsFont"
 		{
 			"1"
