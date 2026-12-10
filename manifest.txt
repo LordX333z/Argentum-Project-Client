@@ -1,7 +1,7 @@
 ARGENTUM-UPDATE 1
-version=1.1.65
+version=1.1.66
 label=1.1.9
-base=https://raw.githubusercontent.com/LordX333z/Argentum-Project-Client/main/r1165/files/
+base=https://raw.githubusercontent.com/LordX333z/Argentum-Project-Client/main/r1166/files/
 [notes]
 ¡Bienvenido a ARGENTUM Client 1.1.9!
 
@@ -316,6 +316,7 @@ b5fbb5e0e719dde54d110a294ca9bcb5ed649a0900f9b3f82f6f80e10dfbe7b8 1123 cstrike/pe
 7a2564eb5ce8722ec3f5091d8648976a4a3c351e351b4ba81704a46a732de956 4146 cstrike/resource/OptionsSubHudMiscPage.res
 a87c4153f0b9f7cce475f903c7e40558512025704e99454c08aa83f7e372e732 12105 cstrike/resource/TrackerScheme.res
 a4109108dc6799ccf358fc96e1a435ecfd3278e166aaf1927d179579acf66a4b 11133 cstrike/sound/ap/insignia.mp3
+63bfd41ee760aed79ac9f2e1b48898433e14a6517b48cf68ccc4ba6c2d2e2a6c 94296 hl.exe
 2fbf55cb7d032283083f38bcc9b71ebc40083e1820f8eed67f59671260a308cc 192382 intro/egg.bin
 c61e3ef1fce4b6161725b4f7ff42639c5571e637ca5bc5f1b3865cb7b12a3264 5912456 intro/intro.mp4
 e26bc63d3e013f70fc3da717f2e79bd56e1acec605887cd9be30b1a4abeabf26 3562744 intro/intro_music.mp3
