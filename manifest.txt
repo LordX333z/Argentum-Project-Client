@@ -1,19 +1,20 @@
 ARGENTUM-UPDATE 1
-version=1.1.75
+version=1.1.76
 label=1.1.9
-base=https://raw.githubusercontent.com/LordX333z/Argentum-Project-Client/main/r1175/files/
+base=https://raw.githubusercontent.com/LordX333z/Argentum-Project-Client/main/r1176/files/
 [notes]
 ¡Bienvenido a ARGENTUM Client 1.1.9!
 
 NUEVO
-• PARTY de 5 con P (en el menú y jugando) y amigos con F9. Agregá con tu código,
-   chat privado de party y el grupo sigue al líder al server.
-• Perfil en Opciones: nivel, rango, insignias (¡hay secretas y de temporada!),
-   colores y marcos para desbloquear. Compartí tu tarjeta en Discord.
-• Pantalla de carga moderna con la imagen del mapa, datos del server y tips.
-• Versión del cliente en la esquina del menú.
-• Horas jugadas en tu estado de Discord.
-• Mejoras de sensibilidad, FOV, RGB y del perfil POTATO.
+• Pantalla de carga moderna: vista real de cualquier mapa, datos del server
+   (jugadores y ping) y tips.
+• Perfil en Opciones: nivel, rango por horas, kills, muertes, K/D, arma
+   favorita y récords.
+• Insignias para desbloquear (¡algunas secretas y de temporada!), colores
+   y marcos para tu perfil. Compartí tu tarjeta en Discord.
+• Versión del cliente en la esquina del menú y horas jugadas en Discord.
+• Más rendimiento: menos memoria, sin tirones y más FPS en mapas zombie.
+• FOV al instante, sensibilidad pareja en cualquier FOV y perfil POTATO mejorado.
 
 IMPORTANTE
 ARGENTUM PROJECT CUENTA CON SU PROPIO ACTUALIZADOR. Cualquier link que no
