@@ -1,7 +1,7 @@
 ARGENTUM-UPDATE 1
-version=1.1.72
+version=1.1.73
 label=1.1.9
-base=https://raw.githubusercontent.com/LordX333z/Argentum-Project-Client/main/r1172/files/
+base=https://raw.githubusercontent.com/LordX333z/Argentum-Project-Client/main/r1173/files/
 [notes]
 ¡Bienvenido a ARGENTUM Client 1.1.9!
 
@@ -309,7 +309,7 @@ f420741f68c33dc419c4b4e60e83bf08981886871777ca7be61a8544e1fae5d9 133335 cstrike/
 a6d141a5ddb30d9e296241c387c7f2e2456c11ae1891f13315ac5cfb320408d5 32543 cstrike/gfx/arload/maps/zs_revenant_arena_3.jpg
 39e839074a21964da5ad9b5ce9e27dbe8433d80b5a05cc2a7e7330099c7349bc 7881 cstrike/gfx/arload/tips.txt
 6f2fc3a03b116dc8023d2308892f48e90c7cbe20f6774449b6928942238758f5 735 cstrike/perfiles/rendimiento_balanceado.cfg
-1ef9d71dd4678d68adc4c0307ef1272339bc318796c5825aa510b46a94bd76a7 732 cstrike/perfiles/rendimiento_calidad.cfg
+39458f5c650dff4bbfea3c4de61a5a885c79d80a012aeb534dd8166057ea5c5d 732 cstrike/perfiles/rendimiento_calidad.cfg
 2dc7e2883b6506fbe695da324a2c0b4b085c616d6570b7a306bfd3cfe6162ca6 688 cstrike/perfiles/rendimiento_competitivo.cfg
 b5fbb5e0e719dde54d110a294ca9bcb5ed649a0900f9b3f82f6f80e10dfbe7b8 1123 cstrike/perfiles/rendimiento_potato.cfg
 7a2564eb5ce8722ec3f5091d8648976a4a3c351e351b4ba81704a46a732de956 4146 cstrike/resource/OptionsSubHudMiscPage.res
@@ -319,7 +319,7 @@ a4109108dc6799ccf358fc96e1a435ecfd3278e166aaf1927d179579acf66a4b 11133 cstrike/s
 2fbf55cb7d032283083f38bcc9b71ebc40083e1820f8eed67f59671260a308cc 192382 intro/egg.bin
 c61e3ef1fce4b6161725b4f7ff42639c5571e637ca5bc5f1b3865cb7b12a3264 5912456 intro/intro.mp4
 e26bc63d3e013f70fc3da717f2e79bd56e1acec605887cd9be30b1a4abeabf26 3562744 intro/intro_music.mp3
-bf6279fc9dd99f6b54880fd7260e6a645ed0c65a5d1b9ac25e40397991eb7c79 411136 libdiscord_orig.dll
+3270c271dd842c78b6ba766c530e165e5b5c4f9224e9ac576d680840d60fd774 404992 libdiscord_orig.dll
 9687233435f78a1bb9aa1575670af25b7ed85d6feab90b002361f68423ddc9db 1991168 valve/cl_dlls/GameUI.dll
 28e76ea48a8673879cac997d1b8544bb71a97f90efc2cab029b05ff5222a0c4d 11190 valve/gfx/vgui2/ap_b_deag.tga
 39663529f7faa27fcf58d4092daf7ab10d45cbf509e36660be2f8a249657ab43 10468 valve/gfx/vgui2/ap_b_deag_off.tga
