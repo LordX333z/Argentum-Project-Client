@@ -1,7 +1,7 @@
 ARGENTUM-UPDATE 1
-version=1.1.83
+version=1.1.84
 label=1.1.9
-base=https://raw.githubusercontent.com/LordX333z/Argentum-Project-Client/main/r1183/files/
+base=https://raw.githubusercontent.com/LordX333z/Argentum-Project-Client/main/r1184/files/
 [notes]
 ¡Bienvenido a ARGENTUM Client 1.1.9!
 
@@ -42,7 +42,7 @@ bbc8f20e0814d628491b88962c70113622d87ddb0807c0733944f15705fb2363 1236992 Argentu
 b2d20beb3601c6d3a7183e4c829b379fa8c30c3257266ec2cb15e9262aa06a5b 14034 CHANGELOG_ARGENTUM_CLIENT.txt
 722b76873f8b444abdbccc3ed0903bbc5ade4e494e101d0e6f17fc20a1d2bc01 7 ap_label.txt
 d093ba183f48bd31b8e4fd900cb11ce0d6e9de886356f486da680befea55edd8 1422 ap_novedades.txt
-66909546c310445b13c944a4a29ab1deabe7601dfd8f08576581974575b54bd1 82944 cstrike/cl_dlls/arghud.dll
+d55dcf36a19711af92d70ce8cf6079197fdea7a62112bf8fa7b1348f8bbcedf8 88064 cstrike/cl_dlls/arghud.dll
 efe9be787a1686d28ac279a60067414c373fec7ac94e7eb90c9446ea8ec26279 1824256 cstrike/cl_dlls/client.dll
 cc512a3ce0436a7e506ca2a2fa780dc3aaca7b0bb3e5f1ea5cf30057dd1aca21 6501 cstrike/commandmenu.txt
 8a0c2ca6334d6e58c72be3762b93583e5b4c195ed60ecd2d7704b6ca52d2c2fb 97964 cstrike/gfx/arghud/char_bg.tga
