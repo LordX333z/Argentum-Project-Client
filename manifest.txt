@@ -1,7 +1,7 @@
 ARGENTUM-UPDATE 1
-version=1.1.78
+version=1.1.79
 label=1.1.9
-base=https://raw.githubusercontent.com/LordX333z/Argentum-Project-Client/main/r1178/files/
+base=https://raw.githubusercontent.com/LordX333z/Argentum-Project-Client/main/r1179/files/
 [notes]
 ¡Bienvenido a ARGENTUM Client 1.1.9!
 
@@ -17,12 +17,17 @@ NUEVO
 • FOV al instante, sensibilidad pareja en cualquier FOV y perfil POTATO mejorado.
 • HUD con brillo neón que sigue la forma de los paneles, en el color de tu HUD.
 • Indicador de daño celeste.
-• BINDS: teclado completo dibujado en Opciones > ARGENTUM. Tocá una tecla y
-   escribí el comando.
+• BINDS: ventana propia en HD con el teclado completo (Opciones > ARGENTUM).
+   Tocá una tecla y escribí el comando.
 • 33 marcos de avatar que se desbloquean con logros. Se ven en tu perfil y en
    el marcador (TAB) para los que usan ARGENTUM Client.
 • Música de la intro: subí o bajá el volumen con la ruedita del mouse.
-• Más FPS: el juego corre en prioridad alta y sin el tope de FPS.
+• Más FPS: prioridad alta (-high -nojoy), menú a la frecuencia del monitor,
+   nada se dibuja minimizado y OpenGL sin cambios de estado repetidos.
+• MODO LIVIANO para PCs de bajos recursos (botón en Opciones > ARGENTUM).
+• cl_efectos 0/1/2: efectos al mínimo, reducidos o normales.
+• Carga más rápida y sin escrituras innecesarias al disco.
+• Comandos: ap_benchmark (mide FPS) y ap_perfil_cpu (mide el procesador).
 
 IMPORTANTE
 ARGENTUM PROJECT CUENTA CON SU PROPIO ACTUALIZADOR. Cualquier link que no
@@ -31,13 +36,13 @@ del Discord de ARGENTUM Project: https://discord.gg/AzNaeWf37P
 
 EL CLIENTE ES 100% GRATIS. No se vende y nadie lo patrocina.
 [files]
-f7bd49361e9dc0e8581b624e007d85e88838599444f73c0566e3027ede68b549 1234432 ArgentumLauncher.exe
+3073f67b6e182c6a85b62eb3e3cdb67c1219d31400de59a4f25e9082bfc62795 1235456 ArgentumLauncher.exe
 b2d20beb3601c6d3a7183e4c829b379fa8c30c3257266ec2cb15e9262aa06a5b 14034 CHANGELOG_ARGENTUM_CLIENT.txt
 722b76873f8b444abdbccc3ed0903bbc5ade4e494e101d0e6f17fc20a1d2bc01 7 ap_label.txt
 d093ba183f48bd31b8e4fd900cb11ce0d6e9de886356f486da680befea55edd8 1422 ap_novedades.txt
-4053e06ca5cd7c72c91e2e09513da41f5d792f1262a663baa17b4fe82cd8ee24 82944 cstrike/cl_dlls/arghud.dll
+ab03300740a965ad04ec2d4cd933e08a7708603fb9563f00dfc44e7303e46c02 82944 cstrike/cl_dlls/arghud.dll
 efe9be787a1686d28ac279a60067414c373fec7ac94e7eb90c9446ea8ec26279 1824256 cstrike/cl_dlls/client.dll
-2152785c1b1430b0ccff0200df81e4e6f010a4192d32d3c44447c59a7ae78a5f 6680 cstrike/commandmenu.txt
+cc512a3ce0436a7e506ca2a2fa780dc3aaca7b0bb3e5f1ea5cf30057dd1aca21 6501 cstrike/commandmenu.txt
 8a0c2ca6334d6e58c72be3762b93583e5b4c195ed60ecd2d7704b6ca52d2c2fb 97964 cstrike/gfx/arghud/char_bg.tga
 debf8f60b57b208f58fd21f567654bf0c5e4ffcb6a07abeaa13a12fa6175bc40 1580 cstrike/gfx/arghud/dollar.tga
 1c785f7b515f968fbce6e25bd10888435a84e339714ee010b1e5f009f0ba7909 21436 cstrike/gfx/arghud/dollar_bg.tga
@@ -96,17 +101,18 @@ a8cf26997f070c694061f221990f00b9bde874a4bf30cb2b6cd9b7a1375eea6d 30644 cstrike/g
 bb0e3992170a153444ebc6acd5a40166b9164a2b5c2c3d5c8a65ad3f33ecde7f 165989 cstrike/gfx/arload/default.jpg
 a2eb01971e8dcd6fb55a48edd1b1a2fd7cf740afd7316d000d5aa421c73f8f4f 22835 cstrike/gfx/arload/logo.png
 39e839074a21964da5ad9b5ce9e27dbe8433d80b5a05cc2a7e7330099c7349bc 7881 cstrike/gfx/arload/tips.txt
-6f2fc3a03b116dc8023d2308892f48e90c7cbe20f6774449b6928942238758f5 735 cstrike/perfiles/rendimiento_balanceado.cfg
-39458f5c650dff4bbfea3c4de61a5a885c79d80a012aeb534dd8166057ea5c5d 732 cstrike/perfiles/rendimiento_calidad.cfg
-2dc7e2883b6506fbe695da324a2c0b4b085c616d6570b7a306bfd3cfe6162ca6 688 cstrike/perfiles/rendimiento_competitivo.cfg
-b5fbb5e0e719dde54d110a294ca9bcb5ed649a0900f9b3f82f6f80e10dfbe7b8 1123 cstrike/perfiles/rendimiento_potato.cfg
+48aebe16ec4e9b4413e3a5731e7ab2dfcbdb951cb717b046da60c7f745e3bf94 883 cstrike/perfiles/rendimiento_balanceado.cfg
+190c181d91697c3fc9a4aaac105a91199b964940bc5be3116da2406d3e4541d5 880 cstrike/perfiles/rendimiento_calidad.cfg
+a5c769b7036457d9b8d095b641084f784866c828c4ce965391fd1bb9fa736cec 837 cstrike/perfiles/rendimiento_competitivo.cfg
+ddad7d7613399825cceb4de50e4df129997bd15f7f1f544ca91edf40c54d8dc7 1240 cstrike/perfiles/rendimiento_liviano.cfg
+6cad33f5491045846b4697cbab4a2106e177c6902a75d5901783852b5378b93b 1314 cstrike/perfiles/rendimiento_potato.cfg
 7a2564eb5ce8722ec3f5091d8648976a4a3c351e351b4ba81704a46a732de956 4146 cstrike/resource/OptionsSubHudMiscPage.res
 a87c4153f0b9f7cce475f903c7e40558512025704e99454c08aa83f7e372e732 12105 cstrike/resource/TrackerScheme.res
 a4109108dc6799ccf358fc96e1a435ecfd3278e166aaf1927d179579acf66a4b 11133 cstrike/sound/ap/insignia.mp3
 2fbf55cb7d032283083f38bcc9b71ebc40083e1820f8eed67f59671260a308cc 192382 intro/egg.bin
 c61e3ef1fce4b6161725b4f7ff42639c5571e637ca5bc5f1b3865cb7b12a3264 5912456 intro/intro.mp4
 e26bc63d3e013f70fc3da717f2e79bd56e1acec605887cd9be30b1a4abeabf26 3562744 intro/intro_music.mp3
-39b28aab55820b13ca2c6d0ff55ae6009bb25ecfe559dc932a13311b6aacef35 467968 libdiscord_orig.dll
+43aa8c19bead789c7b96753da13839f47b589124b6a2d9cdcabe3181977bb7f6 503296 libdiscord_orig.dll
 9687233435f78a1bb9aa1575670af25b7ed85d6feab90b002361f68423ddc9db 1991168 valve/cl_dlls/GameUI.dll
 28e76ea48a8673879cac997d1b8544bb71a97f90efc2cab029b05ff5222a0c4d 11190 valve/gfx/vgui2/ap_b_deag.tga
 39663529f7faa27fcf58d4092daf7ab10d45cbf509e36660be2f8a249657ab43 10468 valve/gfx/vgui2/ap_b_deag_off.tga
