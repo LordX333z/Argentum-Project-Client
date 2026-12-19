@@ -1,13 +1,16 @@
 ARGENTUM-UPDATE 1
-version=1.2.1
+version=1.2.2
 label=1.2.0
-base=https://raw.githubusercontent.com/LordX333z/Argentum-Project-Client/main/r121/files/
+base=https://raw.githubusercontent.com/LordX333z/Argentum-Project-Client/main/r122/files/
 [notes]
 ARREGLOS DE LA ACTUALIZACIÓN
 • Arreglado el cierre del juego al elegir la mira Clásica 1.6 en Mira Avanzada.
 • Sin barras negras: "Estirar relación de aspecto" vuelve a andar (también en MODO LIVIANO).
 • La pantalla ya no se desacomoda al entrar o salir del juego.
 • Menos tirones y cierres: el juego vuelve a usar la memoria de siempre.
+• Sin el tirón de cada minuto (pasaba sobre todo en ZE muerto o espectando).
+• MULTINÚCLEO quitado: era experimental y podía dar tirones.
+• Si el juego abre con la configuración vieja, se reabre solo ya corregido.
 
 ¡Bienvenido a ARGENTUM Client 1.2.0!
 
@@ -36,7 +39,7 @@ MÁS FPS Y MÁS ESTABLE
 • Se quitó todo lo que no se usaba (incluido el modo seguro).
 [files]
 aab5df43a3da461b1400b3f70db31a26529b69ac33398c84e8860a8ea8eb8080 550400 ArgentumDemos.exe
-a6c3adb00ad5abaeddb6c6656d8dd1f4fe3e04de4a0dd955437d5bc78054ffaa 1251328 ArgentumLauncher.exe
+f8f80d9c69a4cfb5fc0449342a0ca957457a65bd41c8cdf0d23eb354227a90c5 1251328 ArgentumLauncher.exe
 b2d20beb3601c6d3a7183e4c829b379fa8c30c3257266ec2cb15e9262aa06a5b 14034 CHANGELOG_ARGENTUM_CLIENT.txt
 9f77034b1eb57d24f21ac7deb65c9cc99f63b72775e311f1f280ab2b6c2e06a2 5 ap_label.txt
 f296a9b24f6d241f7cb1aa3c8fcc879de5c8cc7b6e12deac7be91ae5fb9a9b6d 1819 ap_novedades.txt
@@ -275,7 +278,7 @@ c61e3ef1fce4b6161725b4f7ff42639c5571e637ca5bc5f1b3865cb7b12a3264 5912456 intro/i
 305c580e0253e19ac928f3c47ce9483c67d953ba0d341c85a80b159ec52dcb61 4821264 intro/intro_alt.mp3
 6e1ba7a6dc67658c9746499245dd0e93abee7181f660a6cef19803cbf03e9422 22176854 intro/intro_alt.mp4
 e26bc63d3e013f70fc3da717f2e79bd56e1acec605887cd9be30b1a4abeabf26 3562744 intro/intro_music.mp3
-b251e91400437e8b4ebdd73c57949c9062fb12734ba8d8fa645f53f6c1545181 679424 libdiscord_orig.dll
+e40a4bd83b5fc89c82d51648cd3b21428803d65ee2c3709eff458453ada9adb4 682496 libdiscord_orig.dll
 9687233435f78a1bb9aa1575670af25b7ed85d6feab90b002361f68423ddc9db 1991168 valve/cl_dlls/GameUI.dll
 28e76ea48a8673879cac997d1b8544bb71a97f90efc2cab029b05ff5222a0c4d 11190 valve/gfx/vgui2/ap_b_deag.tga
 39663529f7faa27fcf58d4092daf7ab10d45cbf509e36660be2f8a249657ab43 10468 valve/gfx/vgui2/ap_b_deag_off.tga
