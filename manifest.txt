@@ -1,8 +1,14 @@
 ARGENTUM-UPDATE 1
-version=1.2.0
+version=1.2.1
 label=1.2.0
-base=https://raw.githubusercontent.com/LordX333z/Argentum-Project-Client/main/r120/files/
+base=https://raw.githubusercontent.com/LordX333z/Argentum-Project-Client/main/r121/files/
 [notes]
+ARREGLOS DE LA ACTUALIZACIÓN
+• Arreglado el cierre del juego al elegir la mira Clásica 1.6 en Mira Avanzada.
+• Sin barras negras: "Estirar relación de aspecto" vuelve a andar (también en MODO LIVIANO).
+• La pantalla ya no se desacomoda al entrar o salir del juego.
+• Menos tirones y cierres: el juego vuelve a usar la memoria de siempre.
+
 ¡Bienvenido a ARGENTUM Client 1.2.0!
 
 LA ACTUALIZACIÓN MÁS GRANDE DEL CLIENTE
@@ -30,7 +36,7 @@ MÁS FPS Y MÁS ESTABLE
 • Se quitó todo lo que no se usaba (incluido el modo seguro).
 [files]
 aab5df43a3da461b1400b3f70db31a26529b69ac33398c84e8860a8ea8eb8080 550400 ArgentumDemos.exe
-b2e622247d595dc614ffe5af2ce8b3612e2384841c6b5d9dddbdfc0ae22be7c5 1251328 ArgentumLauncher.exe
+a6c3adb00ad5abaeddb6c6656d8dd1f4fe3e04de4a0dd955437d5bc78054ffaa 1251328 ArgentumLauncher.exe
 b2d20beb3601c6d3a7183e4c829b379fa8c30c3257266ec2cb15e9262aa06a5b 14034 CHANGELOG_ARGENTUM_CLIENT.txt
 9f77034b1eb57d24f21ac7deb65c9cc99f63b72775e311f1f280ab2b6c2e06a2 5 ap_label.txt
 f296a9b24f6d241f7cb1aa3c8fcc879de5c8cc7b6e12deac7be91ae5fb9a9b6d 1819 ap_novedades.txt
@@ -269,7 +275,7 @@ c61e3ef1fce4b6161725b4f7ff42639c5571e637ca5bc5f1b3865cb7b12a3264 5912456 intro/i
 305c580e0253e19ac928f3c47ce9483c67d953ba0d341c85a80b159ec52dcb61 4821264 intro/intro_alt.mp3
 6e1ba7a6dc67658c9746499245dd0e93abee7181f660a6cef19803cbf03e9422 22176854 intro/intro_alt.mp4
 e26bc63d3e013f70fc3da717f2e79bd56e1acec605887cd9be30b1a4abeabf26 3562744 intro/intro_music.mp3
-23b405413c35af81ea3ca30a46043c38c1a7423648d8411d279de4e50d2bd7f2 678912 libdiscord_orig.dll
+b251e91400437e8b4ebdd73c57949c9062fb12734ba8d8fa645f53f6c1545181 679424 libdiscord_orig.dll
 9687233435f78a1bb9aa1575670af25b7ed85d6feab90b002361f68423ddc9db 1991168 valve/cl_dlls/GameUI.dll
 28e76ea48a8673879cac997d1b8544bb71a97f90efc2cab029b05ff5222a0c4d 11190 valve/gfx/vgui2/ap_b_deag.tga
 39663529f7faa27fcf58d4092daf7ab10d45cbf509e36660be2f8a249657ab43 10468 valve/gfx/vgui2/ap_b_deag_off.tga
@@ -451,258 +457,3 @@ c079e2c598e418d5ff7d8ed96f2e3bb0ba97499eb360bc3de7203f5cf9252b05 6044 valve/reso
 52b1e5a94380872040424d7c95c5441deb14a898647ff09d5f1ce23ec0df0a97 7530 valve/resource/OptionsSubVideo.res
 4c7de29212de7046bbd01b9ce8d073dbda38473751aefac8bb983ef256f025f7 53930 valve/resource/gameui_english.txt
 a5503c372e647fe015f9ff2a744eea1b186a56beb908916536bb4993bf638a8d 57314 valve/resource/gameui_spanish.txt
-[delete]
-Verificar_Argentum.bat
-Verificar_Argentum.ps1
-Limpiar_Cache_CS.bat
-ap_update_url.txt
-ap_presence.log
-cstrike/gfx/arload/maps.pak
-cstrike/resource/OptionsSubInsignias.res
-cstrike/gfx/arload/badges/g100.png
-cstrike/gfx/arload/badges/g25.png
-cstrike/gfx/arload/badges/g500.png
-cstrike/gfx/arload/badges/h1000.png
-cstrike/gfx/arload/badges/h250.png
-cstrike/gfx/arload/badges/h50.png
-cstrike/gfx/arload/badges/he.png
-cstrike/gfx/arload/badges/k1.png
-cstrike/gfx/arload/badges/k100.png
-cstrike/gfx/arload/badges/k1000.png
-cstrike/gfx/arload/badges/k500.png
-cstrike/gfx/arload/badges/k5000.png
-cstrike/gfx/arload/badges/kd2.png
-cstrike/gfx/arload/badges/knife.png
-cstrike/gfx/arload/badges/m10.png
-cstrike/gfx/arload/badges/m30.png
-cstrike/gfx/arload/badges/mk30.png
-cstrike/gfx/arload/badges/s10.png
-cstrike/gfx/arload/badges/s20.png
-cstrike/gfx/arload/badges/s5.png
-cstrike/gfx/arload/badges/t10.png
-cstrike/gfx/arload/badges/t100.png
-cstrike/gfx/arload/badges/t333.png
-cstrike/gfx/arload/badges/t50.png
-cstrike/sound/ap/insignia.wav
-cstrike/gfx/arload/maps/argentum_boss_cronowing_1.jpg
-cstrike/gfx/arload/maps/argentum_boss_cronowing_2.jpg
-cstrike/gfx/arload/maps/argentum_boss_cronowing_3.jpg
-cstrike/gfx/arload/maps/argentum_boss_kraken_1.jpg
-cstrike/gfx/arload/maps/argentum_boss_kraken_2.jpg
-cstrike/gfx/arload/maps/argentum_boss_kraken_3.jpg
-cstrike/gfx/arload/maps/argentum_boss_lightz_1.jpg
-cstrike/gfx/arload/maps/argentum_boss_lightz_2.jpg
-cstrike/gfx/arload/maps/argentum_boss_lightz_3.jpg
-cstrike/gfx/arload/maps/argentum_boss_oberon_1.jpg
-cstrike/gfx/arload/maps/argentum_boss_oberon_2.jpg
-cstrike/gfx/arload/maps/argentum_boss_oberon_3.jpg
-cstrike/gfx/arload/maps/bio_heat_all_1.jpg
-cstrike/gfx/arload/maps/bio_heat_all_2.jpg
-cstrike/gfx/arload/maps/bio_heat_all_3.jpg
-cstrike/gfx/arload/maps/za_rainbow_ldm_1.jpg
-cstrike/gfx/arload/maps/za_rainbow_ldm_2.jpg
-cstrike/gfx/arload/maps/za_rainbow_ldm_3.jpg
-cstrike/gfx/arload/maps/zc_abandonedhouse_lnj_fix_1.jpg
-cstrike/gfx/arload/maps/zc_abandonedhouse_lnj_fix_2.jpg
-cstrike/gfx/arload/maps/zc_abandonedhouse_lnj_fix_3.jpg
-cstrike/gfx/arload/maps/ze_abandoned_zone_b2_1.jpg
-cstrike/gfx/arload/maps/ze_abandoned_zone_b2_2.jpg
-cstrike/gfx/arload/maps/ze_abandoned_zone_b2_3.jpg
-cstrike/gfx/arload/maps/ze_alejandria_scape_ap_1.jpg
-cstrike/gfx/arload/maps/ze_alejandria_scape_ap_2.jpg
-cstrike/gfx/arload/maps/ze_alejandria_scape_ap_3.jpg
-cstrike/gfx/arload/maps/ze_alejandria_scape_fix_1.jpg
-cstrike/gfx/arload/maps/ze_alejandria_scape_fix_2.jpg
-cstrike/gfx/arload/maps/ze_alejandria_scape_fix_3.jpg
-cstrike/gfx/arload/maps/ze_altiplano_arg_navidad_1.jpg
-cstrike/gfx/arload/maps/ze_altiplano_arg_navidad_2.jpg
-cstrike/gfx/arload/maps/ze_altiplano_arg_navidad_3.jpg
-cstrike/gfx/arload/maps/ze_altiplano_dg_1.jpg
-cstrike/gfx/arload/maps/ze_altiplano_dg_2.jpg
-cstrike/gfx/arload/maps/ze_altiplano_dg_3.jpg
-cstrike/gfx/arload/maps/ze_amazonas_ap_1.jpg
-cstrike/gfx/arload/maps/ze_amazonas_ap_2.jpg
-cstrike/gfx/arload/maps/ze_amazonas_ap_3.jpg
-cstrike/gfx/arload/maps/ze_area51_v1_1.jpg
-cstrike/gfx/arload/maps/ze_area51_v1_2.jpg
-cstrike/gfx/arload/maps/ze_area51_v1_3.jpg
-cstrike/gfx/arload/maps/ze_arg_aztec2026_v1_1.jpg
-cstrike/gfx/arload/maps/ze_arg_aztec2026_v1_2.jpg
-cstrike/gfx/arload/maps/ze_arg_aztec2026_v1_3.jpg
-cstrike/gfx/arload/maps/ze_arg_chavitodel8_navidad_1.jpg
-cstrike/gfx/arload/maps/ze_arg_chavitodel8_navidad_2.jpg
-cstrike/gfx/arload/maps/ze_arg_chavitodel8_navidad_3.jpg
-cstrike/gfx/arload/maps/ze_arg_city_1.jpg
-cstrike/gfx/arload/maps/ze_arg_city_2.jpg
-cstrike/gfx/arload/maps/ze_arg_city_3.jpg
-cstrike/gfx/arload/maps/ze_arg_edificio_1.jpg
-cstrike/gfx/arload/maps/ze_arg_edificio_2.jpg
-cstrike/gfx/arload/maps/ze_arg_edificio_3.jpg
-cstrike/gfx/arload/maps/ze_arg_india_escape_b1_1.jpg
-cstrike/gfx/arload/maps/ze_arg_india_escape_b1_2.jpg
-cstrike/gfx/arload/maps/ze_arg_india_escape_b1_3.jpg
-cstrike/gfx/arload/maps/ze_arg_inferno_v1_1.jpg
-cstrike/gfx/arload/maps/ze_arg_inferno_v1_2.jpg
-cstrike/gfx/arload/maps/ze_arg_inferno_v1_3.jpg
-cstrike/gfx/arload/maps/ze_arg_inferno_xmas_1.jpg
-cstrike/gfx/arload/maps/ze_arg_inferno_xmas_2.jpg
-cstrike/gfx/arload/maps/ze_arg_inferno_xmas_3.jpg
-cstrike/gfx/arload/maps/ze_atix_panic_ap_b1_1.jpg
-cstrike/gfx/arload/maps/ze_atix_panic_ap_b1_2.jpg
-cstrike/gfx/arload/maps/ze_atix_panic_ap_b1_3.jpg
-cstrike/gfx/arload/maps/ze_atix_panic_v1_fix_1.jpg
-cstrike/gfx/arload/maps/ze_atix_panic_v1_fix_2.jpg
-cstrike/gfx/arload/maps/ze_atix_panic_v1_fix_3.jpg
-cstrike/gfx/arload/maps/ze_black_hawk_v1_1.jpg
-cstrike/gfx/arload/maps/ze_black_hawk_v1_2.jpg
-cstrike/gfx/arload/maps/ze_black_hawk_v1_3.jpg
-cstrike/gfx/arload/maps/ze_black_train_v1_1.jpg
-cstrike/gfx/arload/maps/ze_black_train_v1_2.jpg
-cstrike/gfx/arload/maps/ze_black_train_v1_3.jpg
-cstrike/gfx/arload/maps/ze_blackmesa_1.jpg
-cstrike/gfx/arload/maps/ze_blackmesa_2.jpg
-cstrike/gfx/arload/maps/ze_blackmesa_3.jpg
-cstrike/gfx/arload/maps/ze_blackmesa_v9_1.jpg
-cstrike/gfx/arload/maps/ze_blackmesa_v9_2.jpg
-cstrike/gfx/arload/maps/ze_blackmesa_v9_3.jpg
-cstrike/gfx/arload/maps/ze_boat_escape_dg_b2_1.jpg
-cstrike/gfx/arload/maps/ze_boat_escape_dg_b2_2.jpg
-cstrike/gfx/arload/maps/ze_boat_escape_dg_b2_3.jpg
-cstrike/gfx/arload/maps/ze_boatescape_ap_1.jpg
-cstrike/gfx/arload/maps/ze_boatescape_ap_2.jpg
-cstrike/gfx/arload/maps/ze_boatescape_ap_3.jpg
-cstrike/gfx/arload/maps/ze_boatescape_b5_1.jpg
-cstrike/gfx/arload/maps/ze_boatescape_b5_2.jpg
-cstrike/gfx/arload/maps/ze_boatescape_b5_3.jpg
-cstrike/gfx/arload/maps/ze_catacombs_v1_1.jpg
-cstrike/gfx/arload/maps/ze_catacombs_v1_2.jpg
-cstrike/gfx/arload/maps/ze_catacombs_v1_3.jpg
-cstrike/gfx/arload/maps/ze_chavo_defense_b3_1.jpg
-cstrike/gfx/arload/maps/ze_chavo_defense_b3_2.jpg
-cstrike/gfx/arload/maps/ze_chavo_defense_b3_3.jpg
-cstrike/gfx/arload/maps/ze_classic_pg_1.jpg
-cstrike/gfx/arload/maps/ze_classic_pg_2.jpg
-cstrike/gfx/arload/maps/ze_classic_pg_3.jpg
-cstrike/gfx/arload/maps/ze_destruccion_b4_1.jpg
-cstrike/gfx/arload/maps/ze_destruccion_b4_2.jpg
-cstrike/gfx/arload/maps/ze_destruccion_b4_3.jpg
-cstrike/gfx/arload/maps/ze_destruccion_xmas_1.jpg
-cstrike/gfx/arload/maps/ze_destruccion_xmas_2.jpg
-cstrike/gfx/arload/maps/ze_destruccion_xmas_3.jpg
-cstrike/gfx/arload/maps/ze_dust2_fix1_1.jpg
-cstrike/gfx/arload/maps/ze_dust2_fix1_2.jpg
-cstrike/gfx/arload/maps/ze_dust2_fix1_3.jpg
-cstrike/gfx/arload/maps/ze_egypt_ap_1.jpg
-cstrike/gfx/arload/maps/ze_egypt_ap_2.jpg
-cstrike/gfx/arload/maps/ze_egypt_ap_3.jpg
-cstrike/gfx/arload/maps/ze_isla_escape_1.jpg
-cstrike/gfx/arload/maps/ze_isla_escape_2.jpg
-cstrike/gfx/arload/maps/ze_isla_escape_3.jpg
-cstrike/gfx/arload/maps/ze_isla_nublar_ap_b2_1.jpg
-cstrike/gfx/arload/maps/ze_isla_nublar_ap_b2_2.jpg
-cstrike/gfx/arload/maps/ze_isla_nublar_ap_b2_3.jpg
-cstrike/gfx/arload/maps/ze_jurassickpark_ap_navidad_1.jpg
-cstrike/gfx/arload/maps/ze_jurassickpark_ap_navidad_2.jpg
-cstrike/gfx/arload/maps/ze_jurassickpark_ap_navidad_3.jpg
-cstrike/gfx/arload/maps/ze_jurassicpark2_ap_1.jpg
-cstrike/gfx/arload/maps/ze_jurassicpark2_ap_2.jpg
-cstrike/gfx/arload/maps/ze_jurassicpark2_ap_3.jpg
-cstrike/gfx/arload/maps/zg_departments_1.jpg
-cstrike/gfx/arload/maps/zg_departments_2.jpg
-cstrike/gfx/arload/maps/zg_departments_3.jpg
-cstrike/gfx/arload/maps/zl_boss_scorpion_alpha_1.jpg
-cstrike/gfx/arload/maps/zl_boss_scorpion_alpha_2.jpg
-cstrike/gfx/arload/maps/zl_boss_scorpion_alpha_3.jpg
-cstrike/gfx/arload/maps/zm_ark_snow_colours_v1_1.jpg
-cstrike/gfx/arload/maps/zm_ark_snow_colours_v1_2.jpg
-cstrike/gfx/arload/maps/zm_ark_snow_colours_v1_3.jpg
-cstrike/gfx/arload/maps/zm_big_mario_1.jpg
-cstrike/gfx/arload/maps/zm_big_mario_2.jpg
-cstrike/gfx/arload/maps/zm_big_mario_3.jpg
-cstrike/gfx/arload/maps/zm_clinic_hl2go_1.jpg
-cstrike/gfx/arload/maps/zm_clinic_hl2go_2.jpg
-cstrike/gfx/arload/maps/zm_clinic_hl2go_3.jpg
-cstrike/gfx/arload/maps/zm_compilation_1.jpg
-cstrike/gfx/arload/maps/zm_compilation_2.jpg
-cstrike/gfx/arload/maps/zm_compilation_3.jpg
-cstrike/gfx/arload/maps/zm_cross_1.jpg
-cstrike/gfx/arload/maps/zm_cross_2.jpg
-cstrike/gfx/arload/maps/zm_cross_3.jpg
-cstrike/gfx/arload/maps/zm_dust_world_fb_1.jpg
-cstrike/gfx/arload/maps/zm_dust_world_fb_2.jpg
-cstrike/gfx/arload/maps/zm_dust_world_fb_3.jpg
-cstrike/gfx/arload/maps/zm_dusts_1.jpg
-cstrike/gfx/arload/maps/zm_dusts_2.jpg
-cstrike/gfx/arload/maps/zm_dusts_3.jpg
-cstrike/gfx/arload/maps/zm_evil_dust_snow_1.jpg
-cstrike/gfx/arload/maps/zm_evil_dust_snow_2.jpg
-cstrike/gfx/arload/maps/zm_evil_dust_snow_3.jpg
-cstrike/gfx/arload/maps/zm_fdust2x2_1.jpg
-cstrike/gfx/arload/maps/zm_fdust2x2_2.jpg
-cstrike/gfx/arload/maps/zm_fdust2x2_3.jpg
-cstrike/gfx/arload/maps/zm_five_1.jpg
-cstrike/gfx/arload/maps/zm_five_2.jpg
-cstrike/gfx/arload/maps/zm_five_3.jpg
-cstrike/gfx/arload/maps/zm_foda_1.jpg
-cstrike/gfx/arload/maps/zm_foda_2.jpg
-cstrike/gfx/arload/maps/zm_foda_3.jpg
-cstrike/gfx/arload/maps/zm_fox_v5_1.jpg
-cstrike/gfx/arload/maps/zm_fox_v5_2.jpg
-cstrike/gfx/arload/maps/zm_fox_v5_3.jpg
-cstrike/gfx/arload/maps/zm_franqeeto_final_1.jpg
-cstrike/gfx/arload/maps/zm_franqeeto_final_2.jpg
-cstrike/gfx/arload/maps/zm_franqeeto_final_3.jpg
-cstrike/gfx/arload/maps/zm_fun_world_2_1.jpg
-cstrike/gfx/arload/maps/zm_fun_world_2_2.jpg
-cstrike/gfx/arload/maps/zm_fun_world_2_3.jpg
-cstrike/gfx/arload/maps/zm_necko_ak47_1.jpg
-cstrike/gfx/arload/maps/zm_necko_ak47_2.jpg
-cstrike/gfx/arload/maps/zm_necko_ak47_3.jpg
-cstrike/gfx/arload/maps/zm_nose_1.jpg
-cstrike/gfx/arload/maps/zm_nose_2.jpg
-cstrike/gfx/arload/maps/zm_nose_3.jpg
-cstrike/gfx/arload/maps/zm_restart_v3_1.jpg
-cstrike/gfx/arload/maps/zm_restart_v3_2.jpg
-cstrike/gfx/arload/maps/zm_restart_v3_3.jpg
-cstrike/gfx/arload/maps/zm_tonga_1.jpg
-cstrike/gfx/arload/maps/zm_tonga_2.jpg
-cstrike/gfx/arload/maps/zm_tonga_3.jpg
-cstrike/gfx/arload/maps/zm_tonga_remake_1.jpg
-cstrike/gfx/arload/maps/zm_tonga_remake_2.jpg
-cstrike/gfx/arload/maps/zm_tonga_remake_3.jpg
-cstrike/gfx/arload/maps/zm_toxic_house2_1.jpg
-cstrike/gfx/arload/maps/zm_toxic_house2_2.jpg
-cstrike/gfx/arload/maps/zm_toxic_house2_3.jpg
-cstrike/gfx/arload/maps/zm_virus_t_1.jpg
-cstrike/gfx/arload/maps/zm_virus_t_2.jpg
-cstrike/gfx/arload/maps/zm_virus_t_3.jpg
-cstrike/gfx/arload/maps/zpl_ap_arg_legoinfection_1.jpg
-cstrike/gfx/arload/maps/zpl_ap_arg_legoinfection_2.jpg
-cstrike/gfx/arload/maps/zpl_ap_arg_legoinfection_3.jpg
-cstrike/gfx/arload/maps/zpl_ap_argentumfortuna_1.jpg
-cstrike/gfx/arload/maps/zpl_ap_argentumfortuna_2.jpg
-cstrike/gfx/arload/maps/zpl_ap_argentumfortuna_3.jpg
-cstrike/gfx/arload/maps/zpl_ap_expert_1.jpg
-cstrike/gfx/arload/maps/zpl_ap_expert_2.jpg
-cstrike/gfx/arload/maps/zpl_ap_expert_3.jpg
-cstrike/gfx/arload/maps/zpl_foda_neon_1.jpg
-cstrike/gfx/arload/maps/zpl_foda_neon_2.jpg
-cstrike/gfx/arload/maps/zpl_foda_neon_3.jpg
-cstrike/gfx/arload/maps/zpl_india_attack_1.jpg
-cstrike/gfx/arload/maps/zpl_india_attack_2.jpg
-cstrike/gfx/arload/maps/zpl_india_attack_3.jpg
-cstrike/gfx/arload/maps/zpl_poolday1_1.jpg
-cstrike/gfx/arload/maps/zpl_poolday1_2.jpg
-cstrike/gfx/arload/maps/zpl_poolday1_3.jpg
-cstrike/gfx/arload/maps/zre_chavo_gs_1.jpg
-cstrike/gfx/arload/maps/zre_chavo_gs_2.jpg
-cstrike/gfx/arload/maps/zre_chavo_gs_3.jpg
-cstrike/gfx/arload/maps/zs_angra_nest_1.jpg
-cstrike/gfx/arload/maps/zs_angra_nest_2.jpg
-cstrike/gfx/arload/maps/zs_angra_nest_3.jpg
-cstrike/gfx/arload/maps/zs_frozen_boss_1.jpg
-cstrike/gfx/arload/maps/zs_frozen_boss_2.jpg
-cstrike/gfx/arload/maps/zs_frozen_boss_3.jpg
-cstrike/gfx/arload/maps/zs_revenant_arena_1.jpg
-cstrike/gfx/arload/maps/zs_revenant_arena_2.jpg
-cstrike/gfx/arload/maps/zs_revenant_arena_3.jpg
