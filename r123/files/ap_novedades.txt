@@ -1,0 +1,33 @@
+﻿¡Bienvenido a ARGENTUM Client 1.2.0!
+
+LA ACTUALIZACIÓN MÁS GRANDE DEL CLIENTE
+• Opciones nuevas, ordenadas y a escala en cualquier resolución.
+• ESTILO: elegí MODERNO o CLÁSICO (el CS 1.6 de siempre). Tema ARGENTUM o
+   PERSONALIZADO con la ventanita de colores del CS. Fondo del menú: imagen,
+   video animado o tu propio GIF. Sonidos del menú estilo CS2.
+• Menú de compra moderno estilo CS2 (con MODERNO). Con CLÁSICO, el del 1.6.
+• HUD > Mira - Avanzada: estilos, vista previa, presets y códigos para
+   compartir tu mira (AP-XXXX). Los números se escriben.
+• HUD > HUD - Moderna: tamaño, lugar y color. Botón AJUSTAR EN EL JUEGO
+   (o hud_ajustar): la movés mirándola con flechas y ruedita.
+• Retrato 3D de tu personaje con su arma en la HUD Moderna.
+• Radar moderno, killfeed ARGENTUM e indicador de impacto moderno.
+• Mezclador de sonido en ventana aparte: general, música y cada tipo de sonido.
+• Demos: F10 graba siempre (con aviso), F9 marca un momento y comandos
+   demo_ultima, demo_galeria, demo_pausa, demo_rapido, demo_lento.
+• MULTINÚCLEO opcional (Opciones > ARGENTUM).
+
+MÁS FPS Y MÁS ESTABLE
+• El juego arranca con -nofbo -nojoy -high y sin optimizaciones de pantalla
+   completa de Windows: muchos más FPS en placas integradas.
+• FPS sin tope (fps_max 1000), menú y consola sin costo de FPS.
+• Grabar demos y abrir el TAB ya no dan tirones.
+• Se quitó todo lo que no se usaba (incluido el modo seguro).
+
+IMPORTANTE
+Los colores de ESTILO se aplican al reabrir el juego.
+ARGENTUM PROJECT CUENTA CON SU PROPIO ACTUALIZADOR. Cualquier link que no
+esté verificado es ESTAFA, SCAM o MALWARE. Guiate siempre por el link oficial
+del Discord de ARGENTUM Project: https://discord.gg/AzNaeWf37P
+
+EL CLIENTE ES 100% GRATIS. No se vende y nadie lo patrocina.
