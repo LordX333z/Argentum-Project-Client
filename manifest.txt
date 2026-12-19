@@ -1,67 +1,42 @@
 ARGENTUM-UPDATE 1
-version=1.1.103
-label=1.1.9
-base=https://raw.githubusercontent.com/LordX333z/Argentum-Project-Client/main/r11103/files/
+version=1.2.0
+label=1.2.0
+base=https://raw.githubusercontent.com/LordX333z/Argentum-Project-Client/main/r120/files/
 [notes]
-¡Bienvenido a ARGENTUM Client 1.1.9!
+¡Bienvenido a ARGENTUM Client 1.2.0!
 
-NUEVO
-• Pantalla de carga moderna: vista real de cualquier mapa, datos del server
-   (jugadores y ping) y tips.
-• Perfil en Opciones: nivel, rango por horas, kills, muertes, K/D, arma
-   favorita y récords.
-• Insignias para desbloquear (¡algunas secretas y de temporada!), colores
-   y marcos para tu perfil. Compartí tu tarjeta en Discord.
-• Versión del cliente en la esquina del menú y horas jugadas en Discord.
-• Más rendimiento: menos memoria, sin tirones y más FPS en mapas zombie.
-• FOV al instante, sensibilidad pareja en cualquier FOV y perfil POTATO mejorado.
-• HUD con brillo neón que sigue la forma de los paneles, en el color de tu HUD.
-• Indicador de daño celeste.
-• BINDS: ventana propia en HD con el teclado completo (Opciones > ARGENTUM).
-   Tocá una tecla y escribí el comando.
-• 33 marcos de avatar que se desbloquean con logros. Se ven en tu perfil y en
-   el marcador (TAB) para los que usan ARGENTUM Client.
-• Música de la intro: subí o bajá el volumen con la ruedita del mouse.
-• Más FPS: prioridad alta (-high -nojoy), FPS libres en el menú, nada se
-   dibuja minimizado y OpenGL sin cambios de estado repetidos.
-• MODO LIVIANO para PCs de bajos recursos (botón en Opciones > ARGENTUM).
-• Marcos más gruesos, dibujados alrededor de tu avatar en el TAB.
-• cl_arma_baja 1: el arma más abajo y atrás (estilo TF2), la mira no cambia.
-• cl_limpieza_mapa 1: sin fuego, humo ni niebla decorativos de los mapas ZE/ZM.
-• El próximo mapa se precarga cuando el server lo anuncia (carga más rápida).
-• Nueva música del menú.
-• Disparos y paredes siempre limpios. cl_efectos 0/1/2 para el resto de los efectos.
-• Carga más rápida y sin escrituras innecesarias al disco.
-• Marcos del TAB en HD: nítidos y completos en cualquier resolución.
-• Nuevo marco MATADERO: energía maldita roja y azul que se cruzan.
-• Tus ajustes (como cl_carga_moderna 0) se guardan al cerrar el juego.
-• HUD Moderna: elegí el color con hud_moderna_color "R G B" o un nombre
-   (celeste, rojo, verde, violeta, dorado...) cuando no usás RGB.
-• Lista de armas (hud_fastswitch 0) con los íconos y el color de la HUD Moderna.
-• ARMAS ARGENTOS (Opciones > ARGENTUM o cl_armas_argentos 1): guantes argentos en
-   todas las armas. TT con los tatuajes, CT con manga oscura y parches PFA y ARGENTUM.
-• Opciones más grande y se puede agrandar con el mouse: los textos largos entran.
-• Chat moderno: pasá el mouse por un mensaje y hacé click para copiarlo.
-   Si te nombran, el mensaje se resalta.
-• Horas y perfil protegidos: si alguien edita los archivos a mano, no cuentan.
-• Comandos: ap_benchmark (mide FPS) y ap_perfil_cpu (mide el procesador);
-   los resultados quedan en Documentos\ARGENTUM.
-• Carpeta del juego limpia: sin archivos sueltos de ARGENTUM.
+LA ACTUALIZACIÓN MÁS GRANDE DEL CLIENTE
+• Opciones nuevas, ordenadas y a escala en cualquier resolución.
+• ESTILO: elegí MODERNO o CLÁSICO (el CS 1.6 de siempre). Tema ARGENTUM o
+   PERSONALIZADO con la ventanita de colores del CS. Fondo del menú: imagen,
+   video animado o tu propio GIF. Sonidos del menú estilo CS2.
+• Menú de compra moderno estilo CS2 (con MODERNO). Con CLÁSICO, el del 1.6.
+• HUD > Mira - Avanzada: estilos, vista previa, presets y códigos para
+   compartir tu mira (AP-XXXX). Los números se escriben.
+• HUD > HUD - Moderna: tamaño, lugar y color. Botón AJUSTAR EN EL JUEGO
+   (o hud_ajustar): la movés mirándola con flechas y ruedita.
+• Retrato 3D de tu personaje con su arma en la HUD Moderna.
+• Radar moderno, killfeed ARGENTUM e indicador de impacto moderno.
+• Mezclador de sonido en ventana aparte: general, música y cada tipo de sonido.
+• Demos: F10 graba siempre (con aviso), F9 marca un momento y comandos
+   demo_ultima, demo_galeria, demo_pausa, demo_rapido, demo_lento.
+• MULTINÚCLEO opcional (Opciones > ARGENTUM).
 
-IMPORTANTE
-ARGENTUM PROJECT CUENTA CON SU PROPIO ACTUALIZADOR. Cualquier link que no
-esté verificado es ESTAFA, SCAM o MALWARE. Guiate siempre por el link oficial
-del Discord de ARGENTUM Project: https://discord.gg/AzNaeWf37P
-
-EL CLIENTE ES 100% GRATIS. No se vende y nadie lo patrocina.
+MÁS FPS Y MÁS ESTABLE
+• El juego arranca con -nofbo -nojoy -high y sin optimizaciones de pantalla
+   completa de Windows: muchos más FPS en placas integradas.
+• FPS sin tope (fps_max 1000), menú y consola sin costo de FPS.
+• Grabar demos y abrir el TAB ya no dan tirones.
+• Se quitó todo lo que no se usaba (incluido el modo seguro).
 [files]
-8ebb7b60bf6adc309074df99bc089837244be310117bd80398052d1a1780b871 1240064 ArgentumLauncher.exe
+aab5df43a3da461b1400b3f70db31a26529b69ac33398c84e8860a8ea8eb8080 550400 ArgentumDemos.exe
+b2e622247d595dc614ffe5af2ce8b3612e2384841c6b5d9dddbdfc0ae22be7c5 1251328 ArgentumLauncher.exe
 b2d20beb3601c6d3a7183e4c829b379fa8c30c3257266ec2cb15e9262aa06a5b 14034 CHANGELOG_ARGENTUM_CLIENT.txt
-722b76873f8b444abdbccc3ed0903bbc5ade4e494e101d0e6f17fc20a1d2bc01 7 ap_label.txt
-d093ba183f48bd31b8e4fd900cb11ce0d6e9de886356f486da680befea55edd8 1422 ap_novedades.txt
-4c2436eb32f33502ddad7d281f9695d771dbf80965aec9d24b898beb1bbe4ed7 134656 cstrike/cl_dlls/arghud.dll
+9f77034b1eb57d24f21ac7deb65c9cc99f63b72775e311f1f280ab2b6c2e06a2 5 ap_label.txt
+f296a9b24f6d241f7cb1aa3c8fcc879de5c8cc7b6e12deac7be91ae5fb9a9b6d 1819 ap_novedades.txt
+daa45b73773ea700b72194b44e63a19610436e68f2592a58b02449f04269af3e 160256 cstrike/cl_dlls/arghud.dll
 efe9be787a1686d28ac279a60067414c373fec7ac94e7eb90c9446ea8ec26279 1824256 cstrike/cl_dlls/client.dll
-cc512a3ce0436a7e506ca2a2fa780dc3aaca7b0bb3e5f1ea5cf30057dd1aca21 6501 cstrike/commandmenu.txt
+b68be3dced06e36afeda47e7b809fec165af47e1b71dd765e66b281222171785 6578 cstrike/commandmenu.txt
 8a0c2ca6334d6e58c72be3762b93583e5b4c195ed60ecd2d7704b6ca52d2c2fb 97964 cstrike/gfx/arghud/char_bg.tga
 debf8f60b57b208f58fd21f567654bf0c5e4ffcb6a07abeaa13a12fa6175bc40 1580 cstrike/gfx/arghud/dollar.tga
 1c785f7b515f968fbce6e25bd10888435a84e339714ee010b1e5f009f0ba7909 21436 cstrike/gfx/arghud/dollar_bg.tga
@@ -119,7 +94,42 @@ a8cf26997f070c694061f221990f00b9bde874a4bf30cb2b6cd9b7a1375eea6d 30644 cstrike/g
 5b671b87099a6d53566c5fd34eb041c066f9708c4c6539778363b55f8d0b75dc 30644 cstrike/gfx/arghud/weapons/xm1014.tga
 bb0e3992170a153444ebc6acd5a40166b9164a2b5c2c3d5c8a65ad3f33ecde7f 165989 cstrike/gfx/arload/default.jpg
 a2eb01971e8dcd6fb55a48edd1b1a2fd7cf740afd7316d000d5aa421c73f8f4f 22835 cstrike/gfx/arload/logo.png
-39e839074a21964da5ad9b5ce9e27dbe8433d80b5a05cc2a7e7330099c7349bc 7881 cstrike/gfx/arload/tips.txt
+752a32fdd30a1ea4a7d33c562c764171153cdf7823e765828785c6b86a10fe1f 8709 cstrike/gfx/arload/tips.txt
+2db02cf56e27d2f5f260c769275aab33f0212bb77a40d9c066f831f3fe9789e1 3120 cstrike/gfx/shell/kb_act.lst
+2cb1d47ef02673c6ffe7ea2bf6e783e5be9f6b4cba68ad2abac4bd802f53cb8c 38396 cstrike/gfx/vgui/ak47_r.tga
+c1c67f2855246dab56655a58c2f7450363ea69a47643ba1417c54c9d0a7de04e 38716 cstrike/gfx/vgui/aug_r.tga
+68ff778f1fe12cf9f62e819ec729ab8ec5bf2b126bfcb84bbc65434f2ad8ab3c 42428 cstrike/gfx/vgui/awp_r.tga
+3e94c0d354c5f29ecec2b088c8472b1abfd319a5ac6ea7c1a5ad9b3160d27b64 48005 cstrike/gfx/vgui/defuser_r.tga
+9743be02b0d08ff541f2338c2a6b120cd2479427482d415b1dedeee720b45e12 17122 cstrike/gfx/vgui/deserteagle_r.tga
+e06b64e878c26ebe2414906f4e5e3c0843cb8ebc1e3557cf69041cbbf542b180 23895 cstrike/gfx/vgui/elites_r.tga
+0d8f9b46cd58a8b6b257ff6f8388f4e4db5e8d5bddac9094abf70f6f0887c91b 14653 cstrike/gfx/vgui/famas_r.tga
+054f581d09cdbc2922076b3cd7181eb12a2447716a70755d45c7727320c72507 15627 cstrike/gfx/vgui/fiveseven_r.tga
+384ed89cfcbbf90e5803f72cdf3d41fb03df18803870a0168b067fb2df54ceea 46854 cstrike/gfx/vgui/flashbang_r.tga
+9a364148844f20af069363eda6373f4a9993e5ca9f6d23e585fef1350535fe91 22134 cstrike/gfx/vgui/g3sg1_r.tga
+9e18d074e852787311001da105a81e7506cb59bfe7e34588b660b040e145ba57 41703 cstrike/gfx/vgui/galil_r.tga
+0df51974fe2ae4a14932ee32d63e95be56df224915e5356531e74d39ee7e982c 25838 cstrike/gfx/vgui/glock18_r.tga
+e5e2593b903cc68bda9620e442f0803b84705dfad0007aafbaed100a272c5abe 47179 cstrike/gfx/vgui/hegrenade_r.tga
+2c019cdac67a253f98ff5e3312b6479d27c963d9df4374972a34e33d2e00dda2 46917 cstrike/gfx/vgui/kevlar_r.tga
+95d1bae8e2c1b9b439a8d80e6c1a10675ffaa07ffabb6610cbea9bace4658861 46570 cstrike/gfx/vgui/kevlarhelmet_r.tga
+88097cdd3a2f2cf626d40d941a903348ddc984ab2acac514ea9643ffdb9e3fea 22337 cstrike/gfx/vgui/m249_r.tga
+2a4387875afef2cc400bde1c92bcb650ab0169d129600ba7fb1511deb47de927 26423 cstrike/gfx/vgui/m3_r.tga
+db2eca025b1caf4eb88f853d06deea0bf1b17f47cdfc8d01a0f5d7cd5d9d4615 41894 cstrike/gfx/vgui/m4a1_r.tga
+79b3df469fd1b475a4722ad70aa59471ff7965b227b1f5836ea172aebf870996 35149 cstrike/gfx/vgui/mac10_r.tga
+a6289f719f1d30030a113f1b7afca818dceac589e552c205664f1cfd20c86e75 41665 cstrike/gfx/vgui/mp5_r.tga
+093ccec68dfa7c52548297dc2103f7aeaecf03efdc427c5a4e1862c2c91bb177 44342 cstrike/gfx/vgui/nightvision_r.tga
+3f37e9590489a50269bda37cc79caf4f2796dc4328cdb4e1ef3efd918fe26911 14935 cstrike/gfx/vgui/p228_r.tga
+23933fdb86aee75617d5fbbdbd5567bb988ec8cec18c6366a2fd4e3f89f97845 28688 cstrike/gfx/vgui/p90_r.tga
+90dbf62af2dc9ac9ac0ec5313f342560a411d27bc30488d3139dddd03e3772d5 21972 cstrike/gfx/vgui/primammoclip.tga
+ab68baf8bd05608cbd6092b4e458424ab983a8f5f2448da7e1ac0da1af591447 43118 cstrike/gfx/vgui/scout_r.tga
+761816d46d58b80199ee1e556e6ce47b782555ff203c8b431f4ec649e9c78850 15533 cstrike/gfx/vgui/secammoclip.tga
+a3276b9dba78ae94f462a5fcc9567dc1cbaaa980910b17e40cc0b2a4a4f093ae 44130 cstrike/gfx/vgui/sg550_r.tga
+83ea9bc8377f97cbdf5a1b1a7bfd470239f8d66c73d2ddbaca0da20cfc451b17 38711 cstrike/gfx/vgui/sg552_r.tga
+c913abf63629962a1b26adfabaea2b5b6ecf6a4935eef3f333f65223d481117b 76184 cstrike/gfx/vgui/shield_r.tga
+83a474626d5c0394590052f92626e258ca386f9a07635bc36a164ef85c38bb5f 47101 cstrike/gfx/vgui/smokegrenade_r.tga
+22994c18f60026af8b7c83008a2cfb7cad7601b0ed1f0cd19e6ee652639e493d 34056 cstrike/gfx/vgui/tmp_r.tga
+61fd1bd9f17d4d3f2bd4ff89eba2c8883154732140db26e5f40289e5572d79cb 39299 cstrike/gfx/vgui/ump45_r.tga
+301bb0232753b64c692182de9015abb381446620edfba422b9719ee14c0e5e61 21531 cstrike/gfx/vgui/usp45_r.tga
+0e9e5da7b54e70eb4f9227e91a6388ece750cd1e29228d0841fddd77a50c5935 30705 cstrike/gfx/vgui/xm1014_r.tga
 4e8dc5f96a1637ad61f20e2ffed185d3a62bd64e2e74773c8ee8c01241003158 4897773 cstrike/media/gamestartup.mp3
 0eefa9ce71c81dbda8ae5555a7afea5adcdee09073f16ef55ea43e7d6315c41b 701424 cstrike/models/argentos/shield/v_shield_deagle.mdl
 aa61c94f6e3a729fd53c20fe57ed6f8e6107ed6989f57b99d3e45af33696ea51 703300 cstrike/models/argentos/shield/v_shield_fiveseven.mdl
@@ -193,15 +203,73 @@ d8bff71969799b44c2a38249ecac0822a26fda2b7a85f7d96de881056207c93c 906 cstrike/per
 3645f3151449e036a85f7e1ee891d773d25aac0fde33fee62eb59af1b1e457ec 903 cstrike/perfiles/rendimiento_calidad.cfg
 c57653b3658f84cc4b7411255fe2be517682f971d2c35e741fcb0cfb9fcf9800 860 cstrike/perfiles/rendimiento_competitivo.cfg
 2035ecb1ac6d93507a187f37e6c066415fcadd833c0ba9667e82c213d9b96d49 1349 cstrike/perfiles/rendimiento_liviano.cfg
-1eef5cb5808f7b89c34ab04b8ec73f09cc38a7f650fbb3c0173a5904999be682 1358 cstrike/perfiles/rendimiento_potato.cfg
+6b6b157d1b4d62bc518769fbd3f3c9d0dd7391ac0d041ef13fda506425c42d47 1380 cstrike/perfiles/rendimiento_potato.cfg
+3da18ca2c3d91141cd7faf2701ff0c4b4497d8c194b19c7c79faa59c5750ce23 1496 cstrike/perfiles/rendimiento_ultra.cfg
+d3369b203ec2254e6732b021649a8644b2c563f24ec9ef61893762d0badef1a4 19066 cstrike/resource/ClientScheme.res
+c37999360c83c726a2f35e6e314bf83d7ea47e56453abe6bd2fad3a7d60afdaf 1175 cstrike/resource/GameMenu.res
 7a2564eb5ce8722ec3f5091d8648976a4a3c351e351b4ba81704a46a732de956 4146 cstrike/resource/OptionsSubHudMiscPage.res
-a87c4153f0b9f7cce475f903c7e40558512025704e99454c08aa83f7e372e732 12105 cstrike/resource/TrackerScheme.res
+9e35602f0b98a3cf6b2b7675b8bce37f00a08663e61f6399bdb0039a017d137f 13177 cstrike/resource/TrackerScheme.res
+1e9b94a5624be6ab519f1b1617144b8081fa1813c10d8dc23d277cca6c980ee5 895 cstrike/resource/apbase/BackgroundLayout.txt
+0c1113563b99fd690247562c9de388f4c615cd62ecdc7d58bb7daa01e4bdb38c 1022 cstrike/resource/apbase/BackgroundScheme.txt
+d3369b203ec2254e6732b021649a8644b2c563f24ec9ef61893762d0badef1a4 19066 cstrike/resource/apbase/ClientScheme_clasico.res
+4843be8ec99265e7cb34999b13ce81c38ed154811beb0f09b242bb56693a94d2 19752 cstrike/resource/apbase/ClientScheme_moderno.res
+3d4b58478fc3d1c6420dd8ccd87e5af97ec66caaaf7d8806ca8d9344f7e0b0bc 10229 cstrike/resource/apbase/OptionsSubHudCrosshairPage.res
+7766d30a1727c2f137c561e86350beb1c5154f6be19504103c96ec312e73056e 4204 cstrike/resource/apbase/OptionsSubHudCrosshairSniperPage.res
+7a2564eb5ce8722ec3f5091d8648976a4a3c351e351b4ba81704a46a732de956 4146 cstrike/resource/apbase/OptionsSubHudMiscPage.res
+9e35602f0b98a3cf6b2b7675b8bce37f00a08663e61f6399bdb0039a017d137f 13177 cstrike/resource/apbase/TrackerScheme_clasico.res
+37aff6769a66a711e8592433b02cd7105c33f4e191a855b40739541969d058a8 18158 cstrike/resource/apbase/TrackerScheme_moderno.res
+2c8e23dfcbe7b40f9d539ef419ee847e2e6f56f9f864df6f7542380af59d625e 3466 cstrike/resource/apbase/UI_clasico/BuyEquipment.res
+e97e97b83220301b35a99ce392bd82bcd1dcf0c156d84555aa36926814b3c34e 4112 cstrike/resource/apbase/UI_clasico/BuyEquipment_CT.res
+cc8526c4a488bbac7c54f95469d508d330356a78eddd4887c8f65db50cb0ef63 3421 cstrike/resource/apbase/UI_clasico/BuyEquipment_TER.res
+cae549e0ea8b6f68ccbdfe7602bcf44a39d5689d2238b2be5f1ece788352ec3f 1483 cstrike/resource/apbase/UI_clasico/BuyMachineguns.res
+9b9794673f6507a24bf22b654cdd30e9f3b9a567f485e0bf506db03320737a2e 523 cstrike/resource/apbase/UI_clasico/BuyMenu.res
+ee75118c7eff5176310cd27812e18adce2fa821e2eb0925aa7bbec5c87cdc5f3 2974 cstrike/resource/apbase/UI_clasico/BuyPistols_CT.res
+f1acb6a8f4689a02f33323f75946e84c38f2e830adf96fc1edc577deb32cee12 2968 cstrike/resource/apbase/UI_clasico/BuyPistols_TER.res
+219e92e983191861053327f0ffa4380192cb1eb41d0ae7a67f2e607e662de8ec 3141 cstrike/resource/apbase/UI_clasico/BuyRifles_CT.res
+232ae4b52a94956e5a6b3bfcf0d47c29b0c41f23b6b889cfeb0f4200289d9ce6 3172 cstrike/resource/apbase/UI_clasico/BuyRifles_TER.res
+66c104c524adf6cc6758cfa9d9558a9de4e1095efe101cb5af6af59dce346ed6 1824 cstrike/resource/apbase/UI_clasico/BuyShotguns.res
+5f62d46dd5aa6887f8193d005a40ad5f34079cf7b31fcc010b2510fb9c1bbcc4 2483 cstrike/resource/apbase/UI_clasico/BuySubMachineguns_CT.res
+695d23a1d736e9a64ad2fd792533655b7323c717b0740df80ac7b3b2452bfb47 2532 cstrike/resource/apbase/UI_clasico/BuySubMachineguns_TER.res
+c3fe17ca49e228ce8bdfaad3980357374369c4594e314908b028cbea3b124125 5693 cstrike/resource/apbase/UI_clasico/MainBuyMenu.res
+c30c58760abaf1c9dc4a657562a57cca470a63b575a0aa0201cceec3d467c9e8 6665 cstrike/resource/apbase/UI_moderno/BuyEquipment_CT.res
+6d075ec57a538f99cd3cb7d54ff5de276190e45a6811ad772c1f760e20665780 5370 cstrike/resource/apbase/UI_moderno/BuyEquipment_TER.res
+ee32f44820a9f3b4995b8202a712d28ef1accf4b3741c842ffde0c78743aab79 1844 cstrike/resource/apbase/UI_moderno/BuyMachineguns.res
+ee32f44820a9f3b4995b8202a712d28ef1accf4b3741c842ffde0c78743aab79 1844 cstrike/resource/apbase/UI_moderno/BuyMachineguns_CT.res
+ee32f44820a9f3b4995b8202a712d28ef1accf4b3741c842ffde0c78743aab79 1844 cstrike/resource/apbase/UI_moderno/BuyMachineguns_TER.res
+718a254a436ec90bf616b2551f6bb5e07d34c8c707607b388fec8db6fd870639 4393 cstrike/resource/apbase/UI_moderno/BuyPistols_CT.res
+63d8e014f31f2e39e2179c5b7b47c457028eafb8a5c945ae6cadc2875972dbf4 4378 cstrike/resource/apbase/UI_moderno/BuyPistols_TER.res
+8dc93a9893f841a0b16986f7e51d17f1385df60193982d8a0b736c2e445874d7 4975 cstrike/resource/apbase/UI_moderno/BuyRifles_CT.res
+1842b18c6e778728853da334adc45d9589840205ffee9f8684f61acf8d7477ea 5013 cstrike/resource/apbase/UI_moderno/BuyRifles_TER.res
+cd15723c8202785f651dfec88e6a7308557fc3b6c459ad9614adbb5568116a4c 2479 cstrike/resource/apbase/UI_moderno/BuyShotguns.res
+cd15723c8202785f651dfec88e6a7308557fc3b6c459ad9614adbb5568116a4c 2479 cstrike/resource/apbase/UI_moderno/BuyShotguns_CT.res
+cd15723c8202785f651dfec88e6a7308557fc3b6c459ad9614adbb5568116a4c 2479 cstrike/resource/apbase/UI_moderno/BuyShotguns_TER.res
+187f2fc8ffdaac0c056b709a11bffd0968da5cf0f9e060838e1ef83120904dd0 3720 cstrike/resource/apbase/UI_moderno/BuySubMachineguns_CT.res
+7dfdf945e022134d090eac9762a5d0cc2bd892b2a903348ce96e6dfc9d06cd6c 3777 cstrike/resource/apbase/UI_moderno/BuySubMachineguns_TER.res
+441851ed69c97e4451435ba1fdca353a2f03e16498f21508f9d8a91d92eff013 8290 cstrike/resource/apbase/UI_moderno/MainBuyMenu.res
+3ba8e30fcee10f7066cf77bfea68bdb305f55307b5d8c1802a4a3ccb1207d523 70 cstrike/resource/apbase/anim_BackgroundLayout.txt
+aceb19f2acd311e946fef2c0e683dac70253ad558c6239576e835c144b3e5f11 170 cstrike/resource/apbase/anim_BackgroundScheme.txt
+9c136e58be86b1d9be794d9dad38cef41d7327883c83c5602005277a35c463fb 3325 cstrike/resource/apbase/servers/DialogAddServer.res
+d483f61a27d762e3daff77809f4f0588bafbe3ee548613a2bc6e2e51775a3d06 9207 cstrike/resource/apbase/servers/DialogGameInfo.res
+fd42f18027f7a3020f18ba8b66cacf906853fcb77359c083690ae78a727b2cec 9283 cstrike/resource/apbase/servers/DialogGameInfo_AutoRetry.res
+3cd879340d34ee25ba3d315433ab4838f36f4240e2e34d07371c5428d5d71aa9 1139 cstrike/resource/apbase/servers/DialogServerBrowser.res
+ea4faff33a9c2db928305266e5740c6b848492a58718be23a9ca83172baa2a2b 2914 cstrike/resource/apbase/servers/DialogServerPassword.res
+05275d0ac5de7ed2f4ac2e8b9a20232a5eed26df4e69ca2949cd7cc6858452f5 7367 cstrike/resource/apbase/servers/InternetGamesPage.res
+874946b3d178db05b43d7ab08c53ade169d992ab9405f80bd2f90ec53a6c5c6b 9195 cstrike/resource/apbase/servers/InternetGamesPage_Filters.res
+caa3d177b490fbffb72d54e1f1715d44f47594fcb1d220e462445e7095e72746 46739804 cstrike/resource/background/ap_fondo.apv
+aa421722ebe50ebcec654c3f5d9e07b84aa0ad5debb2177f5fd461488ad7b6e3 274 cstrike/resource/background/ap_vacio.tga
 a4109108dc6799ccf358fc96e1a435ecfd3278e166aaf1927d179579acf66a4b 11133 cstrike/sound/ap/insignia.mp3
+2713617a84f5531cd30cf5e8c7a738629f78693d97a92b74957e6c727a30ec63 10628 cstrike/sound/ap_ui/buttonclick.wav
+4689ae62535abe544e5c811ae6fbc858e5ad94d2f0d88388fb1a5f1923de8913 5336 cstrike/sound/ap_ui/buttonclickrelease.wav
+f093a8344d7cf52e04043e895ec4c01f26bfdb1114eac85f6553435b14d9a6af 4012 cstrike/sound/ap_ui/buttonrollover.wav
+913eb849c7bf587dd28ce2e4dc5290722e4160a348a4c9441ab1321438033262 7034 cstrike/sprites/320_pain.spr
+b917ccec5c321e044d53c5c9264369d30f41036834dfe891519a54dbf8f8ae1b 25466 cstrike/sprites/640_pain.spr
 08ae290d025e3e3000f5264dce450e78d25ba1d931ff10f3e7992addbf44791a 101272 hl.exe
 2fbf55cb7d032283083f38bcc9b71ebc40083e1820f8eed67f59671260a308cc 192382 intro/egg.bin
 c61e3ef1fce4b6161725b4f7ff42639c5571e637ca5bc5f1b3865cb7b12a3264 5912456 intro/intro.mp4
+305c580e0253e19ac928f3c47ce9483c67d953ba0d341c85a80b159ec52dcb61 4821264 intro/intro_alt.mp3
+6e1ba7a6dc67658c9746499245dd0e93abee7181f660a6cef19803cbf03e9422 22176854 intro/intro_alt.mp4
 e26bc63d3e013f70fc3da717f2e79bd56e1acec605887cd9be30b1a4abeabf26 3562744 intro/intro_music.mp3
-9ea573933a96dbcc531d77436fe9e1fcccd63000677c350fb855e1fdbe793847 514048 libdiscord_orig.dll
+23b405413c35af81ea3ca30a46043c38c1a7423648d8411d279de4e50d2bd7f2 678912 libdiscord_orig.dll
 9687233435f78a1bb9aa1575670af25b7ed85d6feab90b002361f68423ddc9db 1991168 valve/cl_dlls/GameUI.dll
 28e76ea48a8673879cac997d1b8544bb71a97f90efc2cab029b05ff5222a0c4d 11190 valve/gfx/vgui2/ap_b_deag.tga
 39663529f7faa27fcf58d4092daf7ab10d45cbf509e36660be2f8a249657ab43 10468 valve/gfx/vgui2/ap_b_deag_off.tga
@@ -379,7 +447,10 @@ f120c8f24e43bd08b5140013b95dd84ba93ee3a928da94beddfdd382538b58f6 4858 valve/gfx/
 b2d7f2711ef56e8b57a2a41d94890aac01ce5e2a4150b14c0bc670137bba2e3b 4935 valve/gfx/vgui2/ap_w_ump45.tga
 8a8c104014d970a530fcf7311784927c9b45029ce4d2937c86fadcb7c4fc6b8b 3302 valve/gfx/vgui2/ap_w_usp.tga
 9dab877454cadaf6ac2a83da13ad70403ee48ec8b8b5b40a6e1ca7c04550d0d2 5862 valve/gfx/vgui2/ap_w_xm1014.tga
+c079e2c598e418d5ff7d8ed96f2e3bb0ba97499eb360bc3de7203f5cf9252b05 6044 valve/resource/OptionsSubMouse.res
 52b1e5a94380872040424d7c95c5441deb14a898647ff09d5f1ce23ec0df0a97 7530 valve/resource/OptionsSubVideo.res
+4c7de29212de7046bbd01b9ce8d073dbda38473751aefac8bb983ef256f025f7 53930 valve/resource/gameui_english.txt
+a5503c372e647fe015f9ff2a744eea1b186a56beb908916536bb4993bf638a8d 57314 valve/resource/gameui_spanish.txt
 [delete]
 Verificar_Argentum.bat
 Verificar_Argentum.ps1
