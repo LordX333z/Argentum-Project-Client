@@ -1,12 +1,12 @@
 ARGENTUM-UPDATE 1
-version=1.0.0
-base=https://raw.githubusercontent.com/LordX333z/Argentum-Project-Client/main/rbeta1/files/
+version=1.0.1
+base=https://raw.githubusercontent.com/LordX333z/Argentum-Project-Client/main/rbeta2/files/
 [notes]
 ARGENTUM Client BETA (64 bits)
-Versión de prueba basada en la beta de GoldClient: más actualizada y optimizada.
-Tiene tus mismos mapas, armas, skins y config de ARGENTUM Client.
-Algunas funciones de ARGENTUM (HUD Moderna, demos con F10, galería) no están en la BETA.
-Si algo falla, abrí ARGENTUM Client normal.
+• Colores de menús y Opciones exactamente como ARGENTUM Client.
+• Discord muestra que estás jugando a ARGENTUM Client.
+• Sin "Servidor aleatorio" en el menú y sin servidores rusos: en Favoritos están los de ARGENTUM Project.
+• Usa tus mismos mapas, armas, skins y config. La HUD Moderna, F10 y la galería no están en la BETA.
 [files]
 f8ad0523004838b02bdb835cd41222fe9b22019399c7035c9fce2f34479fb356 842240 bin/chromehtml.dll
 8ea9e47e2bec6510e2e7cf98566e39068fef25d842efea89fcc9fbef778e88e9 349696 bin/core.dll
@@ -52,7 +52,7 @@ abe5597c399a5781df7ab41772161039c3f661cf3b14a354bcf79ea8cff4a004 905728 bin/x64/
 d3fbdd2566217143ca9c8afa509788b353670225c9703d35514b780bcb8e409f 446464 bin/x64/core.dll
 221d744207fca3f0c29df167184697ad1ff4a779e2fb4bffc1ac3cdb0c97e9f1 242176 bin/x64/demoplayer.dll
 6942f880c4895a890c371758adf0906486d0914f604a430b3d2887436e5656c9 316416 bin/x64/filesystem_stdio.dll
-7e65a5c8ae471605a53ef1158cb28eb465c94e7f1487ca039b66017e15ccbda8 5362688 bin/x64/hw.dll
+ede53ccf34de02c52b11fed7a66e6ac3df05e43be13cb616328359e62e4c017f 5362688 bin/x64/hw.dll
 fe46470b28f66592d40cdff4a00406a40aadfd52d1d48b6ccbc0b28c911ab4c5 1076736 bin/x64/imagesystem.dll
 7f3ac5e84e806ef4b66ee91cf8411620bac5f3a7bff0778ad4ea5b05bbaa3d1c 1018880 bin/x64/launcher.dll
 a5ca3ed388949002789c25ad086b150203a3bb76964c2dfebb0345ebca652922 850432 bin/x64/launcherui.dll
@@ -361,7 +361,7 @@ acf857911644462fb90e365db235e00051c244f5410c47ab8a0a8e72c3f67c7d 433 platform/co
 74a256dfae376ea225dad837a97a24d52d9740993974eb3ff03da5bef836f428 2411 platform/config/InGameDialogConfig.vdf
 599f68a4ddde8f1b693360834497da497ea86eec58976797e776ed0bfc1dcd90 2175 platform/config/MapConfig.vdf
 5bfe39cf6f94bc868d51bf8b6b079681ce721c0f7f47fe593704abae5d38af22 1192 platform/config/ServerBrowser.vdf
-e5d140237ee1a58cbb5a5855e529994ba570d58e2a2f3e3660aec6cd2d89f4cf 2585 platform/config/serverbrowser_history.vdf
+365657090b236c9fc34f91bd2c816935305d35a38f7746c12ad2f5b0fbd826a4 626 platform/config/serverbrowser_history.vdf
 eaf7c107cfd795fba6e92adbd1dfba77b413c1bf55ed691e5eefd38d8a473fbe 328 platform/render.bin
 49b7a5b8703ae8358b3c8252d198c8d622cc25c80b7addbeb1e9a46384575a15 2483 platform/resource/avatar_64round.tga
 3a9cb46d84c3b006b3d9dd402df7db3b08a5593fdd32fab146ce3300cff0754a 7915 platform/resource/bg_fade.tga
@@ -414,7 +414,7 @@ a5311273bd68fd4d871321cfd25d9ed6633f53576cf66bf9e24b2e8e91e15448 1600 platform/r
 dd862431508fe7676058cd992820b02cfe577d8337e960cd94f852371c572cc9 1438 platform/resource/platform_tchinese.txt
 6973377a8b6c05a6190d4dfe03e08b70e5879ed7f75c71d1350d2748771c7760 1574 platform/resource/platform_thai.txt
 c9c1a47137e9901422f6dde29dfa50dd15dee0591431c8cc58c18991f8c2c336 802 platform/resource/round_corner.tga
-7fe60fc770145874e478f9e141bc620f30631492aca4fdfdfe7ff9a9ac7fe98f 16505 platform/resource/TrackerScheme.res
+d87247f18b5d5bfae7584047bf32bcc747a3be31481fdd2cb6eebe47612e6d37 13543 platform/resource/TrackerScheme.res
 565e2f9fbf784bffe4260030c21e35eeaf2500e038267932b91a6ee5258bd646 3183 platform/resource/Updater.res
 a21514ab08d7396a84a517c34fd26a00c35e5b7771f64e7f718794ed8a7751bc 1866 platform/resource/updater_english.txt
 5d7439c6fa3f657659f161dc04b2b9ca3d6971c7d80dfb0fcf13fdd052bd6645 1068 platform/resource/updater_icon.tga
@@ -506,7 +506,7 @@ f7f205cd25d8aede7702f0adf5e1eb7fd5b8da99851dd80d8aa0915e779ff0a0 668672 valve/bi
 ef2790e99a83fdf9d9475466f60b81a3dc04c55549b9106cd30c937d0432799e 1784320 valve/bin/gameui.dll
 efe9673812f2603612679327ac2312cdca68317821d977f8986174e6dd062bdf 81920 valve/bin/particleman.dll
 820b7d028f43af557e2c612eedb48402b6e2932ec739f9257198b9d2ab2d651d 1135104 valve/bin/server.dll
-aa68ea2456cc9cd75f4d58bc85fe998d158799554300e7a2c61422952cdd251a 2204160 valve/bin/x64/gameui.dll
+7925237d7b97167938e4042b162512b63d124b130a3b155a11417e7ddd73ba43 2204160 valve/bin/x64/gameui.dll
 b9ac3a6c455fa54a11d4f00f8248909800b8b19f84e84bb35e826e4c137f262d 129636 valve/cached.wad
 f7f205cd25d8aede7702f0adf5e1eb7fd5b8da99851dd80d8aa0915e779ff0a0 668672 valve/cl_dlls/client.dll
 3627e354feeacf205bf0385285e6eab6392cf1dbe7860be17ca02bc24fa3da41 1987072 valve/cl_dlls/GameUI.dll

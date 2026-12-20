@@ -1,0 +1,22 @@
+// this file defines the contents of the platform menu
+"Platform"
+{
+	"Menu"
+	{
+		"Servers"
+		{
+			"dll"			"bin/serverbrowser.dll"
+			"dll_x64"		"bin/x64/serverbrowser.dll"
+			"dll_linux64"	"bin/x64/serverbrowser_linux.so"
+			"interface"		"VGuiModuleServerBrowser001"
+			"MenuName"		"#App_Servers"
+			"Hidden"		"1"
+		}
+		"Friends"
+		{
+			"dll"			"friends/friendsui.dll"
+			"interface"		"VGuiModuleTracker001"
+			"MenuName"		"#App_Friends"
+		}
+	}
+}
