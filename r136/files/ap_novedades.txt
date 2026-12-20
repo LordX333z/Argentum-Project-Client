@@ -1,0 +1,10 @@
+﻿ARGENTUM CLIENT 1.2.6
+• Arreglo importante de video: se había colado una configuración de video de otra PC (resolución, frecuencia, placa de video y el modo de dibujo DX11). Eso podía dejar el monitor sin señal, mostrar la imagen corrida o achicada a un costado, y hacer que la resolución y otras opciones no se guardaran. Ahora cada PC usa su propia configuración y lo que elijas en Opciones se guarda.
+• La primera vez después de esta actualización el juego puede abrir con la resolución de tu escritorio: elegí la tuya en Opciones > Video y ya queda guardada.
+• FOV al instante en plena partida (menú H, Opciones > Video o default_fov).
+• Discord como antes: "En el menú, wacho 🧉", entrando al server, bajando recursos y el server y mapa donde estás, con el logo y los botones de ARGENTUM.
+• Sigue todo: HUD Default / HUD Moderna en Opciones > HUD, chat moderno, aviso al grabar demos con F10, marcas con F9 y Galería de Demos.
+
+ARGENTUM CLIENT ES 100% GRATIS. No se vende y nadie lo patrocina.
+ARGENTUM Project tiene su propio actualizador: cualquier otro link es ESTAFA o MALWARE.
+Discord oficial de ARGENTUM Project: https://discord.gg/AzNaeWf37P
