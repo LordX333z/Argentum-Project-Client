@@ -1,0 +1,11 @@
+﻿ARGENTUM CLIENT 1.2.2: MOTOR NUEVO DE GOLDCLIENT
+• ARGENTUM Client ahora corre sobre el motor más nuevo de GoldClient (diciembre): muchos más FPS y más estable.
+• El cliente vuelve a ser GoldClient puro y liviano con la identidad de ARGENTUM: intro, launcher, armas, fondos, logo y Discord.
+• El juego ya no se abre con prioridad forzada: igual que GoldClient.
+• La HUD Moderna, el RGB, F10, los marcos y la sección ARGENTUM vuelven en las próximas actualizaciones, rehechos para el motor nuevo y livianos.
+• El FOV sigue en el menú H.
+• Sigue ARGENTUM Client BETA (64 bits) en su propio acceso del escritorio.
+
+ARGENTUM CLIENT ES 100% GRATIS. No se vende y nadie lo patrocina.
+ARGENTUM Project tiene su propio actualizador: cualquier otro link es ESTAFA o MALWARE.
+Discord oficial de ARGENTUM Project: https://discord.gg/AzNaeWf37P
