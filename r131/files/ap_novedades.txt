@@ -1,0 +1,12 @@
+﻿ARGENTUM CLIENT 1.2.3
+• Motor del CS actualizado: ARGENTUM Client ahora usa el motor más nuevo de GoldClient (diciembre). Los problemas de la 1.2.0 venían de que el cliente seguía con un motor viejo, de noviembre: ahora va con muchos más FPS y más estable.
+• Vuelve el RGB, rehecho y liviano: HUD RGB y mira RGB desde el menú H > RGB (cl_hud_rgb / cl_crosshair_rgb y su velocidad). Si está apagado no hace absolutamente nada.
+• Sin "Servidor aleatorio" en el menú principal.
+• Menús con los colores de ARGENTUM otra vez (menú de compra, equipos, marcador y Opciones).
+• Menú H ordenado: FOV, velocímetro, contador de FPS y RGB.
+• Lo que sigue, de a una y bien optimizado: F10 para demos, la sección ARGENTUM (estadísticas, marcos y binds) y la HUD Moderna con el chat.
+• Sigue ARGENTUM Client BETA (64 bits) en su propio acceso del escritorio.
+
+ARGENTUM CLIENT ES 100% GRATIS. No se vende y nadie lo patrocina.
+ARGENTUM Project tiene su propio actualizador: cualquier otro link es ESTAFA o MALWARE.
+Discord oficial de ARGENTUM Project: https://discord.gg/AzNaeWf37P

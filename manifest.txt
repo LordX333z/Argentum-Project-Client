@@ -1,22 +1,23 @@
 ARGENTUM-UPDATE 1
-version=1.3.0
-label=1.2.2
-base=https://raw.githubusercontent.com/LordX333z/Argentum-Project-Client/main/r130/files/
+version=1.3.1
+label=1.2.3
+base=https://raw.githubusercontent.com/LordX333z/Argentum-Project-Client/main/r131/files/
 [notes]
-ARGENTUM CLIENT 1.2.2: MOTOR NUEVO DE GOLDCLIENT
-• ARGENTUM Client ahora corre sobre el motor más nuevo de GoldClient (diciembre): muchos más FPS y más estable.
-• El cliente vuelve a ser GoldClient puro y liviano con la identidad de ARGENTUM: intro, launcher, armas, fondos, logo y Discord.
-• El juego ya no se abre con prioridad forzada: igual que GoldClient.
-• La HUD Moderna, el RGB, F10, los marcos y la sección ARGENTUM vuelven en las próximas actualizaciones, rehechos para el motor nuevo y livianos.
-• El FOV sigue en el menú H.
+ARGENTUM CLIENT 1.2.3
+• Motor del CS actualizado: ARGENTUM Client ahora usa el motor más nuevo de GoldClient (diciembre). Los problemas de la 1.2.0 venían de que el cliente seguía con un motor viejo, de noviembre: ahora va con muchos más FPS y más estable.
+• Vuelve el RGB, rehecho y liviano: HUD RGB y mira RGB desde el menú H > RGB (cl_hud_rgb / cl_crosshair_rgb y su velocidad). Si está apagado no hace absolutamente nada.
+• Sin "Servidor aleatorio" en el menú principal.
+• Menús con los colores de ARGENTUM otra vez (menú de compra, equipos, marcador y Opciones).
+• Menú H ordenado: FOV, velocímetro, contador de FPS y RGB.
+• Lo que sigue, de a una y bien optimizado: F10 para demos, la sección ARGENTUM (estadísticas, marcos y binds) y la HUD Moderna con el chat.
 • Sigue ARGENTUM Client BETA (64 bits) en su propio acceso del escritorio.
 
 ARGENTUM CLIENT ES 100% GRATIS. No se vende y nadie lo patrocina.
 ARGENTUM Project tiene su propio actualizador: cualquier otro link es ESTAFA o MALWARE.
 Discord oficial de ARGENTUM Project: https://discord.gg/AzNaeWf37P
 [files]
-6bf27447a4b9a5f505e1670e4e4afeb4dd911e6305354d64903ece31765d82b9 7 ap_label.txt
-890611214c6601ba8c780fb840cf28c6db4714d4aac09b56e59d9268ff2c6528 865 ap_novedades.txt
+75f28e11038fb387b808467e1759a42dc9aa6994697e8b67e9c1b22e8f466e61 7 ap_label.txt
+162a729dc54034befd6ed521daf8698251d9c583f5f9aef460b22789243d23ff 1109 ap_novedades.txt
 aab5df43a3da461b1400b3f70db31a26529b69ac33398c84e8860a8ea8eb8080 550400 ArgentumDemos.exe
 342942f213fea95d9dc588f36f942edb5c8ccbc3c2d2b7b78f72a5650f765f92 1275392 ArgentumLauncher.exe
 b2d20beb3601c6d3a7183e4c829b379fa8c30c3257266ec2cb15e9262aa06a5b 14034 CHANGELOG_ARGENTUM_CLIENT.txt
@@ -25,7 +26,7 @@ dd624f01c5d61d655f512148d87f37819335d71c5aa0c7f0e37d4f3b177b37cf 1959936 cstrike
 564198971681763b5ea133cce8cc1deeb3883221702b8e8f387eedf6e994e426 2394112 cstrike/bin/x64/client.dll
 0dac83710956e77c89c28af697e7fdf8c48e85c8b325c03b8bc0f9d9ee8a76b8 2163200 cstrike/bin/x64/server.dll
 88d16019f0f417b2286d0a61b6b7a0304460399b5022998a6e148e6224ce63b4 1921536 cstrike/cl_dlls/client.dll
-124f16b3421ca3e411ddc065a1a96b20effc9d80d96b90f09f05cd1cbae25370 8555 cstrike/commandmenu.txt
+3cfb9dd9ad05e5a241f83f3d7b8eef23862be2e3df9a55c6b7ab5b34c8bc0170 6725 cstrike/commandmenu.txt
 8a0c2ca6334d6e58c72be3762b93583e5b4c195ed60ecd2d7704b6ca52d2c2fb 97964 cstrike/gfx/arghud/char_bg.tga
 debf8f60b57b208f58fd21f567654bf0c5e4ffcb6a07abeaa13a12fa6175bc40 1580 cstrike/gfx/arghud/dollar.tga
 1c785f7b515f968fbce6e25bd10888435a84e339714ee010b1e5f009f0ba7909 21436 cstrike/gfx/arghud/dollar_bg.tga
@@ -248,7 +249,7 @@ cd15723c8202785f651dfec88e6a7308557fc3b6c459ad9614adbb5568116a4c 2479 cstrike/re
 aa421722ebe50ebcec654c3f5d9e07b84aa0ad5debb2177f5fd461488ad7b6e3 274 cstrike/resource/background/ap_vacio.tga
 1e9b94a5624be6ab519f1b1617144b8081fa1813c10d8dc23d277cca6c980ee5 895 cstrike/resource/BackgroundLayout.txt
 0c1113563b99fd690247562c9de388f4c615cd62ecdc7d58bb7daa01e4bdb38c 1022 cstrike/resource/BackgroundScheme.txt
-059e621e03726ac9eb225ae63a1b1bdd5553257d2bc77de90bbed917da0f9c33 20256 cstrike/resource/ClientScheme.res
+d3369b203ec2254e6732b021649a8644b2c563f24ec9ef61893762d0badef1a4 19066 cstrike/resource/ClientScheme.res
 418b9b44e61f2111a97a5b11b6863d6ca75f0ccb9a61af43475037cb0a8547d2 1074 cstrike/resource/GameMenu.res
 9fdd6850c7fdfd19a9534343b9b8e0130dbcc1268b54b34c0b4d80307627b536 1507 cstrike/resource/icon_player_loading.tga
 40f20004c48d4abeb6d05c52632503e7931f7389d774fd5a899e9b2c3601884e 2215 cstrike/resource/icon_player_steam_unverified.tga
@@ -292,7 +293,8 @@ be7c061a2d36a3517c98412a06642f98985ab746e3d65c8d105d25b6ac77369c 39264 hl.exe
 2fbf55cb7d032283083f38bcc9b71ebc40083e1820f8eed67f59671260a308cc 192382 intro/egg.bin
 c61e3ef1fce4b6161725b4f7ff42639c5571e637ca5bc5f1b3865cb7b12a3264 5912456 intro/intro.mp4
 e26bc63d3e013f70fc3da717f2e79bd56e1acec605887cd9be30b1a4abeabf26 3562744 intro/intro_music.mp3
-8ffaa934249e2ceff3788b8f2f73b66257fd652f071db958e0bb9bae9db5a4ed 771584 libdiscord.dll
+980e1baddb20c10a3c7752b8ef03d46367e0c7e9610972a6b1fee47e2a239eac 44544 libdiscord.dll
+8ffaa934249e2ceff3788b8f2f73b66257fd652f071db958e0bb9bae9db5a4ed 771584 libdiscord_real.dll
 13e0de9de965834277950b6dc1c24f1079d30e98ab6adc013273f6a4262cf527 6998 platform/.appcache/appdata.cache
 822f655a1ad7cf4fb8504f90d7285fd39274ae2ba4974c057d3385dcded13e90 5486 platform/.appcache/appinfo.vdf
 2411d097b3cd3ac4af25b6a321b5e21247801ec43bb4991741700d6b8f0bd633 151648 platform/.appcache/assets/beta_2.6.0_2.6.0+965.g23a5775/cstrike.exe
@@ -382,7 +384,7 @@ acf857911644462fb90e365db235e00051c244f5410c47ab8a0a8e72c3f67c7d 433 platform/co
 3299be2a2bbe9e8961db10c9ebe1d5982148a0c465136e20f0b76d81196851d9 1028 platform/config/ServerBrowser.vdf
 4db085490b9d5bce41cb0f22c6c4e6ef6fb3ea083055bd0c5419de3bb8143f3c 116 platform/config/TurboNetConfigData.vdf
 cb54314f530a5a21d4d0efee8af7a95f155c5792a95c138cdc419f1d0891e6bb 328 platform/render.bin
-7fe60fc770145874e478f9e141bc620f30631492aca4fdfdfe7ff9a9ac7fe98f 16505 platform/resource/TrackerScheme.res
+3144843232d50c144d668e52d6e243c6430779bc11f6c863fc2c025c8feddd0a 13466 platform/resource/TrackerScheme.res
 565e2f9fbf784bffe4260030c21e35eeaf2500e038267932b91a6ee5258bd646 3183 platform/resource/Updater.res
 a21514ab08d7396a84a517c34fd26a00c35e5b7771f64e7f718794ed8a7751bc 1866 platform/resource/updater_english.txt
 5d7439c6fa3f657659f161dc04b2b9ca3d6971c7d80dfb0fcf13fdd052bd6645 1068 platform/resource/updater_icon.tga
@@ -423,7 +425,7 @@ ef2790e99a83fdf9d9475466f60b81a3dc04c55549b9106cd30c937d0432799e 1784320 valve/b
 efe9673812f2603612679327ac2312cdca68317821d977f8986174e6dd062bdf 81920 valve/bin/particleman.dll
 820b7d028f43af557e2c612eedb48402b6e2932ec739f9257198b9d2ab2d651d 1135104 valve/bin/server.dll
 aa68ea2456cc9cd75f4d58bc85fe998d158799554300e7a2c61422952cdd251a 2204160 valve/bin/x64/gameui.dll
-3627e354feeacf205bf0385285e6eab6392cf1dbe7860be17ca02bc24fa3da41 1987072 valve/cl_dlls/GameUI.dll
+673baf9dd51504dbf47260ed3b9389ac819891707305d253986a169c7e4e7bfd 1987072 valve/cl_dlls/GameUI.dll
 28e76ea48a8673879cac997d1b8544bb71a97f90efc2cab029b05ff5222a0c4d 11190 valve/gfx/vgui2/ap_b_deag.tga
 39663529f7faa27fcf58d4092daf7ab10d45cbf509e36660be2f8a249657ab43 10468 valve/gfx/vgui2/ap_b_deag_off.tga
 d7daa175c53946ca8cdef99a7299eff552dbf5fb6b151a6a15e6bb9edd75ae05 10892 valve/gfx/vgui2/ap_b_egg.tga
@@ -601,7 +603,7 @@ b2d7f2711ef56e8b57a2a41d94890aac01ce5e2a4150b14c0bc670137bba2e3b 4935 valve/gfx/
 8a8c104014d970a530fcf7311784927c9b45029ce4d2937c86fadcb7c4fc6b8b 3302 valve/gfx/vgui2/ap_w_usp.tga
 9dab877454cadaf6ac2a83da13ad70403ee48ec8b8b5b40a6e1ca7c04550d0d2 5862 valve/gfx/vgui2/ap_w_xm1014.tga
 d7e6908d185b4904f2a81b21a46f9bc93785cd1718339a3581deaf6ab97a247c 356 valve/liblist.gam
-6a90c78621c5b2cf2c80cfc09e6870c27b8c7e4327f8f3ef75580b434306bd82 14876 valve/resource/ClientScheme.res
+2ab606dd74abf4547ebfc5f6a839a2beab61bab864dd1d9ce0b0047ec1c4fe6c 14880 valve/resource/ClientScheme.res
 581ddb659630757419505fbe3fbb44f20eb7bf9191a3f6aaab0a8d028ccbd6b7 53940 valve/resource/gameui_english.txt
 0647013994a63e8d1fea0851dfe93862c8726413040b977cfafcf1c642ca6ca7 56056 valve/resource/gameui_russian.txt
 28bbc28aea6427824c4777270e0d881aba8ee6b67ffd0ccfd6777dd6d3561aa8 57328 valve/resource/gameui_spanish.txt
@@ -646,5 +648,4 @@ cstrike/resource/OptionsSubAdvanced.res
 cstrike/resource/OptionsSubKeyboard.res
 cstrike/resource/OptionsSubSystem.res
 libdiscord_orig.dll
-libdiscord_real.dll
 cstrike/cl_dlls/arghud.dll
