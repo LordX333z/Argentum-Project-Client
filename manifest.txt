@@ -1,13 +1,13 @@
 ARGENTUM-UPDATE 1
-version=1.2.8
-label=1.2.0
-base=https://raw.githubusercontent.com/LordX333z/Argentum-Project-Client/main/r128/files/
+version=1.2.9
+label=1.2.1
+base=https://raw.githubusercontent.com/LordX333z/Argentum-Project-Client/main/r129/files/
 [notes]
-LA ACTUALIZACIÓN: VUELVE LA ÉPOCA PRIME
-• El cliente vuelve a la base de su mejor época, cuando todo andaba liviano y fluido.
+ARGENTUM CLIENT 1.2.1: VUELVE LA ÉPOCA PRIME
+• El cliente vuelve a la base de su mejor época: liviano, fluido y con los FPS al máximo.
 • Se mantiene: HUD Moderna con el chat nuevo, HUD y mira RGB, FOV, F10 para grabar demos y Discord.
 • Vuelven las ARMAS ARGENTOS.
-• Vuelven los marcos del TAB, todos disponibles: tu marco va en userconfig.cfg con setinfo apfr (1 al 31). De arranque tenés el de ARGENTUM.
+• Marcos del TAB: todos disponibles. Elegí el tuyo al toque en el menú H > Marcos del TAB (queda guardado). Solo se dibujan con el TAB abierto: no gastan FPS.
 • Sin perfil, estadísticas, rangos ni insignias: nada extra corriendo mientras jugás.
 • Sigue ARGENTUM Client BETA (64 bits) en su propio acceso del escritorio.
 
@@ -15,14 +15,14 @@ ARGENTUM CLIENT ES 100% GRATIS. No se vende y nadie lo patrocina.
 ARGENTUM Project tiene su propio actualizador: cualquier otro link es ESTAFA o MALWARE.
 Discord oficial de ARGENTUM Project: https://discord.gg/AzNaeWf37P
 [files]
-9f77034b1eb57d24f21ac7deb65c9cc99f63b72775e311f1f280ab2b6c2e06a2 5 ap_label.txt
-3e07e2903d1aa957068c04d802d48fb261eb84b7f219af25469254c832094245 812 ap_novedades.txt
+d7c5f05b8f509e61cbb54803e95dedf5b328af81cd5456f7554fb2990f91acce 7 ap_label.txt
+ae3a5589fddfae1601f9e9cd7ca637c9f55c81a875dd68c5074bb8077ee95d61 840 ap_novedades.txt
 aab5df43a3da461b1400b3f70db31a26529b69ac33398c84e8860a8ea8eb8080 550400 ArgentumDemos.exe
-88e7abea5af0e8396e3253414e40ecb538c343f6fc2db67e58459d3bbe9fa3fd 1274880 ArgentumLauncher.exe
+8c608c2d1f7ef3630b9c05698b0b19d85057022dee8e20d1552e989263c118d9 1275392 ArgentumLauncher.exe
 b2d20beb3601c6d3a7183e4c829b379fa8c30c3257266ec2cb15e9262aa06a5b 14034 CHANGELOG_ARGENTUM_CLIENT.txt
 f5e5b32f246d829d85aa8f029f07db96131761d841bd60587a41e8ed264ee1b3 134656 cstrike/cl_dlls/arghud.dll
 efe9be787a1686d28ac279a60067414c373fec7ac94e7eb90c9446ea8ec26279 1824256 cstrike/cl_dlls/client.dll
-2152785c1b1430b0ccff0200df81e4e6f010a4192d32d3c44447c59a7ae78a5f 6680 cstrike/commandmenu.txt
+124f16b3421ca3e411ddc065a1a96b20effc9d80d96b90f09f05cd1cbae25370 8555 cstrike/commandmenu.txt
 8a0c2ca6334d6e58c72be3762b93583e5b4c195ed60ecd2d7704b6ca52d2c2fb 97964 cstrike/gfx/arghud/char_bg.tga
 debf8f60b57b208f58fd21f567654bf0c5e4ffcb6a07abeaa13a12fa6175bc40 1580 cstrike/gfx/arghud/dollar.tga
 1c785f7b515f968fbce6e25bd10888435a84e339714ee010b1e5f009f0ba7909 21436 cstrike/gfx/arghud/dollar_bg.tga
@@ -185,12 +185,16 @@ c7b66591cc00503f741e37ceb2436a582e05bc6a4c87ab81bf4d4a5ac3f0877c 933856 cstrike/
 f951c4bee5b77f4e6ae906b4da71c06f29d1c62e32aafcd56beae06707c99f48 1007268 cstrike/models/argentos/zurdo/v_ump45.mdl
 eae5c0fc8bcd93c0366a68978e408d395111ef77e51de20228fbbb35ebab7834 1085912 cstrike/models/argentos/zurdo/v_usp.mdl
 afc81fa623a108db231637484a58ed745f3f273f3f80b9b35cfeff0b7beee258 937748 cstrike/models/argentos/zurdo/v_xm1014.mdl
+819b45d9e7af1fac0c5d3ed68c6bdd4a17eb1057c46d07b518c75f51a1874333 199 cstrike/perfiles/red_4g.cfg
+1e24f5c24568e3a228dc978ee7dbd04556e365aa64f82f39a5b37c6595282bf0 200 cstrike/perfiles/red_fibra.cfg
+056e6e35fd2d792bdffbc2c5b02abe360a6d3c13769669406d7504173dae20bb 183 cstrike/perfiles/red_wifi.cfg
 6f2fc3a03b116dc8023d2308892f48e90c7cbe20f6774449b6928942238758f5 735 cstrike/perfiles/rendimiento_balanceado.cfg
 1ef9d71dd4678d68adc4c0307ef1272339bc318796c5825aa510b46a94bd76a7 732 cstrike/perfiles/rendimiento_calidad.cfg
 2dc7e2883b6506fbe695da324a2c0b4b085c616d6570b7a306bfd3cfe6162ca6 688 cstrike/perfiles/rendimiento_competitivo.cfg
 2035ecb1ac6d93507a187f37e6c066415fcadd833c0ba9667e82c213d9b96d49 1349 cstrike/perfiles/rendimiento_liviano.cfg
 b5fbb5e0e719dde54d110a294ca9bcb5ed649a0900f9b3f82f6f80e10dfbe7b8 1123 cstrike/perfiles/rendimiento_potato.cfg
 3da18ca2c3d91141cd7faf2701ff0c4b4497d8c194b19c7c79faa59c5750ce23 1496 cstrike/perfiles/rendimiento_ultra.cfg
+caac701323693b24405767fd636caf70d80067e9805fe926beaae278970d2afd 319 cstrike/perfiles/restaurar_fabrica.cfg
 3ba8e30fcee10f7066cf77bfea68bdb305f55307b5d8c1802a4a3ccb1207d523 70 cstrike/resource/apbase/anim_BackgroundLayout.txt
 aceb19f2acd311e946fef2c0e683dac70253ad558c6239576e835c144b3e5f11 170 cstrike/resource/apbase/anim_BackgroundScheme.txt
 1e9b94a5624be6ab519f1b1617144b8081fa1813c10d8dc23d277cca6c980ee5 895 cstrike/resource/apbase/BackgroundLayout.txt
