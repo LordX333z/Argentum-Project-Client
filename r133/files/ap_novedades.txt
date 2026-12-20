@@ -1,0 +1,11 @@
+﻿ARGENTUM CLIENT 1.2.5
+• VUELVE LA HUD MODERNA, igual que antes pero adaptada al motor nuevo y optimizada. Se elige en Opciones > HUD (HUD Default o HUD Moderna) o en el menú H > Visión > HUD.
+• Vuelve el CHAT MODERNO de la HUD Moderna: fondo negro, historial con la rueda del mouse, click para copiar un mensaje. Se puede apagar desde el menú H.
+• Vuelve el aviso de las demos como antes: al apretar F10 aparece el panel "GRABANDO DEMO" y al terminar "DEMO FINALIZADA".
+• Vuelve la GALERÍA DE DEMOS: botón "Galeria de Demos" en el menú principal (o el comando demo_galeria). Cada demo tiene su miniatura y con F9 marcás momentos mientras grabás.
+• Vuelven las opciones de RGB en Opciones > HUD y el campo de visión (FOV) en Opciones > Video. El FOV cambia al instante en plena partida.
+• Comandos para bindear: demo_ultima, demo_pausa, demo_rapido, demo_lento, demo_normal.
+
+ARGENTUM CLIENT ES 100% GRATIS. No se vende y nadie lo patrocina.
+ARGENTUM Project tiene su propio actualizador: cualquier otro link es ESTAFA o MALWARE.
+Discord oficial de ARGENTUM Project: https://discord.gg/AzNaeWf37P
