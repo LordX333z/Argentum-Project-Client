@@ -1,0 +1,11 @@
+﻿LA ACTUALIZACIÓN: VUELVE LA ÉPOCA PRIME
+• El cliente vuelve a la base de su mejor época, cuando todo andaba liviano y fluido.
+• Se mantiene: HUD Moderna con el chat nuevo, HUD y mira RGB, FOV, F10 para grabar demos y Discord.
+• Vuelven las ARMAS ARGENTOS.
+• Vuelven los marcos del TAB, todos disponibles: tu marco va en userconfig.cfg con setinfo apfr (1 al 31). De arranque tenés el de ARGENTUM.
+• Sin perfil, estadísticas, rangos ni insignias: nada extra corriendo mientras jugás.
+• Sigue ARGENTUM Client BETA (64 bits) en su propio acceso del escritorio.
+
+ARGENTUM CLIENT ES 100% GRATIS. No se vende y nadie lo patrocina.
+ARGENTUM Project tiene su propio actualizador: cualquier otro link es ESTAFA o MALWARE.
+Discord oficial de ARGENTUM Project: https://discord.gg/AzNaeWf37P
