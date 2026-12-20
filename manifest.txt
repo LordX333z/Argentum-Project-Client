@@ -1,22 +1,23 @@
 ARGENTUM-UPDATE 1
-version=1.3.4
+version=1.3.5
 label=1.2.6
-base=https://raw.githubusercontent.com/LordX333z/Argentum-Project-Client/main/r134/files/
+base=https://raw.githubusercontent.com/LordX333z/Argentum-Project-Client/main/r135/files/
 [notes]
 ARGENTUM CLIENT 1.2.6
-• FOV arreglado de verdad: ahora cambia en el momento, en plena partida, apenas lo cambiás (menú H, Opciones > Video o default_fov). No hace falta reconectar, morir ni cambiar de mapa. La mira del francotirador sigue haciendo zoom normal.
-• Sigue todo lo de la anterior: HUD Default / HUD Moderna en Opciones > HUD, chat moderno, aviso al grabar demos con F10, marcas con F9 y Galería de Demos en el menú principal.
-• Discord vuelve a ser como antes: "En el menú, wacho 🧉", "Metiéndose al server, un toque...", "Bajando recursos, aguantá un cacho" y el server y el mapa donde estás, con el logo de ARGENTUM y los botones de Discord y YouTube.
-• Mejoras de compatibilidad para distintas pantallas.
+• Arreglo importante de video: se había colado una configuración de video de otra PC (resolución, frecuencia y placa de video). Eso podía dejar el monitor sin señal, mostrar la imagen corrida o achicada a un costado, y hacer que la resolución y otras opciones no se guardaran. Ahora cada PC usa su propia configuración y lo que elijas en Opciones se guarda.
+• La primera vez después de esta actualización el juego puede abrir con la resolución de tu escritorio: elegí la tuya en Opciones > Video y ya queda guardada.
+• FOV al instante en plena partida (menú H, Opciones > Video o default_fov).
+• Discord como antes: "En el menú, wacho 🧉", entrando al server, bajando recursos y el server y mapa donde estás, con el logo y los botones de ARGENTUM.
+• Sigue todo: HUD Default / HUD Moderna en Opciones > HUD, chat moderno, aviso al grabar demos con F10, marcas con F9 y Galería de Demos.
 
 ARGENTUM CLIENT ES 100% GRATIS. No se vende y nadie lo patrocina.
 ARGENTUM Project tiene su propio actualizador: cualquier otro link es ESTAFA o MALWARE.
 Discord oficial de ARGENTUM Project: https://discord.gg/AzNaeWf37P
 [files]
 22630447b8d9504f4347722e0003c4ae1f243117b5a78e2ed6294cd0b2fb2493 7 ap_label.txt
-a4e7ab4297982b1b8a494a02ec1522a221fdbcf190c247aedc1008f3cb34350d 972 ap_novedades.txt
+d0befb6dfc994ce2c2eaa300edc638e157821758b1b620d68402a510166d0537 1170 ap_novedades.txt
 aab5df43a3da461b1400b3f70db31a26529b69ac33398c84e8860a8ea8eb8080 550400 ArgentumDemos.exe
-45373080ecf357db73ac05508417e1dc13f76efb2a2ba689d2ee9a082ceb6f10 1275392 ArgentumLauncher.exe
+a21a99c612e6a9200ca9a8576d49edb3c7e78d24e8f702cf10307f557b735ad4 1276416 ArgentumLauncher.exe
 b2d20beb3601c6d3a7183e4c829b379fa8c30c3257266ec2cb15e9262aa06a5b 14034 CHANGELOG_ARGENTUM_CLIENT.txt
 dd624f01c5d61d655f512148d87f37819335d71c5aa0c7f0e37d4f3b177b37cf 1959936 cstrike/bin/client.dll
 16b54181c2225835a1e896f85780a26e096e968090b668991f4d9ba10e8a6aac 1837568 cstrike/bin/server.dll
@@ -316,8 +317,6 @@ c0cd4f4763c1177e95fd2993db254d6d0a4c4a984599177aee9e07c73597d818 57827 platform/
 fdfae19155147730bc4ea929b14a64b3068ca0d99f7abfe12f7ddf41f6280e0c 25006 platform/.appcache/package.manifest
 4f4a77c93b79228fdfa1d5bea597b20c1c4493b145c34b31ea1848db7942b464 50502 platform/.appcache/packageinfo.vdf
 479026c8a28ace851ae36d583d46276ff7d4f7e6517423b1220662a475e19d01 85062 platform/.appcache/storage/index.vdf
-e04eda6e41ba01efc0e8d5c21246c4d775f304ca0e0b371807319f90658202be 51 platform/.appcache/telemetry/adapter.bin
-3d2b377c7cfe30920da98f749e11d2b937153da22d0b42105973ac756a7f5c85 36 platform/.appcache/telemetry/install.ack
 731a1eed1be98fa04deca38ce2ba2bdcf3d1cc52da38b8220158f408495b3448 617052 platform/cef/chrome_100_percent.pak
 2036af7b3b89ff56bd296d4cc4c4f5060afefcb4d03af0ca76a12f557439c182 922095 platform/cef/chrome_200_percent.pak
 0b86b4dcd4b723fa319d4a4c2e5b29ad2d820228953c950614fcf9cf64f574d8 392589 platform/cef/locales/af.pak
@@ -376,12 +375,6 @@ de2f504a2206402da811f68c7f303e4fabc962d480bd5680aaace5136a9098a1 636288 platform
 5c5fabf303e9024f866c26c2355cfdc15cb0f725eb4494c1a12f317671034b1c 370357 platform/cef/locales/zh-CN.pak
 ea83e83ddbda199b132d502a40c2d394219a99a9b73975c6fe9804f703a161e7 370099 platform/cef/locales/zh-TW.pak
 f270aebdbbe8af8862a9d31a53bcdd0146c391cf8391035abc0ed33cc8f578d8 7499933 platform/cef/resources.pak
-91c490397143d21735d18e1ff8d0b77a0a23c470e6a12e0975c6e1c7c18a03f9 847 platform/config/App.vdf
-acf857911644462fb90e365db235e00051c244f5410c47ab8a0a8e72c3f67c7d 433 platform/config/CSBotConfig.vdf
-0fedfa8f8dfa9377709201931bc238fba876924fe247e4dda97f52a81696f0b4 114 platform/config/GoldNetConfigData.vdf
-90279720c746149a1681d4b85a85e2c132a334dac1e00364d7bc336fe954ac9e 2436 platform/config/InGameDialogConfig.vdf
-3299be2a2bbe9e8961db10c9ebe1d5982148a0c465136e20f0b76d81196851d9 1028 platform/config/ServerBrowser.vdf
-4db085490b9d5bce41cb0f22c6c4e6ef6fb3ea083055bd0c5419de3bb8143f3c 116 platform/config/TurboNetConfigData.vdf
 cb54314f530a5a21d4d0efee8af7a95f155c5792a95c138cdc419f1d0891e6bb 328 platform/render.bin
 3144843232d50c144d668e52d6e243c6430779bc11f6c863fc2c025c8feddd0a 13466 platform/resource/TrackerScheme.res
 565e2f9fbf784bffe4260030c21e35eeaf2500e038267932b91a6ee5258bd646 3183 platform/resource/Updater.res
@@ -399,7 +392,6 @@ ea4faff33a9c2db928305266e5740c6b848492a58718be23a9ca83172baa2a2b 2914 platform/s
 874946b3d178db05b43d7ab08c53ade169d992ab9405f80bd2f90ec53a6c5c6b 9195 platform/servers/InternetGamesPage_Filters.res
 dbc9a1f85b6dfcc43e37c5e7038e6594d8c196b35548c947e671d9b8f5512c4d 1987 platform/servers/VACBannedConnRefusedDialog.res
 2a69606653869a6d77729bf73f5e63a976f8eb3fbb91d20d9c866dcf5a198b24 7396 platform/shaders/debugbox.vcs
-cb5203af054e0e5927b57bf6bc370a019654c5e796b1912e9066ca015cef44b2 3605236 platform/shaders/glcache
 cf780ef39864900939e66e68512783e2b69fe9b78eca67e5501ac7d28efac4f1 2776 platform/shaders/occlusion.vcs
 c823bb63759d509a30d9efb8f4584a87b341d9cfb8d13fa6fe925f4c96c2851e 3214 platform/shaders/present.vcs
 59774155144ff30f2b51a5760d43b6fb904223c0f078391b6c9a2e8a36bb1610 2232 platform/shaders/readback.vcs

@@ -1,0 +1,76 @@
+"Resource/goldnet/AccountProfile.res"
+{
+	"Avatar"
+	{
+		"ControlName"		"BitmapImagePanel"
+		"fieldName"		"Avatar"
+		"xpos"		"24"
+		"ypos"		"30"
+		"wide"		"64"
+		"tall"		"64"
+		"visible"		"1"
+		"enabled"		"1"
+		"paintbackground"		"1"
+	}
+	"LoginLabel"
+	{
+		"ControlName"		"Label"
+		"fieldName"		"LoginLabel"
+		"xpos"		"100"
+		"ypos"		"32"
+		"wide"		"189"
+		"tall"		"26"
+		"visible"		"1"
+		"enabled"		"1"
+		"textAlignment"		"west"
+		"font"		"DefaultBold"
+		"brighttext"		"1"
+	}
+	"EmailLabel"
+	{
+		"ControlName"		"Label"
+		"fieldName"		"EmailLabel"
+		"xpos"		"100"
+		"ypos"		"60"
+		"wide"		"221"
+		"tall"		"18"
+		"visible"		"1"
+		"enabled"		"1"
+		"textAlignment"		"west"
+		"font"		"DefaultSmall"
+		"dulltext"		"1"
+	}
+	"HeaderDivider"
+	{
+		"ControlName"		"Divider"
+		"fieldName"		"HeaderDivider"
+		"xpos"		"24"
+		"ypos"		"106"
+		"wide"		"297"
+		"tall"		"1"
+		"visible"		"1"
+	}
+	"StatsView"
+	{
+		"ControlName"		"EditablePanel"
+		"fieldName"		"StatsView"
+		"xpos"		"24"
+		"ypos"		"120"
+		"wide"		"297"
+		"tall"		"224"
+		"visible"		"1"
+		"enabled"		"1"
+	}
+	"GearButton"
+	{
+		"ControlName"		"MenuButton"
+		"fieldName"		"GearButton"
+		"xpos"		"297"
+		"ypos"		"33"
+		"wide"		"24"
+		"tall"		"24"
+		"visible"		"1"
+		"enabled"		"1"
+		"tabPosition"		"1"
+	}
+}
