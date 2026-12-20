@@ -1,0 +1,9 @@
+﻿ARGENTUM CLIENT 1.2.6
+• FOV arreglado de verdad: ahora cambia en el momento, en plena partida, apenas lo cambiás (menú H, Opciones > Video o default_fov). No hace falta reconectar, morir ni cambiar de mapa. La mira del francotirador sigue haciendo zoom normal.
+• Sigue todo lo de la anterior: HUD Default / HUD Moderna en Opciones > HUD, chat moderno, aviso al grabar demos con F10, marcas con F9 y Galería de Demos en el menú principal.
+• Discord vuelve a ser como antes: "En el menú, wacho 🧉", "Metiéndose al server, un toque...", "Bajando recursos, aguantá un cacho" y el server y el mapa donde estás, con el logo de ARGENTUM y los botones de Discord y YouTube.
+• Mejoras de compatibilidad para distintas pantallas.
+
+ARGENTUM CLIENT ES 100% GRATIS. No se vende y nadie lo patrocina.
+ARGENTUM Project tiene su propio actualizador: cualquier otro link es ESTAFA o MALWARE.
+Discord oficial de ARGENTUM Project: https://discord.gg/AzNaeWf37P

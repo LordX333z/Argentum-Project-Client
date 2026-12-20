@@ -1,31 +1,29 @@
 ARGENTUM-UPDATE 1
-version=1.3.3
-label=1.2.5
-base=https://raw.githubusercontent.com/LordX333z/Argentum-Project-Client/main/r133/files/
+version=1.3.4
+label=1.2.6
+base=https://raw.githubusercontent.com/LordX333z/Argentum-Project-Client/main/r134/files/
 [notes]
-ARGENTUM CLIENT 1.2.5
-• VUELVE LA HUD MODERNA, igual que antes pero adaptada al motor nuevo y optimizada. Se elige en Opciones > HUD (HUD Default o HUD Moderna) o en el menú H > Visión > HUD.
-• Vuelve el CHAT MODERNO de la HUD Moderna: fondo negro, historial con la rueda del mouse, click para copiar un mensaje. Se puede apagar desde el menú H.
-• Vuelve el aviso de las demos como antes: al apretar F10 aparece el panel "GRABANDO DEMO" y al terminar "DEMO FINALIZADA".
-• Vuelve la GALERÍA DE DEMOS: botón "Galeria de Demos" en el menú principal (o el comando demo_galeria). Cada demo tiene su miniatura y con F9 marcás momentos mientras grabás.
-• Vuelven las opciones de RGB en Opciones > HUD y el campo de visión (FOV) en Opciones > Video. El FOV cambia al instante en plena partida.
-• Comandos para bindear: demo_ultima, demo_pausa, demo_rapido, demo_lento, demo_normal.
+ARGENTUM CLIENT 1.2.6
+• FOV arreglado de verdad: ahora cambia en el momento, en plena partida, apenas lo cambiás (menú H, Opciones > Video o default_fov). No hace falta reconectar, morir ni cambiar de mapa. La mira del francotirador sigue haciendo zoom normal.
+• Sigue todo lo de la anterior: HUD Default / HUD Moderna en Opciones > HUD, chat moderno, aviso al grabar demos con F10, marcas con F9 y Galería de Demos en el menú principal.
+• Discord vuelve a ser como antes: "En el menú, wacho 🧉", "Metiéndose al server, un toque...", "Bajando recursos, aguantá un cacho" y el server y el mapa donde estás, con el logo de ARGENTUM y los botones de Discord y YouTube.
+• Mejoras de compatibilidad para distintas pantallas.
 
 ARGENTUM CLIENT ES 100% GRATIS. No se vende y nadie lo patrocina.
 ARGENTUM Project tiene su propio actualizador: cualquier otro link es ESTAFA o MALWARE.
 Discord oficial de ARGENTUM Project: https://discord.gg/AzNaeWf37P
 [files]
-5e7c925a7f21dd846ece070bac1369556080299cccb7ba2046609c451231feb6 7 ap_label.txt
-b17851957487da8657938c2d6507ff523209d7ab2e62210eadf15dd7a33b5b04 1131 ap_novedades.txt
+22630447b8d9504f4347722e0003c4ae1f243117b5a78e2ed6294cd0b2fb2493 7 ap_label.txt
+a4e7ab4297982b1b8a494a02ec1522a221fdbcf190c247aedc1008f3cb34350d 972 ap_novedades.txt
 aab5df43a3da461b1400b3f70db31a26529b69ac33398c84e8860a8ea8eb8080 550400 ArgentumDemos.exe
-342942f213fea95d9dc588f36f942edb5c8ccbc3c2d2b7b78f72a5650f765f92 1275392 ArgentumLauncher.exe
+45373080ecf357db73ac05508417e1dc13f76efb2a2ba689d2ee9a082ceb6f10 1275392 ArgentumLauncher.exe
 b2d20beb3601c6d3a7183e4c829b379fa8c30c3257266ec2cb15e9262aa06a5b 14034 CHANGELOG_ARGENTUM_CLIENT.txt
 dd624f01c5d61d655f512148d87f37819335d71c5aa0c7f0e37d4f3b177b37cf 1959936 cstrike/bin/client.dll
 16b54181c2225835a1e896f85780a26e096e968090b668991f4d9ba10e8a6aac 1837568 cstrike/bin/server.dll
 564198971681763b5ea133cce8cc1deeb3883221702b8e8f387eedf6e994e426 2394112 cstrike/bin/x64/client.dll
 0dac83710956e77c89c28af697e7fdf8c48e85c8b325c03b8bc0f9d9ee8a76b8 2163200 cstrike/bin/x64/server.dll
 c0b26815b249508e3c3e8b75276681e3be15cbd836319238d2b852ed79f61e35 160256 cstrike/cl_dlls/arghud.dll
-cf59d4823d76ce6f09d02578d6955e967ff2dadf09256f9d200f5aa2de39ef90 1921536 cstrike/cl_dlls/client.dll
+bc77b76fce0813e5fd8efebacd7c60598def4a62717b1c46d47986b549cc89fb 1921536 cstrike/cl_dlls/client.dll
 107c8f35a9d4f35bee243cba9782407c097af77fa296f077b88dbcb437366c8b 6990 cstrike/commandmenu.txt
 c669bef83527180e7172b5fb0f1200a4416ce08ebbbf0f39a11afafdd08ce7f0 1642 cstrike/config_default.cfg
 8a0c2ca6334d6e58c72be3762b93583e5b4c195ed60ecd2d7704b6ca52d2c2fb 97964 cstrike/gfx/arghud/char_bg.tga
@@ -294,7 +292,7 @@ be7c061a2d36a3517c98412a06642f98985ab746e3d65c8d105d25b6ac77369c 39264 hl.exe
 2fbf55cb7d032283083f38bcc9b71ebc40083e1820f8eed67f59671260a308cc 192382 intro/egg.bin
 c61e3ef1fce4b6161725b4f7ff42639c5571e637ca5bc5f1b3865cb7b12a3264 5912456 intro/intro.mp4
 e26bc63d3e013f70fc3da717f2e79bd56e1acec605887cd9be30b1a4abeabf26 3562744 intro/intro_music.mp3
-c4dd1edfaeadd110ce11a278b6a0a962f9660dabef0f1f544cc6f480cdeb99af 169984 libdiscord.dll
+4d017d8fd3ec897eb1c59e7428e6894d456fb279fc9fe248e1897acc549c5631 172544 libdiscord.dll
 8ffaa934249e2ceff3788b8f2f73b66257fd652f071db958e0bb9bae9db5a4ed 771584 libdiscord_real.dll
 13e0de9de965834277950b6dc1c24f1079d30e98ab6adc013273f6a4262cf527 6998 platform/.appcache/appdata.cache
 822f655a1ad7cf4fb8504f90d7285fd39274ae2ba4974c057d3385dcded13e90 5486 platform/.appcache/appinfo.vdf
