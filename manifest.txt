@@ -1,7 +1,7 @@
 ARGENTUM-UPDATE 1
-version=1.3.6
+version=1.3.7
 label=1.2.6
-base=https://raw.githubusercontent.com/LordX333z/Argentum-Project-Client/main/r136/files/
+base=https://raw.githubusercontent.com/LordX333z/Argentum-Project-Client/main/r137/files/
 [notes]
 ARGENTUM CLIENT 1.2.6
 • Arreglo importante de video: se había colado una configuración de video de otra PC (resolución, frecuencia, placa de video y el modo de dibujo DX11). Eso podía dejar el monitor sin señal, mostrar la imagen corrida o achicada a un costado, y hacer que la resolución y otras opciones no se guardaran. Ahora cada PC usa su propia configuración y lo que elijas en Opciones se guarda.
@@ -17,7 +17,7 @@ Discord oficial de ARGENTUM Project: https://discord.gg/AzNaeWf37P
 22630447b8d9504f4347722e0003c4ae1f243117b5a78e2ed6294cd0b2fb2493 7 ap_label.txt
 a544ae1120fc9692cb1e4eaf4204b1d459470e1831171b86dd1b09d6b73e3dda 1194 ap_novedades.txt
 aab5df43a3da461b1400b3f70db31a26529b69ac33398c84e8860a8ea8eb8080 550400 ArgentumDemos.exe
-73dbc9847e64a32b91fc2b91c474a0cedb76601672fdaf8b3af221989a46b9a0 1277952 ArgentumLauncher.exe
+c030845a69c2e1f60cd6d68318e5fcf3250a442cc971c494cdd678bca5584476 1277952 ArgentumLauncher.exe
 b2d20beb3601c6d3a7183e4c829b379fa8c30c3257266ec2cb15e9262aa06a5b 14034 CHANGELOG_ARGENTUM_CLIENT.txt
 dd624f01c5d61d655f512148d87f37819335d71c5aa0c7f0e37d4f3b177b37cf 1959936 cstrike/bin/client.dll
 16b54181c2225835a1e896f85780a26e096e968090b668991f4d9ba10e8a6aac 1837568 cstrike/bin/server.dll
