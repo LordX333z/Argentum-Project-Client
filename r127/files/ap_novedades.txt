@@ -1,0 +1,16 @@
+﻿NUEVO: ARGENTUM CLIENT BETA (64 BITS)
+• Ahora tenés dos clientes: el normal y ARGENTUM Client BETA.
+• La BETA es el CS de 64 bits, basado en la beta de GoldClient: posiblemente más actualizado y más optimizado.
+• Usa tus mismos mapas, armas, skins y config. Algunas funciones de ARGENTUM están desactivadas ahí (HUD Moderna, demos con F10, galería).
+• Se abre desde el acceso "ARGENTUM Client BETA" del escritorio. La primera vez se descarga sola.
+• Es para probar: si algo falla, usá el cliente normal. Necesita Windows de 64 bits.
+
+ARGENTUM LIVIANO, COMO EN SU MEJOR ÉPOCA
+• Opciones vuelve a ser la de GoldClient: tamaño normal, textos normales y sin pestañas extra.
+• Se quitaron la sección ARGENTUM, el mezclador de sonido, los binds y los marcos para no sobrecargar el juego.
+• El juego por dentro es el de la versión que andaba fluida en ZE, con los arreglos de inicio (sin barras negras ni tirones por parámetros).
+• Se quitó la intro secreta.
+
+ARGENTUM CLIENT ES 100% GRATIS. No se vende y nadie lo patrocina.
+ARGENTUM Project tiene su propio actualizador: cualquier otro link es ESTAFA o MALWARE.
+Discord oficial de ARGENTUM Project: https://discord.gg/AzNaeWf37P

@@ -1,17 +1,29 @@
 ARGENTUM-UPDATE 1
-version=1.2.5
+version=1.2.7
 label=1.2.0
-base=https://raw.githubusercontent.com/LordX333z/Argentum-Project-Client/main/r125/files/
+base=https://raw.githubusercontent.com/LordX333z/Argentum-Project-Client/main/r127/files/
 [notes]
-LA ACTUALIZACIÓN: VUELVE LA ESTABILIDAD
-• El juego por dentro (HUD y opciones del cliente) vuelve a ser exactamente el de la versión anterior, la que andaba fluida en ZE.
-• Se mantienen los arreglos de inicio: sin barras negras, la pantalla no se desacomoda y sin parámetros que daban tirones.
+NUEVO: ARGENTUM CLIENT BETA (64 BITS)
+• Ahora tenés dos clientes: el normal y ARGENTUM Client BETA.
+• La BETA es el CS de 64 bits, basado en la beta de GoldClient: posiblemente más actualizado y más optimizado.
+• Usa tus mismos mapas, armas, skins y config. Algunas funciones de ARGENTUM están desactivadas ahí (HUD Moderna, demos con F10, galería).
+• Se abre desde el acceso "ARGENTUM Client BETA" del escritorio. La primera vez se descarga sola.
+• Es para probar: si algo falla, usá el cliente normal. Necesita Windows de 64 bits.
+
+ARGENTUM LIVIANO, COMO EN SU MEJOR ÉPOCA
+• Opciones vuelve a ser la de GoldClient: tamaño normal, textos normales y sin pestañas extra.
+• Se quitaron la sección ARGENTUM, el mezclador de sonido, los binds y los marcos para no sobrecargar el juego.
+• El juego por dentro es el de la versión que andaba fluida en ZE, con los arreglos de inicio (sin barras negras ni tirones por parámetros).
 • Se quitó la intro secreta.
+
+ARGENTUM CLIENT ES 100% GRATIS. No se vende y nadie lo patrocina.
+ARGENTUM Project tiene su propio actualizador: cualquier otro link es ESTAFA o MALWARE.
+Discord oficial de ARGENTUM Project: https://discord.gg/AzNaeWf37P
 [files]
 9f77034b1eb57d24f21ac7deb65c9cc99f63b72775e311f1f280ab2b6c2e06a2 5 ap_label.txt
-f296a9b24f6d241f7cb1aa3c8fcc879de5c8cc7b6e12deac7be91ae5fb9a9b6d 1819 ap_novedades.txt
+040942049ffd9613b4883224e8375561030f67c412e6e147ac4d48987ff4875b 1225 ap_novedades.txt
 aab5df43a3da461b1400b3f70db31a26529b69ac33398c84e8860a8ea8eb8080 550400 ArgentumDemos.exe
-c0a8fb1ad65d2d6b60c78212edf6c29ffdc465b233481b769aedc201440f179b 1250816 ArgentumLauncher.exe
+9616697e99c24f0dfed7fb88c5e520238bd9cf53780c7df3f45def5420e74e88 1273856 ArgentumLauncher.exe
 b2d20beb3601c6d3a7183e4c829b379fa8c30c3257266ec2cb15e9262aa06a5b 14034 CHANGELOG_ARGENTUM_CLIENT.txt
 4c2436eb32f33502ddad7d281f9695d771dbf80965aec9d24b898beb1bbe4ed7 134656 cstrike/cl_dlls/arghud.dll
 efe9be787a1686d28ac279a60067414c373fec7ac94e7eb90c9446ea8ec26279 1824256 cstrike/cl_dlls/client.dll
@@ -234,7 +246,9 @@ aa421722ebe50ebcec654c3f5d9e07b84aa0ad5debb2177f5fd461488ad7b6e3 274 cstrike/res
 1e9b94a5624be6ab519f1b1617144b8081fa1813c10d8dc23d277cca6c980ee5 895 cstrike/resource/BackgroundLayout.txt
 0c1113563b99fd690247562c9de388f4c615cd62ecdc7d58bb7daa01e4bdb38c 1022 cstrike/resource/BackgroundScheme.txt
 d3369b203ec2254e6732b021649a8644b2c563f24ec9ef61893762d0badef1a4 19066 cstrike/resource/ClientScheme.res
-c37999360c83c726a2f35e6e314bf83d7ea47e56453abe6bd2fad3a7d60afdaf 1175 cstrike/resource/GameMenu.res
+3b7959a38d0139823fa8adf51b642388fee63d5ffa322524695b8de2a80933a6 1159 cstrike/resource/GameMenu.res
+9c8bb02fadce5f4cb6984cb25cd428bf48de9c3502d429412c3d442d8010db13 10229 cstrike/resource/OptionsSubHudCrosshairPage.res
+9882bc3950017cc66fd341349e94c6553721d9273bad0f4881960399cf0d95bf 4204 cstrike/resource/OptionsSubHudCrosshairSniperPage.res
 7a2564eb5ce8722ec3f5091d8648976a4a3c351e351b4ba81704a46a732de956 4146 cstrike/resource/OptionsSubHudMiscPage.res
 a87c4153f0b9f7cce475f903c7e40558512025704e99454c08aa83f7e372e732 12105 cstrike/resource/TrackerScheme.res
 56b61e953b179008908573f54e440acc35bf4bd6aa062cbf23f799f2dc4b3acd 331 cstrike/resource/UI/BackgroundPanel.res
@@ -272,7 +286,15 @@ b917ccec5c321e044d53c5c9264369d30f41036834dfe891519a54dbf8f8ae1b 25466 cstrike/s
 c61e3ef1fce4b6161725b4f7ff42639c5571e637ca5bc5f1b3865cb7b12a3264 5912456 intro/intro.mp4
 e26bc63d3e013f70fc3da717f2e79bd56e1acec605887cd9be30b1a4abeabf26 3562744 intro/intro_music.mp3
 9ea573933a96dbcc531d77436fe9e1fcccd63000677c350fb855e1fdbe793847 514048 libdiscord_orig.dll
-9687233435f78a1bb9aa1575670af25b7ed85d6feab90b002361f68423ddc9db 1991168 valve/cl_dlls/GameUI.dll
+9c136e58be86b1d9be794d9dad38cef41d7327883c83c5602005277a35c463fb 3325 platform/servers/DialogAddServer.res
+d483f61a27d762e3daff77809f4f0588bafbe3ee548613a2bc6e2e51775a3d06 9207 platform/servers/DialogGameInfo.res
+fd42f18027f7a3020f18ba8b66cacf906853fcb77359c083690ae78a727b2cec 9283 platform/servers/DialogGameInfo_AutoRetry.res
+3cd879340d34ee25ba3d315433ab4838f36f4240e2e34d07371c5428d5d71aa9 1139 platform/servers/DialogServerBrowser.res
+ea4faff33a9c2db928305266e5740c6b848492a58718be23a9ca83172baa2a2b 2914 platform/servers/DialogServerPassword.res
+05275d0ac5de7ed2f4ac2e8b9a20232a5eed26df4e69ca2949cd7cc6858452f5 7367 platform/servers/InternetGamesPage.res
+874946b3d178db05b43d7ab08c53ade169d992ab9405f80bd2f90ec53a6c5c6b 9195 platform/servers/InternetGamesPage_Filters.res
+dbc9a1f85b6dfcc43e37c5e7038e6594d8c196b35548c947e671d9b8f5512c4d 1987 platform/servers/VACBannedConnRefusedDialog.res
+9123f249256105ca9679c83f13a2bce08db2ee4415aa4ea884b2ad2f91b99394 1991168 valve/cl_dlls/GameUI.dll
 28e76ea48a8673879cac997d1b8544bb71a97f90efc2cab029b05ff5222a0c4d 11190 valve/gfx/vgui2/ap_b_deag.tga
 39663529f7faa27fcf58d4092daf7ab10d45cbf509e36660be2f8a249657ab43 10468 valve/gfx/vgui2/ap_b_deag_off.tga
 d7daa175c53946ca8cdef99a7299eff552dbf5fb6b151a6a15e6bb9edd75ae05 10892 valve/gfx/vgui2/ap_b_egg.tga
@@ -385,39 +407,6 @@ d85fd6f3dea283e8630439063c08215e590ee77d0e9e8d8a3d70ffa07e8c61f6 65554 valve/gfx
 7deac095e838c3313af07a9d4529beac0abb1ec1ed4e4b42bf01bf890f69964e 65554 valve/gfx/vgui2/ap_fr_toxico.tga
 01fed3c670a4409dbcfc60ce0c3a91bdc7ddaa39157e6a768a1fd88ffda22f5c 65554 valve/gfx/vgui2/ap_fr_veterano.tga
 f9736be6bfe7c4c37a26ae77b5a2188160ed62b21c724b0630be971e3882308a 65554 valve/gfx/vgui2/ap_fr_zafiro.tga
-e8a32db8948374decdc4d9bf6100a7763996ce47851255291c6ec9dae092adbd 262162 valve/gfx/vgui2/ap_frs_agonia.tga
-416516fde383909a7399d56be9e3b7b5d29dd129772cb0e08e8caa1c7d946cf6 262162 valve/gfx/vgui2/ap_frs_alas333.tga
-1221b201025bab55572adb5e38afc4d86d067987f82ba7155c0dc364b060fbd7 262162 valve/gfx/vgui2/ap_frs_anonuevo.tga
-5aced71b9e387713c037743421afce346d136b88245eebbc7d1bf510fd5c8500 262162 valve/gfx/vgui2/ap_frs_argentum.tga
-588bb100cce1dee5b7c1101a5f3deb83118002c83efa49f5edaeb4860d634b90 262162 valve/gfx/vgui2/ap_frs_aurora.tga
-97568246ee90f28d07d1a91ff90dd167ddd6849dfd043dee13a6d8e51d4a30bb 262162 valve/gfx/vgui2/ap_frs_bronce.tga
-ec6944bfe6a638682096ad6bc82bce843bcf04cacc18df3d2cdf356b59afb44d 262162 valve/gfx/vgui2/ap_frs_calavera.tga
-5a6407b57cc4652f825bde9a645b3f4599c93e4dae58fed6d7c3f5a17c3dae7b 262162 valve/gfx/vgui2/ap_frs_carnicero.tga
-ac75994705f343ce04bc256f6b379bf36fe2e29dd460709f9d0ec0ecf266defe 262162 valve/gfx/vgui2/ap_frs_celeste.tga
-e844ffc1d4b9f5217c3c53f74d07d70d1073c81d8e3a8f0d362879f30206ea4a 262162 valve/gfx/vgui2/ap_frs_circuito.tga
-1074a991b65396c5e8a512ca008778ddf01b45e06b76e2f6346dc81405521a75 262162 valve/gfx/vgui2/ap_frs_clasico.tga
-da192c2eb8b5be854b09e42df53e5bebc86de7d2d9f8a3c047a358c58ff63718 262162 valve/gfx/vgui2/ap_frs_diamante.tga
-d5e0e4bd4217def5c967a7541831344585c9d1fde1aff7a31c596ba6eb7c1b75 262162 valve/gfx/vgui2/ap_frs_elite.tga
-694409b2ebd31577359184c5bc49cdeec4de8cbef784dac9f1fa9721e51c8c03 262162 valve/gfx/vgui2/ap_frs_esmeralda.tga
-6c446c4808609661552bcd35c3b622d5d1b01f33446b8294fa049d30fcfa9a44 262162 valve/gfx/vgui2/ap_frs_filos.tga
-de734181dd8543072ac7e2f1cf3f02aa3d0f38a8622809db617eedb5b87c2438 262162 valve/gfx/vgui2/ap_frs_grafito.tga
-eda5c139ebf6081c16fc838da4679b1e38f2ee66be33374c4b58a6ee990f1e33 262162 valve/gfx/vgui2/ap_frs_leyenda.tga
-0335868812ce0514e76644b0336c8dad403b3075700a99653cff23ded61f1223 262162 valve/gfx/vgui2/ap_frs_navidad.tga
-18df6ddea0c880d76b14b2fe0e9cc41a0f34a2a30d5f036ae13598130fd39b8f 262162 valve/gfx/vgui2/ap_frs_neonverde.tga
-67d2cd40970dc94089f4b7afb141ad6dd7da4ade0d6f5c477e37379802a800f4 262162 valve/gfx/vgui2/ap_frs_neonvioleta.tga
-7fbf5cfe2b2f0ae90ec9b7d62305eabb990c2a527c76f685bddd094a43e0aca3 262162 valve/gfx/vgui2/ap_frs_nocturno.tga
-e83ba641677a8f49f3a2f56ed886174c32e5901113ee0ed253e339458e6df004 262162 valve/gfx/vgui2/ap_frs_obsidiana.tga
-80736894621496b6d55a84378f1f7e6429241cc1ef337535a042425b41698bb7 262162 valve/gfx/vgui2/ap_frs_oro.tga
-5d246507c8a415258a812b95e23e0e042c59d2c342cadc83e6654c865a3fdaf6 262162 valve/gfx/vgui2/ap_frs_peligro.tga
-8860c113bad196beeae5c338f1c3fcedeb99766ff7a5d6b2e9e45844b0b11c09 262162 valve/gfx/vgui2/ap_frs_plata.tga
-ddf927cfc6ce65f6335b52ca72c8cf26192972db15fd171db945541d23498265 262162 valve/gfx/vgui2/ap_frs_prisma.tga
-d48e6c3ea21267d260ac695aa1bfb91079a30428d125a0979a1d58c15e2a1b77 262162 valve/gfx/vgui2/ap_frs_rayo.tga
-85296c5bf30729026a82e65855b158ae71cfb56e1b11221d0f15ca861511e5f7 262162 valve/gfx/vgui2/ap_frs_rubi.tga
-f5b02749e324e239c5f49add998d98aeb793a762e1417813e7a8ebc852f86969 262162 valve/gfx/vgui2/ap_frs_sniper.tga
-4402ef74fc94c6cb64deefa962a568f6811f15f6dc8f53001cf60499e1a13fc8 262162 valve/gfx/vgui2/ap_frs_supernova.tga
-870667f2396f219c288193284775e0cc10fcf27058890c47ce0f805767394ae3 262162 valve/gfx/vgui2/ap_frs_toxico.tga
-30312693c4f3462d9e05080b8e5c1b2b8174238895abee94d591dbbf9faf44bd 262162 valve/gfx/vgui2/ap_frs_veterano.tga
-e0b95bf8a4f4e5a6c9fe3d2d963f9eef2cefd278bcf89f0053180530f4cd77de 262162 valve/gfx/vgui2/ap_frs_zafiro.tga
 3a83db553f0bb95bbfaf1d131ebc63869d160b21cbb718162e52ad712c3a4e0c 16428 valve/gfx/vgui2/ap_perfil.tga
 8328622a9bd7a51b9dde9853cfddc9f2e5d6c9d82ed8349501e794756a498e18 6251 valve/gfx/vgui2/ap_w_ak47.tga
 1254e5656604636ff914b73ecf25c76d6e38b30b4c855c6b6285683f241f1184 6970 valve/gfx/vgui2/ap_w_aug.tga
@@ -449,9 +438,11 @@ f120c8f24e43bd08b5140013b95dd84ba93ee3a928da94beddfdd382538b58f6 4858 valve/gfx/
 b2d7f2711ef56e8b57a2a41d94890aac01ce5e2a4150b14c0bc670137bba2e3b 4935 valve/gfx/vgui2/ap_w_ump45.tga
 8a8c104014d970a530fcf7311784927c9b45029ce4d2937c86fadcb7c4fc6b8b 3302 valve/gfx/vgui2/ap_w_usp.tga
 9dab877454cadaf6ac2a83da13ad70403ee48ec8b8b5b40a6e1ca7c04550d0d2 5862 valve/gfx/vgui2/ap_w_xm1014.tga
-4c7de29212de7046bbd01b9ce8d073dbda38473751aefac8bb983ef256f025f7 53930 valve/resource/gameui_english.txt
-a5503c372e647fe015f9ff2a744eea1b186a56beb908916536bb4993bf638a8d 57314 valve/resource/gameui_spanish.txt
-c079e2c598e418d5ff7d8ed96f2e3bb0ba97499eb360bc3de7203f5cf9252b05 6044 valve/resource/OptionsSubMouse.res
+581ddb659630757419505fbe3fbb44f20eb7bf9191a3f6aaab0a8d028ccbd6b7 53940 valve/resource/gameui_english.txt
+0647013994a63e8d1fea0851dfe93862c8726413040b977cfafcf1c642ca6ca7 56056 valve/resource/gameui_russian.txt
+28bbc28aea6427824c4777270e0d881aba8ee6b67ffd0ccfd6777dd6d3561aa8 57328 valve/resource/gameui_spanish.txt
+250c42f7e6f3acc2908ae669101371fdcd9c0bd5a651aae3d627376edd161f57 55948 valve/resource/gameui_ukrainian.txt
+75b9967f65daaa2f4ab6d215f4fa56991f05bdf0443350b65a95c373343318d3 6370 valve/resource/OptionsSubMouse.res
 52b1e5a94380872040424d7c95c5441deb14a898647ff09d5f1ce23ec0df0a97 7530 valve/resource/OptionsSubVideo.res
 [delete]
 intro/intro_alt.mp4
@@ -465,3 +456,44 @@ cstrike/resource/UI/BuyMachineguns_CT.res
 cstrike/resource/UI/BuyMachineguns_TER.res
 cstrike/resource/UI/BuyShotguns_CT.res
 cstrike/resource/UI/BuyShotguns_TER.res
+valve/gfx/vgui2/ap_frs_agonia.tga
+valve/gfx/vgui2/ap_frs_alas333.tga
+valve/gfx/vgui2/ap_frs_anonuevo.tga
+valve/gfx/vgui2/ap_frs_argentum.tga
+valve/gfx/vgui2/ap_frs_aurora.tga
+valve/gfx/vgui2/ap_frs_bronce.tga
+valve/gfx/vgui2/ap_frs_calavera.tga
+valve/gfx/vgui2/ap_frs_carnicero.tga
+valve/gfx/vgui2/ap_frs_celeste.tga
+valve/gfx/vgui2/ap_frs_circuito.tga
+valve/gfx/vgui2/ap_frs_clasico.tga
+valve/gfx/vgui2/ap_frs_diamante.tga
+valve/gfx/vgui2/ap_frs_elite.tga
+valve/gfx/vgui2/ap_frs_esmeralda.tga
+valve/gfx/vgui2/ap_frs_filos.tga
+valve/gfx/vgui2/ap_frs_grafito.tga
+valve/gfx/vgui2/ap_frs_leyenda.tga
+valve/gfx/vgui2/ap_frs_navidad.tga
+valve/gfx/vgui2/ap_frs_neonverde.tga
+valve/gfx/vgui2/ap_frs_neonvioleta.tga
+valve/gfx/vgui2/ap_frs_nocturno.tga
+valve/gfx/vgui2/ap_frs_obsidiana.tga
+valve/gfx/vgui2/ap_frs_oro.tga
+valve/gfx/vgui2/ap_frs_peligro.tga
+valve/gfx/vgui2/ap_frs_plata.tga
+valve/gfx/vgui2/ap_frs_prisma.tga
+valve/gfx/vgui2/ap_frs_rayo.tga
+valve/gfx/vgui2/ap_frs_rubi.tga
+valve/gfx/vgui2/ap_frs_sniper.tga
+valve/gfx/vgui2/ap_frs_supernova.tga
+valve/gfx/vgui2/ap_frs_toxico.tga
+valve/gfx/vgui2/ap_frs_veterano.tga
+valve/gfx/vgui2/ap_frs_zafiro.tga
+cstrike/resource/OptionsSubVideo.res
+cstrike/resource/OptionsSubAudio.res
+cstrike/resource/OptionsSubMouse.res
+cstrike/resource/OptionsSubMultiplayer.res
+cstrike/resource/OptionsSubVoice.res
+cstrike/resource/OptionsSubAdvanced.res
+cstrike/resource/OptionsSubKeyboard.res
+cstrike/resource/OptionsSubSystem.res
