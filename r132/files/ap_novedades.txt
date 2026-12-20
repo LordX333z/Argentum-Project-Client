@@ -1,0 +1,10 @@
+﻿ARGENTUM CLIENT 1.2.4
+• FOV al instante: lo cambiás en el menú H (o con default_fov) y se aplica en plena partida, sin reconectar ni morir. Con la mira del francotirador sigue haciendo zoom normal.
+• Vuelve F10 para grabar demos: la primera vez graba y la segunda la guarda. Aviso en el centro de la pantalla. Las demos quedan en la carpeta cstrike con el nombre del mapa (de_dust2_001, de_dust2_002...). Si cambia el mapa, la demo se corta sola.
+• Motor del CS actualizado: los problemas de la 1.2.0 venían de que el cliente seguía con un motor viejo, de noviembre.
+• Sigue el RGB liviano (menú H > RGB) y los colores de ARGENTUM en los menús.
+• Lo que sigue: la HUD Moderna con el chat nuevo (opción HUD Default / HUD Moderna) y la sección ARGENTUM (estadísticas, marcos y binds).
+
+ARGENTUM CLIENT ES 100% GRATIS. No se vende y nadie lo patrocina.
+ARGENTUM Project tiene su propio actualizador: cualquier otro link es ESTAFA o MALWARE.
+Discord oficial de ARGENTUM Project: https://discord.gg/AzNaeWf37P

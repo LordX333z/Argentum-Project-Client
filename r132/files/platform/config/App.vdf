@@ -1,0 +1,57 @@
+"App"
+{
+	"Video"
+	{
+		"Resolution"
+		{
+			"Width"		"1280"
+			"Height"		"1024"
+		}
+		"Display"
+		{
+			"Mode"		"1"
+			"Rate"		"60"
+		}
+		"QualityLevel"		"0"
+		"Support"
+		{
+			"gl31"		"1"
+			"Adapter"
+			{
+				"Vendor"		"0x1002"
+				"Name"		"AMD Radeon HD 7700 Series"
+				"Driver"		"D3D11 FL 11_0"
+			}
+			"gl21"		"1"
+			"vk"		"0"
+			"Known"
+			{
+				"Adapter"
+				{
+					"Vendor"		"ATI Technologies Inc."
+					"Name"		"AMD Radeon HD 7700 Series"
+					"Driver"		"4.2.13431 Core Profile Context 16.150.2111.1001"
+					"gl21"		"1"
+					"gl31"		"1"
+					"dx11"		"1"
+					"vk"		"0"
+				}
+			}
+		}
+		"RendererTrialRunning"		"0"
+		"VendorID"		"4098"
+		"DeviceID"		"26685"
+		"Renderer"		"dx11"
+	}
+	"Content"
+	{
+		"HdModels"		"0"
+		"AddonsFolder"		"0"
+	}
+	"Language"		"spanish"
+	"Profile"
+	{
+		"AvatarRevision"		"4"
+		"AvatarHash"		"1c8e9410942c7eab"
+	}
+}
