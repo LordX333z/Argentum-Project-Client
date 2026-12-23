@@ -1,0 +1,16 @@
+﻿ARGENTUM CLIENT 1.2.8
+• MÁS FPS: el motor del CS viene de fábrica con VSync, tope de 100 FPS y antialiasing 4x. Ahora lo manejás desde el menú H > Rendimiento.
+• Perfiles rehechos: Calidad, Balanceado, Competitivo, Liviano (notebooks) y Potato (PC vieja). Ahora apagan lo que de verdad pesa y podés pasar de uno a otro sin que quede nada del anterior.
+• Nuevo: Tope de FPS (100, 144, 240, 300 o sin tope), VSync sí/no y Limpieza de mapas (saca fuego, humo y niebla decorativos, ideal para ZE).
+• Los perfiles ya no tocan tu configuración de red.
+• El juego abre más rápido al apretar ENTER y usa menos memoria al arrancar.
+• Si no tenés internet, el launcher ya no te deja esperando.
+• Volvió la sección ARGENTUM en Opciones: tus kills, muertes, K/D, headshots y mejor racha (se conservan las que ya tenías), los 33 marcos de avatar, BINDS con el teclado en pantalla, ARMAS ARGENTOS y arma baja.
+• Menú H > Vision, HUD y armas: ARMAS ARGENTOS, arma baja, marcos, BINDS y tus kills.
+• Nuevo: Efectos (normales, reducidos o mínimos). En mínimo: explosiones chiquitas y cortas, sin fogonazos, sangre, casquillos ni chispas. Potato ya lo trae y también saca los cadáveres. El humo de las granadas de humo no cambia.
+• Arreglado: tu propio marco no se veía en el marcador.
+• 👀
+
+ARGENTUM CLIENT ES 100% GRATIS. No se vende y nadie lo patrocina.
+ARGENTUM Project tiene su propio actualizador: cualquier otro link es ESTAFA o MALWARE.
+Discord oficial de ARGENTUM Project: https://discord.gg/AzNaeWf37P
