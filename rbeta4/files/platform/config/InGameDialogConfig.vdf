@@ -1,0 +1,160 @@
+"UserConfigData"
+{
+	"Servers"
+	{
+		"Pages"
+		{
+			"InternetGames"
+			{
+				"gamelist"
+				{
+					"0_hidden"		"1"
+					"1_hidden"		"0"
+					"2_hidden"		"1"
+					"3_hidden"		"0 0"
+					"4_hidden"		"0"
+					"5_hidden"		"1"
+					"6_hidden"		"1"
+					"7_hidden"		"0"
+					"8_hidden"		"0"
+					"9_hidden"		"0"
+					"10_hidden"		"1"
+					"11_hidden"		"1"
+				}
+				"Extended"
+				{
+					"version"		"1"
+				}
+			}
+			"FavoriteGames"
+			{
+				"gamelist"
+				{
+					"0_hidden"		"1"
+					"1_hidden"		"0"
+					"2_hidden"		"1"
+					"3_hidden"		"0 0"
+					"4_hidden"		"0"
+					"5_hidden"		"0"
+					"6_hidden"		"1"
+					"7_hidden"		"0"
+					"8_hidden"		"0"
+					"9_hidden"		"0"
+					"10_hidden"		"1"
+					"11_hidden"		"1"
+				}
+				"Extended"
+				{
+					"version"		"1"
+				}
+			}
+			"HistoryGames"
+			{
+				"gamelist"
+				{
+					"0_hidden"		"1"
+					"1_hidden"		"0"
+					"2_hidden"		"1"
+					"3_hidden"		"0 0"
+					"4_hidden"		"0"
+					"5_hidden"		"0"
+					"6_hidden"		"1"
+					"7_hidden"		"0"
+					"8_hidden"		"0"
+					"9_hidden"		"0"
+					"10_hidden"		"1"
+					"11_hidden"		"0"
+					"12_hidden"		"0"
+				}
+				"Extended"
+				{
+					"version"		"1"
+				}
+			}
+			"SpectateGames"
+			{
+				"gamelist"
+				{
+					"0_hidden"		"0"
+					"1_hidden"		"0"
+					"2_hidden"		"0"
+					"3_hidden"		"0"
+					"4_hidden"		"0"
+					"5_hidden"		"0"
+					"6_hidden"		"0"
+					"7_hidden"		"0"
+					"8_hidden"		"0"
+					"9_hidden"		"1"
+				}
+				"Extended"
+				{
+					"version"		"1"
+				}
+			}
+			"LanGames"
+			{
+				"gamelist"
+				{
+					"0_hidden"		"1"
+					"1_hidden"		"0"
+					"2_hidden"		"1"
+					"3_hidden"		"0"
+					"4_hidden"		"0"
+					"5_hidden"		"1"
+					"6_hidden"		"0"
+					"7_hidden"		"0"
+					"8_hidden"		"0"
+					"9_hidden"		"0"
+					"10_hidden"		"1"
+					"11_hidden"		"1"
+				}
+				"Extended"
+				{
+					"version"		"1"
+				}
+			}
+			"FriendsGames"
+			{
+				"gamelist"
+				{
+					"0_hidden"		"0"
+					"1_hidden"		"0"
+					"2_hidden"		"1"
+					"3_hidden"		"0 0"
+					"4_hidden"		"0"
+					"5_hidden"		"0"
+					"6_hidden"		"1"
+					"7_hidden"		"0"
+					"8_hidden"		"0"
+					"9_hidden"		"0"
+					"10_hidden"		"1"
+					"11_hidden"		"1"
+				}
+				"Extended"
+				{
+					"version"		"1"
+				}
+			}
+		}
+		"DialogServerBrowser.res"
+		{
+			"xpos"		"0"
+			"ypos"		"0"
+			"wide"		"867"
+			"tall"		"697"
+			"auto_open"		"1"
+		}
+	}
+	"Options"
+	{
+		"HUD"
+		{
+			"xhair_bg"		"1"
+			"scope_bg"		"0"
+		}
+	}
+	"NewGameDialog"
+	{
+		"Page"		"NewGame"
+	}
+}

@@ -1,0 +1,14 @@
+// Valve Game Info file
+//  These are key/value pairs.  Certain mods will use different settings.
+//
+game "Half-Life"
+startmap "c0a0"
+trainmap "t0a0"
+mpentity "info_player_deathmatch"
+gamedll "bin/server.dll"
+gamedll_x64 "bin/x64/server.dll"
+gamedll_linux64 "bin/server.so"
+gamedll_osx "bin/server.dylib"
+secure "1"
+type "singleplayer_only"
+

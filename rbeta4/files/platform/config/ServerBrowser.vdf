@@ -1,0 +1,72 @@
+"Filters"
+{
+	"gamelist"		"favorites"
+	"Filters"
+	{
+		"InternetGames"
+		{
+			"ping"		"0"
+			"NoFull"		"0"
+			"NoEmpty"		"0"
+			"NoPassword"		"0"
+			"OnlyResponded"		"0"
+			"secure"		"0"
+			"GameID"		"0"
+			"location"		"255"
+			"NoDuplicate"		"0"
+			"country"		"0"
+			"appid"		"0x0000000000000000"
+		}
+		"FavoriteGames"
+		{
+			"ping"		"0"
+			"NoFull"		"0"
+			"NoEmpty"		"0"
+			"NoPassword"		"0"
+			"OnlyResponded"		"0"
+			"secure"		"0"
+			"GameID"		"0"
+			"NoDuplicate"		"0"
+			"country"		"0"
+			"appid"		"0x0000000000000000"
+		}
+		"HistoryGames"
+		{
+			"ping"		"0"
+			"NoFull"		"0"
+			"NoEmpty"		"0"
+			"NoPassword"		"0"
+			"OnlyResponded"		"0"
+			"secure"		"0"
+			"GameID"		"0"
+			"NoDuplicate"		"0"
+			"country"		"0"
+			"appid"		"0x0000000000000000"
+		}
+		"LanGames"
+		{
+			"ping"		"0"
+			"NoFull"		"0"
+			"NoEmpty"		"0"
+			"NoPassword"		"0"
+			"OnlyResponded"		"0"
+			"secure"		"0"
+			"GameID"		"0"
+			"NoDuplicate"		"0"
+			"appid"		"0x0000000000000000"
+		}
+		"FriendsGames"
+		{
+			"ping"		"0"
+			"NoFull"		"0"
+			"NoEmpty"		"0"
+			"NoPassword"		"0"
+			"OnlyResponded"		"0"
+			"secure"		"0"
+			"GameID"		"0"
+			"NoDuplicate"		"0"
+			"country"		"0"
+			"appid"		"0x0000000000000000"
+		}
+	}
+}
