@@ -1,7 +1,7 @@
 ARGENTUM-UPDATE 1
-version=1.5.0
+version=1.6.0
 label=1.2.8
-base=https://raw.githubusercontent.com/LordX333z/Argentum-Project-Client/main/r142/files/
+base=https://raw.githubusercontent.com/LordX333z/Argentum-Project-Client/main/r143/files/
 [notes]
 ARGENTUM CLIENT 1.2.8
 • Nuevo tema en el menú.
@@ -302,7 +302,7 @@ be7c061a2d36a3517c98412a06642f98985ab746e3d65c8d105d25b6ac77369c 39264 hl.exe
 31a091a42755a7d599823e00189f0e05892fbe8926bf3190347180d3e2c0567a 1893216 intro/egg.mp4
 c61e3ef1fce4b6161725b4f7ff42639c5571e637ca5bc5f1b3865cb7b12a3264 5912456 intro/intro.mp4
 e26bc63d3e013f70fc3da717f2e79bd56e1acec605887cd9be30b1a4abeabf26 3562744 intro/intro_music.mp3
-272da386910f70646b23bfd46c93965a0da9fc745d299d10742ec53ea75b71e4 363008 libdiscord.dll
+7395a7554bd5d7d07b454bc3e69a4b202c4407386f4cf1ed116c84701e11b272 367616 libdiscord.dll
 8ffaa934249e2ceff3788b8f2f73b66257fd652f071db958e0bb9bae9db5a4ed 771584 libdiscord_real.dll
 822f655a1ad7cf4fb8504f90d7285fd39274ae2ba4974c057d3385dcded13e90 5486 platform/.appcache/appinfo.vdf
 8b93128ed79e7a5dc0f3249b96e2762bae966a4b4532b0e9f1d565db0332ae72 130396 platform/.appcache/changelog.vdf
@@ -610,6 +610,9 @@ cbce82ac12e37fd4038faf8443be13adad1475c33d749d74c4436c464bc57033 4178 valve/reso
 b62306ea33d2efb9d6995ede6cd233e92111d52eec703f05d03c9f3c0a8067b1 4208 valve/resource/OptionsSubVideoGraphics.res
 1e0f8f7f13502f5cee17232e9bebca7b44dd6ec29f1842bb61033044c65b2bbf 76168 VCRUNTIME140.dll
 894e87bc3354e4e13a95cca888a500b977dfdc0172758481108c1d9ee1fe1cb2 60416 ap_crash.dll
+b185a74a3c5b296077ba5a9a8d5def0731e8ae0124a8b96a6535f2e0984e6ccd 17920 ap_mant32.dll
+a3b07887b1a39edecff3c89b4df6a830c1958e70ec58abb16b38499865dbc8ab 178688 ap_aviso.exe
+56a7c48d928d79e373e515e4b147d988e4c7d0f18f03e473b85f1b14c4c603e2 776 ap_estado.dat
 [delete]
 intro/intro_alt.mp4
 intro/intro_alt.mp3

@@ -1,0 +1,14 @@
+
+Image
+{
+	resolution			1280	720
+	align_x				0.70
+	align_y				center
+	tolerance			0.05
+	fill_mode			cover
+
+	Tiles
+	{
+		resource/background/ap_vacio.tga		scaled		0		0
+	}
+}

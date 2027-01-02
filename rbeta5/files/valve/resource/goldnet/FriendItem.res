@@ -1,0 +1,58 @@
+"Resource/goldnet/FriendItem.res"
+{
+	"FriendItem"
+	{
+		"ControlName"		"EditablePanel"
+		"fieldName"		"FriendItem"
+		"xpos"		"0"
+		"ypos"		"0"
+		"wide"		"171"
+		"tall"		"40"
+		"visible"		"1"
+		"enabled"		"1"
+	}
+	"Avatar"
+	{
+		"ControlName"		"BitmapImagePanel"
+		"fieldName"		"Avatar"
+		"xpos"		"4"
+		"ypos"		"4"
+		"wide"		"32"
+		"tall"		"32"
+		"visible"		"1"
+		"enabled"		"1"
+	}
+	"NameLabel"
+	{
+		"ControlName"		"Label"
+		"fieldName"		"NameLabel"
+		"paintbackground"		"0"
+		"xpos"		"44"
+		"ypos"		"3"
+		"wide"		"123"
+		"tall"		"18"
+		"autoResize"		"1"
+		"pinCorner"		"0"
+		"visible"		"1"
+		"enabled"		"1"
+		"textAlignment"		"west"
+		"font"		"DefaultSmall"
+	}
+	"StatusLabel"
+	{
+		"ControlName"		"Label"
+		"fieldName"		"StatusLabel"
+		"paintbackground"		"0"
+		"xpos"		"44"
+		"ypos"		"20"
+		"wide"		"123"
+		"tall"		"16"
+		"autoResize"		"1"
+		"pinCorner"		"0"
+		"visible"		"1"
+		"enabled"		"1"
+		"textAlignment"		"west"
+		"font"		"DefaultVerySmall"
+		"dulltext"		"1"
+	}
+}

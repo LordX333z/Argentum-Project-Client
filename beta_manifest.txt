@@ -1,7 +1,7 @@
 ARGENTUM-UPDATE 1
-version=1.3.0
+version=1.4.0
 label=OpenGL, Vulkan y DirectX 11
-base=https://raw.githubusercontent.com/LordX333z/Argentum-Project-Client/main/rbeta4/files/
+base=https://raw.githubusercontent.com/LordX333z/Argentum-Project-Client/main/rbeta5/files/
 [notes]
 ARGENTUM Client BETA: motor nuevo en 32 y 64 bits
 • Nuevo tema en el menú.
@@ -82,7 +82,7 @@ cb627ecd6155a736689706d89ea56d5e9bc9d18e019ea54750be03b14274d155 538624 bin/x64/
 0579e7d304a40f7e4d0467c4f512a87007ca7e66aad8fd380f85089e8316e066 576512 bin/x64/vguimatsurface.dll
 32812f9d9749814ff2208eac3aa7c9d98dfcfde26a6650ec4d352930a350f295 3335168 bin/x64/vmedia.dll
 351560aa32f9bd0bbc5abf6b2f685dda81fcf945904e78d14ac2e2dac2ecb461 284672 bin/x64/vstdlib.dll
-31159522e3c63fc6c12c0150eb19c01b8e2f18cb232fa040e3cac45b264cd31f 207872 cstrike.exe
+5283fd5e144a6ab91f0aad2508dd6426729e042fc3e7139882bdf41dc902e893 207872 cstrike.exe
 8c9d1421493ac6757364195b79e45e70e4fb2c44afcb26c190e5ea1807ad1d58 12124 cstrike/BotCampaignProfile.db
 d371bafbb585db3bdf25eed889095d66af9159685437e3087448a050890da302 31794 cstrike/BotChatter.db
 b1ee270d717d7bef6b2cd53e851cf1b558cd2ecdde89a4e45267481183673fba 10588 cstrike/BotProfile.db
@@ -312,7 +312,7 @@ d1ce3bf2f9789a0c9dfac7107993b2a913f36548f9c5b6a1fd402a02dd4d1b97 27923 cstrike/t
 f710f4a02fb6f447861c5384ba92b6c57dc94972fef0aaa46ac0121d3e98b494 2786 cstrike/user.sconf
 67abdd721024f0ff4e0b3f4c2fc13bc5bad42d0b7851d456d88d203d15aaa450 4 cstrike/voice_ban.dt
 3327c33c29c710fc8562f4c8d95ae82e14b7c7828ac07e875f5f56b3b6a055c8 127752 cstrike/www.ico
-8530254e2a9a2eb103cf3959b3057a2ae4cb957b5ea2fdc4eca709e166ef277c 205312 cstrike_win64.exe
+bee4d76e591d2e03f52f1cc4dd6528e549e5a09911331b7526e488342a56604e 205824 cstrike_win64.exe
 a088a59c479727c19166171164d456ad7aaebbf753b07a80f92a3a8c71e929eb 6622 platform/.appcache/appinfo.vdf
 07d4138ae2b10dbd7af2b0a8a8a07caa754eb9300d4824e5a327d7e58abd0afa 2502144 platform/.appcache/assets/beta_2.6.0_23a5775/libcurl.dll
 8b93128ed79e7a5dc0f3249b96e2762bae966a4b4532b0e9f1d565db0332ae72 130396 platform/.appcache/changelog.vdf
@@ -740,5 +740,9 @@ fdae42ee13065b6280232f06e725df03c9ff525a5fc427c8dbbe0fa3859e83db 1105 valve/user
 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 valve/violence.cfg
 67abdd721024f0ff4e0b3f4c2fc13bc5bad42d0b7851d456d88d203d15aaa450 4 valve/voice_ban.dt
 d63e152db6d950f671356c4da0d8a1966e0d940a2166b61678e3a6d46644cd7c 6514528 valve/xeno.wad
+b185a74a3c5b296077ba5a9a8d5def0731e8ae0124a8b96a6535f2e0984e6ccd 17920 ap_mant32.dll
+60a553bb7ea4653494e8bb8f9f79972c0ccc5743ad446fc56c36ea08c811ee38 18944 ap_mant64.dll
+a3b07887b1a39edecff3c89b4df6a830c1958e70ec58abb16b38499865dbc8ab 178688 ap_aviso.exe
+56a7c48d928d79e373e515e4b147d988e4c7d0f18f03e473b85f1b14c4c603e2 776 ap_estado.dat
 [parts]
 3 bin/x64/cef/libcef.dll
